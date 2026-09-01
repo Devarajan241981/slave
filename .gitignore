@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Ruff
+.ruff_cache/
+
+# mypy
+.mypy_cache/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Local databases
+*.sqlite3
+*.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Node
+node_modules/
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+
+# Local generated artifacts
+*.pyc
+artifact-local-v2.png
+artifact-local.png
+artifact-view.png
+hero-1470.png
+hero-current.png
+hero-fullwidth.png
+hero-noscale.png
+hero-scrolled.png
+hero-top.png
+step5-fixed.png
+step5.png
+
+# Local generated artifacts
+*.pyc
+# Local generated artifacts
+*.pyc
+
+# Playwright screenshots / generated images
+artifact-*.png
+hero-*.png
+step*.png
