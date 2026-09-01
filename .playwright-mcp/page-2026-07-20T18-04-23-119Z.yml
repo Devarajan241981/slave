@@ -1,0 +1,59 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]: SLAVE Agent — Resume Tailoring Pipeline
+    - generic [ref=e5]: Backend Engineer @ Razorpay Payments
+  - generic [ref=e7]:
+    - generic [ref=e8] [cursor=pointer]:
+      - generic [ref=e9]: ✓
+      - generic [ref=e10]: Parse CV
+    - generic [ref=e11] [cursor=pointer]:
+      - generic [ref=e12]: ✓
+      - generic [ref=e13]: Read JD
+    - generic [ref=e14] [cursor=pointer]:
+      - generic [ref=e15]: "3"
+      - generic [ref=e16]: Reorder Skills
+    - generic [ref=e17] [cursor=pointer]:
+      - generic [ref=e18]: "4"
+      - generic [ref=e19]: Write Summary
+    - generic [ref=e20] [cursor=pointer]:
+      - generic [ref=e21]: "5"
+      - generic [ref=e22]: Done
+  - generic [ref=e23]:
+    - generic [ref=e29]: "resume_tailor.py — 3/5: Reordering Skills"
+    - text: › ›
+    - generic [ref=e80]:
+      - generic [ref=e81]: › Ollama reorders skill categories by relevance to this JD
+      - generic [ref=e82]:
+        - generic [ref=e83]:
+          - generic [ref=e84]: "Backend:"
+          - generic [ref=e85]: Django, DRF, FastAPI, Flask, REST API, Microservices
+          - generic [ref=e86]: "#2"
+        - generic [ref=e87]:
+          - generic [ref=e88]: "Languages:"
+          - generic [ref=e89]: Python, JavaScript, TypeScript, Java, C++
+          - generic [ref=e90]: "#1"
+        - generic [ref=e91]:
+          - generic [ref=e92]: "Databases:"
+          - generic [ref=e93]: PostgreSQL (Optimization), MongoDB, Redis
+          - generic [ref=e94]: "#4"
+        - generic [ref=e95]:
+          - generic [ref=e96]: "Cloud & DevOps:"
+          - generic [ref=e97]: AWS (EC2, Lambda), GCP, Docker, CI/CD, GitHub Actions
+          - generic [ref=e98]: "#6"
+        - generic [ref=e99]:
+          - generic [ref=e100]: "Tools & Methods:"
+          - generic [ref=e101]: Git, GitLab, Jira, Postman, Selenium, Agile/Scrum
+          - generic [ref=e102]: "#7"
+        - generic [ref=e103]:
+          - generic [ref=e104]: "AI & LLMs:"
+          - generic [ref=e105]: OpenAI GPT-4, Gemini API, LLM Integration, AI Pipelines, Prompt Eng.
+          - generic [ref=e106]: "#3"
+        - generic [ref=e107]:
+          - generic [ref=e108]: "Frontend:"
+          - generic [ref=e109]: React.js, Next.js, TypeScript, Tailwind CSS, shadcn/ui
+          - generic [ref=e110]: "#5"
+    - text: › • • • • •
+  - generic [ref=e35]:
+    - button "← Back" [ref=e36] [cursor=pointer]
+    - generic [ref=e51]: Step 3 of 5
+    - button "Next →" [disabled] [ref=e52]

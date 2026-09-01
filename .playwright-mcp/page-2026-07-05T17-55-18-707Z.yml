@@ -1,0 +1,141 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - text: SL
+      - generic [ref=e4]: A
+      - text: VE
+      - generic [ref=e5]: BETA
+    - generic [ref=e6]: Discover
+    - generic [ref=e7] [cursor=pointer]: 📊 Dashboard
+    - generic [ref=e8] [cursor=pointer]: 💼 Jobs
+    - generic [ref=e9] [cursor=pointer]: 📋 Applications
+    - generic [ref=e10] [cursor=pointer]: ▶ Agent Runs
+    - generic [ref=e11]: Workspace
+    - generic [ref=e12] [cursor=pointer]: 📄 Resumes
+    - generic [ref=e13] [cursor=pointer]: 🔗 Portals
+    - generic [ref=e14] [cursor=pointer]: 👤 Profile
+    - generic [ref=e15] [cursor=pointer]: 📝 CV Builder
+    - generic [ref=e16]:
+      - generic [ref=e17]: JC
+      - generic [ref=e18]: jaichandra@example.com
+  - generic [ref=e19]:
+    - generic [ref=e20]:
+      - generic [ref=e21]: My Applications
+      - generic [ref=e22]:
+        - generic [ref=e23] [cursor=pointer]: All (247)
+        - generic [ref=e24] [cursor=pointer]: Applied (189)
+        - generic [ref=e25] [cursor=pointer]: Interview (12)
+        - generic [ref=e26] [cursor=pointer]: Under Review (46)
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - generic [ref=e29]:
+          - generic [ref=e30]: "247"
+          - generic [ref=e31]: Total Sent
+        - generic [ref=e32]:
+          - generic [ref=e33]: "189"
+          - generic [ref=e34]: Applied
+        - generic [ref=e35]:
+          - generic [ref=e36]: "12"
+          - generic [ref=e37]: Interviews
+        - generic [ref=e38]:
+          - generic [ref=e39]: "46"
+          - generic [ref=e40]: Under Review
+        - generic [ref=e41]:
+          - generic [ref=e42]: 76%
+          - generic [ref=e43]: Success Rate
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e46]: Company
+          - generic [ref=e47]: Role
+          - generic [ref=e48]: Match
+          - generic [ref=e49]: Portal
+          - generic [ref=e50]: Applied
+          - generic [ref=e51]: Status
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - generic [ref=e54]: SA
+            - generic [ref=e55]:
+              - generic [ref=e56]: Sarvam AI
+              - generic [ref=e57]: LinkedIn
+          - generic [ref=e58]: AI Engineer
+          - generic [ref=e59]: 94%
+          - generic [ref=e60]: LinkedIn
+          - generic [ref=e61]: Today, 9:14 AM
+          - generic [ref=e62]: Applied ✓
+        - generic [ref=e63]:
+          - generic [ref=e64]:
+            - generic [ref=e65]: RA
+            - generic [ref=e66]:
+              - generic [ref=e67]: Razorpay
+              - generic [ref=e68]: Naukri
+          - generic [ref=e69]: Backend SDE II
+          - generic [ref=e70]: 92%
+          - generic [ref=e71]: Naukri
+          - generic [ref=e72]: Today, 9:11 AM
+          - generic [ref=e73]: Applied ✓
+        - generic [ref=e74]:
+          - generic [ref=e75]:
+            - generic [ref=e76]: GL
+            - generic [ref=e77]:
+              - generic [ref=e78]: GitLab
+              - generic [ref=e79]: LinkedIn
+          - generic [ref=e80]: Backend Engineer (Remote)
+          - generic [ref=e81]: 90%
+          - generic [ref=e82]: LinkedIn
+          - generic [ref=e83]: Yesterday
+          - generic [ref=e84]: Interview →
+        - generic [ref=e85]:
+          - generic [ref=e86]:
+            - generic [ref=e87]: ZP
+            - generic [ref=e88]:
+              - generic [ref=e89]: Zepto
+              - generic [ref=e90]: Naukri
+          - generic [ref=e91]: SDE II – Backend
+          - generic [ref=e92]: 88%
+          - generic [ref=e93]: Naukri
+          - generic [ref=e94]: Yesterday
+          - generic [ref=e95]: Applied ✓
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - generic [ref=e98]: SL
+            - generic [ref=e99]:
+              - generic [ref=e100]: Slice
+              - generic [ref=e101]: Wellfound
+          - generic [ref=e102]: Backend Engineer
+          - generic [ref=e103]: 86%
+          - generic [ref=e104]: Wellfound
+          - generic [ref=e105]: 2 days ago
+          - generic [ref=e106]: Under Review
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - generic [ref=e109]: ME
+            - generic [ref=e110]:
+              - generic [ref=e111]: Meesho
+              - generic [ref=e112]: Naukri
+          - generic [ref=e113]: SDE II – ML Platform
+          - generic [ref=e114]: 85%
+          - generic [ref=e115]: Naukri
+          - generic [ref=e116]: 2 days ago
+          - generic [ref=e117]: Applied ✓
+        - generic [ref=e118]:
+          - generic [ref=e119]:
+            - generic [ref=e120]: SQ
+            - generic [ref=e121]:
+              - generic [ref=e122]: Swiggy
+              - generic [ref=e123]: LinkedIn
+          - generic [ref=e124]: Backend Engineer II
+          - generic [ref=e125]: 84%
+          - generic [ref=e126]: LinkedIn
+          - generic [ref=e127]: 3 days ago
+          - generic [ref=e128]: Interview →
+        - generic [ref=e129]:
+          - generic [ref=e130]:
+            - generic [ref=e131]: PH
+            - generic [ref=e132]:
+              - generic [ref=e133]: PhonePe
+              - generic [ref=e134]: Naukri
+          - generic [ref=e135]: SDE 2 – Payments
+          - generic [ref=e136]: 83%
+          - generic [ref=e137]: Naukri
+          - generic [ref=e138]: 3 days ago
+          - generic [ref=e139]: Applied ✓

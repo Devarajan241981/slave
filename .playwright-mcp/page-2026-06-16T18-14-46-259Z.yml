@@ -1,0 +1,194 @@
+- generic [ref=e1]:
+  - text: ✓ ✓ ✓ ✓ — — ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]: SLAVE
+        - generic [ref=e7]: BETA
+      - navigation [ref=e8]:
+        - generic [ref=e9]: Overview
+        - button "▦ Dashboard" [ref=e10] [cursor=pointer]:
+          - generic [ref=e11]: ▦
+          - text: Dashboard
+        - button "☰ Applications" [ref=e12] [cursor=pointer]:
+          - generic [ref=e13]: ☰
+          - text: Applications
+        - button "▶ Agent Runs" [ref=e14] [cursor=pointer]:
+          - generic [ref=e15]: ▶
+          - text: Agent Runs
+        - generic [ref=e16]: Setup
+        - button "◫ Resumes" [ref=e17] [cursor=pointer]:
+          - generic [ref=e18]: ◫
+          - text: Resumes
+        - button "⬡ Portals" [ref=e19] [cursor=pointer]:
+          - generic [ref=e20]: ⬡
+          - text: Portals
+        - button "◎ Profile" [ref=e21] [cursor=pointer]:
+          - generic [ref=e22]: ◎
+          - text: Profile
+        - button "◈ CV Builder" [active] [ref=e23] [cursor=pointer]:
+          - generic [ref=e24]: ◈
+          - text: CV Builder
+        - 'button "{} Developer" [ref=e25] [cursor=pointer]':
+          - generic [ref=e26]: "{}"
+          - text: Developer
+      - generic [ref=e28]:
+        - generic [ref=e29]: J
+        - generic [ref=e30]: devarajanchandu@gmail.com
+        - button "⏻" [ref=e31] [cursor=pointer]
+    - main [ref=e32]:
+      - generic [ref=e33]:
+        - generic [ref=e34]: CV Builder
+        - generic [ref=e35]:
+          - generic [ref=e38]: Idle
+          - button "▶ Run Agent" [ref=e39] [cursor=pointer]
+      - generic [ref=e74]:
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - generic [ref=e77]: Template
+            - generic [ref=e78]:
+              - button "Classic" [ref=e79] [cursor=pointer]
+              - button "Modern" [ref=e80] [cursor=pointer]
+              - button "Minimal" [ref=e81] [cursor=pointer]
+            - generic [ref=e83]:
+              - button "1 Page" [ref=e84] [cursor=pointer]
+              - button "2 Pages" [ref=e85] [cursor=pointer]
+            - generic [ref=e86]:
+              - button "↺ Reset" [ref=e87] [cursor=pointer]
+              - button "⬇ Download PDF" [ref=e88] [cursor=pointer]
+          - iframe [ref=e90]:
+            - generic [active] [ref=f3e1]:
+              - generic [ref=f3e2]: JAI CHANDRA KUMAR DEVARAJAN
+              - generic [ref=f3e3]:
+                - link "devarajanchandu@gmail.com" [ref=f3e4] [cursor=pointer]:
+                  - /url: mailto:devarajanchandu@gmail.com
+                - text: "| 9663397727 | Bangalore, India |"
+                - strong [ref=f3e5]: Immediate Joinee
+              - generic [ref=f3e6]:
+                - link "LinkedIn" [ref=f3e7] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/in/devarajan241981/
+                - text: "|"
+                - link "GitHub" [ref=f3e8] [cursor=pointer]:
+                  - /url: https://github.com/Devarajan241981
+                - text: "|"
+                - link "Portfolio" [ref=f3e9] [cursor=pointer]:
+                  - /url: https://devarajan241981.github.io/my-portfolio/
+              - heading "Professional Summary" [level=2] [ref=f3e11]
+              - generic [ref=f3e12]: Computer Science Graduate (B.E., June 2026) with 9 months of production internship experience as a Full Stack Developer and Technical Lead at a product startup. Specializes in Python, Django, FastAPI, and REST API development. Led a team of 4, designed microservices, optimized PostgreSQL, and shipped Docker CI/CD pipelines. Immediately available, no notice period.
+              - heading "Technical Skills" [level=2] [ref=f3e13]
+              - generic [ref=f3e14]:
+                - strong [ref=f3e15]: "Languages:"
+                - text: Python, JavaScript, Java, C++
+              - generic [ref=f3e16]:
+                - strong [ref=f3e17]: "Backend:"
+                - text: Django, Django REST Framework (DRF), FastAPI, Node.js, REST API Development, Microservices
+              - generic [ref=f3e18]:
+                - strong [ref=f3e19]: "Frontend:"
+                - text: React.js, Next.js, MERN Stack
+              - generic [ref=f3e20]:
+                - strong [ref=f3e21]: "Databases:"
+                - text: PostgreSQL (Optimization), Redis, MongoDB
+              - generic [ref=f3e22]:
+                - strong [ref=f3e23]: "Cloud & DevOps:"
+                - text: AWS (EC2, Lambda), GCP, Docker, CI/CD Pipelines, GitHub Actions
+              - generic [ref=f3e24]:
+                - strong [ref=f3e25]: "AI & Automation:"
+                - text: OpenAI API, Gemini API, n8n, Make.com, Prompt Engineering, Webhooks
+              - generic [ref=f3e26]:
+                - strong [ref=f3e27]: "Tools:"
+                - text: Git, GitLab, Jira, Postman, Selenium, Cypress, Agile/Scrum, Technical Leadership
+              - heading "Industry Experience" [level=2] [ref=f3e28]
+              - generic [ref=f3e29]:
+                - generic [ref=f3e30]:
+                  - generic [ref=f3e31]: Full Stack Developer Intern
+                  - generic [ref=f3e32]: Oct 2025 – Present
+                - generic [ref=f3e33]:
+                  - link "Netpy Technologies" [ref=f3e34] [cursor=pointer]:
+                    - /url: https://netpy.in/
+                  - text: ·
+                  - emphasis [ref=f3e35]: Bangalore
+                  - text: · Tech Lead & Project Manager
+                - list [ref=f3e36]:
+                  - listitem [ref=f3e37]: Led a team of 4 engineers, owning end-to-end architecture, sprint planning, and delivery for production-grade client projects.
+                  - listitem [ref=f3e38]: Engineered scalable REST APIs using Django REST Framework and FastAPI for high-traffic production environments.
+                  - listitem [ref=f3e39]: Optimized PostgreSQL with targeted indexing and query refactoring, delivering measurable performance gains across services.
+                  - listitem [ref=f3e40]: Established Docker-based CI/CD pipelines with GitHub Actions, enabling fast and reliable continuous delivery to production.
+                  - listitem [ref=f3e41]: Implemented JWT authentication, Redis caching, and RBAC for granular access control across distributed microservices.
+              - heading "Projects" [level=2] [ref=f3e42]
+              - generic [ref=f3e43]:
+                - generic [ref=f3e44]:
+                  - text: StackSense – Observability & Monitoring Platform (Founder)
+                  - link "stacksense.in ↗" [ref=f3e45] [cursor=pointer]:
+                    - /url: https://www.stacksense.in/
+                - list [ref=f3e46]:
+                  - listitem [ref=f3e47]: Engineered distributed microservices monitoring using real-time event triggers for metrics aggregation.
+                  - listitem [ref=f3e48]: Built telemetry pipelines for anomaly detection and dependency mapping to optimize performance.
+              - generic [ref=f3e49]:
+                - generic [ref=f3e50]:
+                  - text: Gill Organics – Organic Delivery Platform (Production · Django + React)
+                  - link "gillorganics.com/about-us ↗" [ref=f3e51] [cursor=pointer]:
+                    - /url: https://www.gillorganics.com/about-us
+                - list [ref=f3e52]:
+                  - listitem [ref=f3e53]: Built Django/React e-commerce platform with JWT auth, Redis caching, and PostgreSQL optimization.
+                  - listitem [ref=f3e54]: Developed high-throughput REST APIs reducing catalog/tracking latency; improved transaction reliability by 6%.
+              - generic [ref=f3e55]:
+                - generic [ref=f3e56]:
+                  - text: Microservices E-Commerce Platform (DRF + React + Docker)
+                  - link "github.com/Devarajan241981 ↗" [ref=f3e57] [cursor=pointer]:
+                    - /url: https://github.com/Devarajan241981/Ecommerce-online-shopping-webapp
+                - list [ref=f3e58]:
+                  - listitem [ref=f3e59]: Spearheaded DRF + React microservices with RBAC; Docker cut deploy time 26%, PostgreSQL latency -10%.
+                  - listitem [ref=f3e60]: Decoupled inventory and order services, improving scalability by 20% with independent deployments.
+              - generic [ref=f3e61]:
+                - generic [ref=f3e62]:
+                  - text: AI Agent Observability & Cost Tracking Pipeline (n8n + OpenAI)
+                  - link "meetingassistant.app.n8n.cloud/workflow ↗" [ref=f3e63] [cursor=pointer]:
+                    - /url: https://meetingassistant.app.n8n.cloud/workflow/p5i3Fm3m2FlJuxKt
+                - list [ref=f3e64]:
+                  - listitem [ref=f3e65]: Built n8n pipeline to track LLM API costs and agent traces with real-time OpenAI/Gemini alerts.
+              - generic [ref=f3e66]:
+                - generic [ref=f3e67]:
+                  - text: Confidential Stock Trading Platform (VM-based · Security-focused)
+                  - link "github.com/Devarajan241981 ↗" [ref=f3e68] [cursor=pointer]:
+                    - /url: https://github.com/Devarajan241981/stock-exchange-pro-v1
+                - list [ref=f3e69]:
+                  - listitem [ref=f3e70]: Built VM-based trading with encrypted transactions and secure inter-node protocols; security +5%.
+                  - listitem [ref=f3e71]: Designed isolated execution infrastructure for financial data integrity and secure processing.
+              - heading "Education" [level=2] [ref=f3e72]
+              - generic [ref=f3e73]:
+                - generic [ref=f3e74]: S.E.A College of Engineering, Bangalore 2022 – Jun 2026
+                - generic [ref=f3e75]: RK Vision PU College 2020 – 2022
+                - generic [ref=f3e76]: B.E. – Computer Science & Engineering PUC – PCMB
+              - heading "Certifications & Achievements" [level=2] [ref=f3e77]
+              - generic [ref=f3e78]:
+                - generic [ref=f3e79]:
+                  - generic [ref=f3e80]:
+                    - text: •
+                    - link "Introduction to Data Science – Cisco ↗" [ref=f3e81] [cursor=pointer]:
+                      - /url: https://drive.google.com/file/d/1AciWqMJtv9o_eHO6u4nHgraWd4rIObbT/view
+                  - generic [ref=f3e82]:
+                    - text: •
+                    - link "Advanced Software Engineering – Walmart ↗" [ref=f3e83] [cursor=pointer]:
+                      - /url: https://drive.google.com/file/d/1J_Fb9t7Ax8k2f3nWt4iOUFWHmSegoL6L/view
+                  - generic [ref=f3e84]:
+                    - text: •
+                    - link "AWS EC2 & Lambda – Simplilearn ↗" [ref=f3e85] [cursor=pointer]:
+                      - /url: https://drive.google.com/file/d/1hgLFREQmIhTuIF2p5Nca3COz083tWeeR/view
+                - generic [ref=f3e86]:
+                  - generic [ref=f3e87]:
+                    - text: •
+                    - link "Regional Round Winner – TCS TechBytes ↗" [ref=f3e88] [cursor=pointer]:
+                      - /url: https://drive.google.com/file/d/1ldoSmaEaMSfjrrKL-_v6PPIFklIPfdT7/view
+                  - generic [ref=f3e89]: • Solved 100+ DSA problems on competitive platforms
+                  - generic [ref=f3e90]: • University Hackathon Finalist – S.E.A College
+              - heading "Publications" [level=2] [ref=f3e91]
+              - generic [ref=f3e92]:
+                - text: •
+                - link "Confidential Stock Trading on Encrypted VM's – International Journal For Multidisciplinary Research (IJFMR), 2025 ↗" [ref=f3e93] [cursor=pointer]:
+                  - /url: https://www.ijfmr.com/papers/2025/6/60468.pdf
+        - generic [ref=e92]:
+          - generic [ref=e93]: Tailor to Job Description
+          - generic [ref=e94]: Paste a JD and AI will rewrite your summary + reorder your skills to match it.
+          - 'textbox "Paste the full job description here… Example: We are looking for a Backend Python Developer with experience in FastAPI, Django, PostgreSQL and AWS. The ideal candidate has 1-3 years of experience building REST APIs and is comfortable with Docker and CI/CD pipelines…" [ref=e95]':
+            - /placeholder: "Paste the full job description here…\n\nExample:\nWe are looking for a Backend Python Developer with experience in FastAPI, Django, PostgreSQL and AWS. The ideal candidate has 1-3 years of experience building REST APIs and is comfortable with Docker and CI/CD pipelines…"
+          - button "✨ Tailor with AI" [ref=e97] [cursor=pointer]

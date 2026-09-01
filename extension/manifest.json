@@ -1,0 +1,60 @@
+{
+  "manifest_version": 3,
+  "name": "SLAVE — Auto Job Filler",
+  "version": "3.0.0",
+  "description": "Auto-fills job application forms using your SLAVE profile. Opens as a side panel.",
+  "permissions": ["storage", "activeTab", "scripting", "sidePanel", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.greenhouse.io/*",
+        "*://*.lever.co/*",
+        "*://*.ashbyhq.com/*",
+        "*://*.linkedin.com/*",
+        "*://*.naukri.com/*",
+        "*://*.wellfound.com/*",
+        "*://*.workatastartup.com/*",
+        "*://*.indeed.com/*",
+        "*://*.internshala.com/*",
+        "*://*.cutshort.io/*",
+        "*://*.instahyre.com/*",
+        "*://*.remoteok.com/*",
+        "*://*.careers.microsoft.com/*",
+        "*://*.jobs.apple.com/*",
+        "*://*.boards.greenhouse.io/*",
+        "*://*.job-boards.greenhouse.io/*",
+        "*://jobs.lever.co/*",
+        "*://apply.workable.com/*",
+        "*://apply.comeet.co/*",
+        "*://*.infosys.com/*",
+        "*://*.career.infosys.com/*",
+        "*://*.myworkdayjobs.com/*",
+        "*://*.smartrecruiters.com/*",
+        "*://*.taleo.net/*",
+        "*://*.successfactors.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Open SLAVE Panel",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

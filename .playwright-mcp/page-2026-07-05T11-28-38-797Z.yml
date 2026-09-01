@@ -1,0 +1,335 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e4]: SLAVE
+    - generic [ref=e5]:
+      - link "Features" [ref=e6] [cursor=pointer]:
+        - /url: "#features"
+      - link "How it works" [ref=e7] [cursor=pointer]:
+        - /url: "#howitworks"
+      - link "Pricing" [ref=e8] [cursor=pointer]:
+        - /url: "#pricing"
+    - generic [ref=e9]:
+      - button "Sign in" [ref=e10] [cursor=pointer]
+      - button "Get started →" [ref=e11] [cursor=pointer]:
+        - text: Get started
+        - generic [ref=e12]: →
+  - generic [ref=e13]:
+    - generic [ref=e14]: Now in early access — free to start
+    - heading "Apply to 1,000+ jobs while you sleep." [level=1] [ref=e16]:
+      - text: Apply to 1,000+ jobs
+      - text: while you sleep.
+    - paragraph [ref=e17]: SLAVE is your autonomous job application agent. It scrapes thousands of job boards, scores every match, and submits applications 24/7 — so you don't have to.
+    - generic [ref=e18]:
+      - button "Start for free →" [ref=e19] [cursor=pointer]:
+        - text: Start for free
+        - generic [ref=e20]: →
+      - button "See how it works" [ref=e21] [cursor=pointer]
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - generic [ref=e24]: "1"
+        - generic [ref=e25]: Applications / hour
+      - generic [ref=e26]:
+        - generic [ref=e27]: "1"
+        - generic [ref=e28]: Companies scraped
+      - generic [ref=e29]:
+        - generic [ref=e30]: "7"
+        - generic [ref=e31]: Job portals
+      - generic [ref=e32]:
+        - generic [ref=e33]: AES‑256
+        - generic [ref=e34]: Encrypted credentials
+  - generic [ref=e36]:
+    - generic [ref=e37]:
+      - generic [ref=e38]: Live demo
+      - generic [ref=e39]: Watch it work in real time
+      - generic [ref=e40]: From portal setup to final results — here's every step your agent takes.
+    - generic [ref=e41]:
+      - button "Step 1 · Connect" [ref=e42] [cursor=pointer]
+      - button "Step 2 · Run Agent" [ref=e43] [cursor=pointer]
+      - button "Step 3 · Results" [ref=e44] [cursor=pointer]
+    - generic [ref=e50]:
+      - generic [ref=e56]: localhost:8080/#portals
+      - generic [ref=e57]:
+        - generic [ref=e58]: Portal Credentials
+        - generic [ref=e59]: Connect your accounts. Passwords encrypted AES-256 before storage.
+        - generic [ref=e60]:
+          - generic [ref=e61]:
+            - generic [ref=e62]:
+              - generic [ref=e64]: in
+              - generic [ref=e65]:
+                - generic [ref=e66]: LinkedIn
+                - generic [ref=e67]: jai@seaedu.ac.in
+            - generic [ref=e70]: Connected
+          - generic [ref=e71]:
+            - generic [ref=e72]:
+              - generic [ref=e74]: naukri
+              - generic [ref=e75]:
+                - generic [ref=e76]: Naukri
+                - generic [ref=e77]: jai@seaedu.ac.in
+            - generic [ref=e80]: Connected
+          - generic [ref=e81]:
+            - generic [ref=e82]:
+              - generic [ref=e84]: indeed
+              - generic [ref=e85]:
+                - generic [ref=e86]: Indeed
+                - generic [ref=e87]: jai@seaedu.ac.in
+            - generic [ref=e90]: Connected
+          - generic [ref=e91]:
+            - generic [ref=e94]:
+              - generic [ref=e95]: Wellfound + 3 more
+              - generic [ref=e96]: Not connected yet
+            - button "+ Connect" [ref=e97] [cursor=pointer]
+  - generic [ref=e102]:
+    - generic [ref=e103]:
+      - generic [ref=e104]: Features
+      - generic [ref=e105]: Everything you need to land your next role
+      - generic [ref=e106]: From scraping to submission, SLAVE handles every step of your job search — automatically.
+    - generic [ref=e107]:
+      - generic [ref=e108]:
+        - img [ref=e110]
+        - generic [ref=e113]: Multi-portal automation
+        - generic [ref=e114]: Applies across LinkedIn, Naukri, Indeed, Wellfound, Internshala, CutShort, and Instahyre in a single run.
+      - generic [ref=e115]:
+        - img [ref=e117]
+        - generic [ref=e120]: Intelligent job scoring
+        - generic [ref=e121]: Every job is scored 0–100 against your skills, experience, location, and salary — only high-match roles get applied.
+      - generic [ref=e122]:
+        - img [ref=e124]
+        - generic [ref=e126]: AI resume tailoring
+        - generic [ref=e127]: Uses OpenAI to rewrite your resume summary and skills section to match each JD — increasing ATS pass rate significantly.
+      - generic [ref=e128]:
+        - img [ref=e130]
+        - generic [ref=e134]: Real-time tracking
+        - generic [ref=e135]: Every application is logged with company, role, score, portal, and status. Filter, search, and review anytime.
+      - generic [ref=e136]:
+        - img [ref=e138]
+        - generic [ref=e142]: AES-256 encryption
+        - generic [ref=e143]: All portal passwords and API keys are AES-256 encrypted before storage. We never see your credentials in plaintext.
+      - generic [ref=e144]:
+        - img [ref=e146]
+        - generic [ref=e149]: CLI + Python SDK
+        - generic [ref=e150]: Run from your terminal or automate with cron. The Python SDK integrates into any script or pipeline seamlessly.
+  - generic [ref=e152]:
+    - generic [ref=e153]:
+      - generic [ref=e154]: How it works
+      - generic [ref=e155]: Set up once. Run forever.
+      - generic [ref=e156]: Three steps to fully automated job applications.
+    - generic [ref=e157]:
+      - generic [ref=e158]:
+        - generic [ref=e159]: "1"
+        - generic [ref=e160]: Build your profile
+        - generic [ref=e161]: Add skills, education, salary expectations, and job preferences. Connect your portal credentials — encrypted and safe.
+      - generic [ref=e162]:
+        - generic [ref=e163]: "2"
+        - generic [ref=e164]: Upload your resume
+        - generic [ref=e165]: Upload one or more PDFs. Label them — SLAVE picks the best one per JD, and can tailor it with AI on the fly.
+      - generic [ref=e166]:
+        - generic [ref=e167]: "3"
+        - generic [ref=e168]: Hit Run
+        - generic [ref=e169]: Click "Run Agent" or schedule a daily cron job. SLAVE applies to hundreds of matching jobs while you focus elsewhere.
+  - generic [ref=e171]:
+    - generic [ref=e172]:
+      - generic [ref=e173]: Pricing
+      - generic [ref=e174]: Start free. Grow at your pace.
+      - generic [ref=e175]: Start applying for free. Add your own AI key to unlock full automation. Go fully managed for hands-off, scale-ready runs.
+    - generic [ref=e176]:
+      - generic [ref=e177]:
+        - generic [ref=e178]: Starter
+        - generic [ref=e179]: $0
+        - generic [ref=e180]: forever · no card required
+        - list [ref=e181]:
+          - listitem [ref=e182]: ✓ 20 applications / day
+          - listitem [ref=e183]: ✓ 1 resume upload
+          - listitem [ref=e184]: ✓ All 7 portals
+          - listitem [ref=e185]: ✓ Application tracking & logs
+          - listitem [ref=e186]: — AI resume tailoring
+          - listitem [ref=e187]: — Managed runs (cooling time)
+        - button "Get started free" [ref=e188] [cursor=pointer]
+        - generic [ref=e189]: No credit card · upgrade anytime in app
+      - generic [ref=e190]:
+        - generic [ref=e191]: MOST POPULAR
+        - generic [ref=e192]: Pro — BYO Key
+        - generic [ref=e193]: $9
+        - generic [ref=e194]: per month · billed monthly
+        - list [ref=e195]:
+          - listitem [ref=e196]: ✓ Unlimited applications
+          - listitem [ref=e197]: ✓ 5 resume uploads
+          - listitem [ref=e198]: ✓ All 7 portals
+          - listitem [ref=e199]: ✓ AI resume tailoring
+          - listitem [ref=e200]: ✓ Bring your own OpenAI key
+          - listitem [ref=e201]: ✓ CLI + Python SDK access
+        - button "Start free → upgrade in app" [ref=e202] [cursor=pointer]
+        - generic [ref=e203]: You supply your OpenAI API key
+      - generic [ref=e204]:
+        - generic [ref=e205]: Scale — Managed
+        - generic [ref=e206]: $29
+        - generic [ref=e207]: per month · billed monthly
+        - list [ref=e208]:
+          - listitem [ref=e209]: ✓ Unlimited applications
+          - listitem [ref=e210]: ✓ Unlimited resumes
+          - listitem [ref=e211]: ✓ All 7 portals + custom
+          - listitem [ref=e212]: ✓ AI fully managed by us
+          - listitem [ref=e213]: ✓ Smart cooling & rate control
+          - listitem [ref=e214]: ✓ Priority support
+        - button "Get started →" [ref=e215] [cursor=pointer]
+        - generic [ref=e216]: No API key needed · we handle everything
+    - generic [ref=e217]:
+      - generic [ref=e218]: What's the difference between Pro and Scale?
+      - generic [ref=e219]:
+        - strong [ref=e220]: Pro ($9)
+        - text: — you supply your own OpenAI key; SLAVE does the automation.
+        - strong [ref=e221]: Scale ($29)
+        - text: — we supply the AI and run everything with smart cooling time to keep your accounts safe. No API key required, higher throughput.
+  - generic [ref=e223]:
+    - generic [ref=e224]:
+      - generic [ref=e225]: Proven Results
+      - generic [ref=e226]: 75%+ jobs applied successfully
+      - generic [ref=e227]: In real runs, SLAVE achieves a minimum 75% successful submission rate across all portals — and improves with each AI-tailored resume.
+    - generic [ref=e228]:
+      - generic [ref=e229]:
+        - generic [ref=e230]: "0"
+        - generic [ref=e231]: Application success rate
+      - generic [ref=e232]:
+        - generic [ref=e233]: "0"
+        - generic [ref=e234]: Applications per hour
+      - generic [ref=e235]:
+        - generic [ref=e236]: "0"
+        - generic [ref=e237]: Portals supported
+      - generic [ref=e238]:
+        - generic [ref=e239]: "0"
+        - generic [ref=e240]: Avg. run time for 100+ apps
+    - generic [ref=e242]:
+      - generic [ref=e243]:
+        - generic [ref=e244]: Applications sent over time
+        - generic [ref=e245]: Sample run — growing automatically each day
+      - generic [ref=e246]:
+        - generic [ref=e249]: Applied
+        - generic [ref=e252]: Success
+  - generic [ref=e256]:
+    - generic [ref=e257]:
+      - generic [ref=e258]: The Business Case
+      - generic [ref=e259]:
+        - text: If it hits 75% success,
+        - text: this becomes fundable.
+      - paragraph [ref=e260]: Every job seeker spends 10–20 hours a week on applications. SLAVE collapses that to zero. At scale — even at $9/month — with 10,000 users that's $90K MRR. With our own AI model and portal partnerships, margin is 80%+.
+      - generic [ref=e261]:
+        - generic [ref=e268]:
+          - generic [ref=e269]: Android APK — run agent from your phone
+          - generic [ref=e270]: Schedule daily runs on your Android device. No laptop needed. PlayStore listing planned post-beta.
+        - generic [ref=e276]:
+          - generic [ref=e277]: Proprietary AI model — coming soon
+          - generic [ref=e278]: We're training a fine-tuned model on job descriptions to replace OpenAI costs — giving us 80%+ margins.
+        - generic [ref=e285]:
+          - generic [ref=e286]: Stripe payments — live checkout
+          - generic [ref=e287]: Pro and Scale plans billed monthly via Stripe. Cancel anytime. First month free for early users.
+    - generic [ref=e288]:
+      - generic [ref=e290]:
+        - generic [ref=e291]: 0%
+        - generic [ref=e292]: Successful submission rate
+      - generic [ref=e293]:
+        - generic [ref=e294]:
+          - generic [ref=e295]: "73"
+          - generic [ref=e296]: Applied
+        - generic [ref=e297]:
+          - generic [ref=e298]: "12"
+          - generic [ref=e299]: Skipped / CAPTCHAs
+  - generic [ref=e302]:
+    - generic [ref=e305]:
+      - generic [ref=e306]:
+        - generic [ref=e307]: 9:41
+        - generic [ref=e309]: ▂▄▆
+      - generic [ref=e310]:
+        - generic [ref=e311]: SLAVE Agent
+        - generic [ref=e312]: Run in progress…
+        - generic [ref=e313]:
+          - generic [ref=e314]:
+            - generic [ref=e315]: "47"
+            - generic [ref=e316]: APPLIED
+          - generic [ref=e317]:
+            - generic [ref=e318]: 83%
+            - generic [ref=e319]: SUCCESS
+        - generic [ref=e320]:
+          - text: ✓ LinkedIn EasyApply [88]
+          - text: ✓ Naukri Applied [91]
+          - text: ✓ Indeed Applied [85]
+          - text: … 44 more
+        - generic [ref=e321]: ● AGENT RUNNING
+    - generic [ref=e322]:
+      - generic [ref=e323]: Mobile App
+      - generic [ref=e324]:
+        - text: Apply from anywhere.
+        - text: Even your phone.
+      - paragraph [ref=e325]: The SLAVE Android app lets you trigger runs, monitor applications, and review logs from your pocket. Schedule daily automation without keeping your laptop on.
+      - generic [ref=e326]:
+        - generic [ref=e327]:
+          - generic [ref=e328]: ✓
+          - text: One-tap "Run Agent" button
+        - generic [ref=e329]:
+          - generic [ref=e330]: ✓
+          - text: Real-time notifications per application
+        - generic [ref=e331]:
+          - generic [ref=e332]: ✓
+          - text: Daily scheduler — runs at 7am automatically
+        - generic [ref=e333]:
+          - generic [ref=e334]: ✓
+          - text: Download APK now — PlayStore coming soon
+      - generic [ref=e335]:
+        - button "Download APK (beta)" [ref=e336] [cursor=pointer]
+        - button "Notify me on PlayStore →" [ref=e337] [cursor=pointer]
+  - generic [ref=e339]:
+    - generic [ref=e340]:
+      - generic [ref=e341]:
+        - generic [ref=e342]: Learn & Build
+        - generic [ref=e343]: Documentation & Blog
+      - link "View all articles →" [ref=e344] [cursor=pointer]:
+        - /url: "#"
+    - generic [ref=e345]:
+      - generic [ref=e354] [cursor=pointer]:
+        - generic [ref=e355]: Getting Started
+        - generic [ref=e356]: Set up SLAVE and run your first 100 applications in 15 minutes
+        - generic [ref=e357]: Install, connect LinkedIn & Naukri, upload your resume — then hit run. Step-by-step guide.
+        - generic [ref=e358]: 5 min read · Setup guide
+      - generic [ref=e366] [cursor=pointer]:
+        - generic [ref=e367]: AI & Scoring
+        - generic [ref=e368]: How SLAVE scores jobs 0–100 and decides what to apply to
+        - generic [ref=e369]: Deep dive into the scoring algorithm — skills matching, location bias, salary filters, and keyword exclusions.
+        - generic [ref=e370]: 8 min read · Technical deep dive
+      - generic [ref=e378] [cursor=pointer]:
+        - generic [ref=e379]: Case Study
+        - generic [ref=e380]: I applied to 2,000 jobs in a week. Here's what happened.
+        - generic [ref=e381]: A real user ran SLAVE for 7 days straight. 73% success rate, 14 interview calls, 2 offers.
+        - generic [ref=e382]: 12 min read · Case study
+  - generic [ref=e385]:
+    - generic [ref=e386]: Payments
+    - generic [ref=e387]: Secure checkout via Stripe
+    - paragraph [ref=e388]: All plans are billed via Stripe — the same payment infrastructure trusted by Amazon, Google, and Shopify. Cancel anytime, no questions asked.
+    - generic [ref=e389]:
+      - generic [ref=e390]:
+        - img [ref=e391]
+        - generic [ref=e395]: 256-bit SSL encryption
+      - generic [ref=e396]:
+        - img [ref=e397]
+        - generic [ref=e400]: Visa, Mastercard, UPI, GPay
+      - generic [ref=e401]:
+        - img [ref=e402]
+        - generic [ref=e405]: Cancel anytime, instant refund
+    - button "Start free — upgrade later →" [ref=e406] [cursor=pointer]
+  - generic [ref=e408]:
+    - heading "Ready to automate your job search?" [level=2] [ref=e409]
+    - paragraph [ref=e410]: Create a free account and start applying in under 5 minutes.
+    - button "Create free account →" [ref=e411] [cursor=pointer]:
+      - text: Create free account
+      - generic [ref=e412]: →
+  - generic [ref=e413]:
+    - generic [ref=e414]: SLAVE
+    - generic [ref=e415]:
+      - link "Features" [ref=e416] [cursor=pointer]:
+        - /url: "#features"
+      - link "How it works" [ref=e417] [cursor=pointer]:
+        - /url: "#howitworks"
+      - link "Pricing" [ref=e418] [cursor=pointer]:
+        - /url: "#pricing"
+      - link "Results" [ref=e419] [cursor=pointer]:
+        - /url: "#traction"
+      - link "Blog" [ref=e420] [cursor=pointer]:
+        - /url: "#blog"
+    - generic [ref=e421]: Autonomous job application agent · Built for job seekers · © 2026 SLAVE · Android APK in beta

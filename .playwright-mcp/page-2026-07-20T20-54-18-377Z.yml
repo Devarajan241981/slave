@@ -1,0 +1,47 @@
+- generic [ref=e2]:
+  - list [ref=e4]:
+    - listitem [ref=e5]:
+      - link "Sarvam" [ref=e6] [cursor=pointer]:
+        - /url: https://www.sarvam.ai/
+        - img "Sarvam" [ref=e7]
+    - listitem [ref=e8]:
+      - link "Back to Sarvam’s Job Listings" [ref=e9] [cursor=pointer]:
+        - /url: /sarvam
+        - img [ref=e10]
+    - listitem
+  - generic [ref=e12]:
+    - heading "Backend Engineer, API Team" [level=1] [ref=e14]
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - heading "Location" [level=2] [ref=e18]
+          - paragraph [ref=e19]: Bengaluru
+        - generic [ref=e20]:
+          - heading "Employment Type" [level=2] [ref=e21]
+          - paragraph [ref=e22]: Full time
+        - generic [ref=e23]:
+          - heading "Location Type" [level=2] [ref=e24]
+          - paragraph [ref=e25]: On-site
+        - generic [ref=e26]:
+          - heading "Department" [level=2] [ref=e27]
+          - paragraph [ref=e28]: Engineering
+      - generic [ref=e29]:
+        - tablist [ref=e30]:
+          - tab "Overview" [ref=e31] [cursor=pointer]
+          - tab "Application" [selected] [ref=e32] [cursor=pointer]
+        - tabpanel "Application" [ref=e34]:
+          - generic [ref=e36]:
+            - img [ref=e37]
+            - paragraph [ref=e42]: Fetching application form
+  - contentinfo [ref=e43]:
+    - link "Learn more about Ashby" [ref=e44] [cursor=pointer]:
+      - /url: https://www.ashbyhq.com
+      - generic [ref=e45]: Powered by
+      - img "Ashby" [ref=e46]
+    - paragraph [ref=e52]:
+      - link "Privacy Policy" [ref=e53] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/privacy
+      - link "Security" [ref=e54] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/security
+      - link "Vulnerability Disclosure" [ref=e55] [cursor=pointer]:
+        - /url: https://www.ashbyhq.com/disclosure

@@ -1,0 +1,243 @@
+- generic [active] [ref=e1]:
+  - text: · · · · · · · · · · · · ✓ ✓ ✓ ✓ — — ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]: SLAVE
+        - generic [ref=e7]: BETA
+      - navigation [ref=e8]:
+        - generic [ref=e9]: Discover
+        - button "▦ Dashboard" [ref=e10] [cursor=pointer]:
+          - generic [ref=e11]: ▦
+          - text: Dashboard
+        - button "Jobs NEW" [ref=e12] [cursor=pointer]:
+          - img [ref=e14]
+          - text: Jobs
+          - generic [ref=e17]: NEW
+        - button "☰ Applications" [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]: ☰
+          - text: Applications
+        - button "▶ Agent Runs" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: ▶
+          - text: Agent Runs
+        - generic [ref=e22]: Workspace
+        - button "◫ Resumes" [ref=e23] [cursor=pointer]:
+          - generic [ref=e24]: ◫
+          - text: Resumes
+        - button "⬡ Portals" [ref=e25] [cursor=pointer]:
+          - generic [ref=e26]: ⬡
+          - text: Portals
+        - button "◎ Profile" [ref=e27] [cursor=pointer]:
+          - generic [ref=e28]: ◎
+          - text: Profile
+        - button "◈ CV Builder" [ref=e29] [cursor=pointer]:
+          - generic [ref=e30]: ◈
+          - text: CV Builder
+        - 'button "{} Developer" [ref=e31] [cursor=pointer]':
+          - generic [ref=e32]: "{}"
+          - text: Developer
+      - generic [ref=e34]:
+        - generic [ref=e35]: J
+        - generic [ref=e36]: devarajanchandu@gmail.com
+        - button "⏻" [ref=e37] [cursor=pointer]
+    - main [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]:
+          - button "Toggle sidebar" [ref=e41] [cursor=pointer]:
+            - img [ref=e42]
+          - generic [ref=e46]: Jobs
+        - generic [ref=e47]:
+          - generic [ref=e50]: Idle
+          - button "▶ Run Agent" [ref=e51] [cursor=pointer]
+      - generic [ref=e95]:
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - img [ref=e98]
+            - textbox "Search jobs..." [ref=e101]
+          - generic [ref=e102]:
+            - generic [ref=e103] [cursor=pointer]: For you
+            - generic [ref=e104] [cursor=pointer]: Recent
+            - generic [ref=e105] [cursor=pointer]: Skipped
+            - generic [ref=e106] [cursor=pointer]: Saved
+          - generic [ref=e107]:
+            - generic [ref=e108] [cursor=pointer]:
+              - img [ref=e109]
+              - text: India
+            - generic [ref=e111] [cursor=pointer]: Work
+            - generic [ref=e112] [cursor=pointer]: Type
+            - generic [ref=e113] [cursor=pointer]: 24h posted
+            - generic [ref=e114] [cursor=pointer]: Urgent
+            - generic [ref=e115] [cursor=pointer]: × Clear
+          - generic [ref=e116]:
+            - generic [ref=e117] [cursor=pointer]: Backend Engineer
+            - generic [ref=e118] [cursor=pointer]: Full Stack Developer
+            - generic [ref=e119] [cursor=pointer]: AI/ML Engineer
+            - button "+ Add" [ref=e120] [cursor=pointer]
+            - button "Edit" [ref=e121] [cursor=pointer]:
+              - img [ref=e122]
+              - text: Edit
+          - generic [ref=e124]:
+            - generic [ref=e125]: ⚠ Urgent / Limited spots
+            - generic [ref=e126] [cursor=pointer]:
+              - generic [ref=e127]:
+                - generic [ref=e128]: SA
+                - generic [ref=e129]:
+                  - generic [ref=e130]: Sarvam AI
+                  - generic [ref=e131]: Mid · AI/ML · 3h ago
+                - button "Save" [ref=e132]:
+                  - img [ref=e133]
+              - generic [ref=e135]: "Aligns with your target role: AI/ML Engineer"
+              - generic [ref=e136]: AI Engineer
+              - generic [ref=e137]:
+                - img [ref=e138]
+                - text: Bangalore, IN
+              - generic [ref=e141]:
+                - generic [ref=e144]: 94%
+                - generic [ref=e145]: STRONG MATCH
+                - generic [ref=e146]: URGENT
+              - generic [ref=e147]: via LinkedIn
+            - generic [ref=e148] [cursor=pointer]:
+              - generic [ref=e149]:
+                - generic [ref=e150]: GL
+                - generic [ref=e151]:
+                  - generic [ref=e152]: GitLab
+                  - generic [ref=e153]: Mid · Engineering · 2d ago
+                - button "Save" [ref=e154]:
+                  - img [ref=e155]
+              - generic [ref=e157]: "Aligns with your target role: Backend Engineer"
+              - generic [ref=e158]: Backend Engineer (Remote)
+              - generic [ref=e159]:
+                - img [ref=e160]
+                - text: Remote, IN
+              - generic [ref=e163]:
+                - generic [ref=e166]: 90%
+                - generic [ref=e167]: STRONG MATCH
+                - generic [ref=e168]: LIMITED SPOTS
+              - generic [ref=e169]: via Indeed
+            - generic [ref=e170]: All matches
+            - generic [ref=e171] [cursor=pointer]:
+              - generic [ref=e172]:
+                - generic [ref=e173]: RA
+                - generic [ref=e174]:
+                  - generic [ref=e175]: Razorpay
+                  - generic [ref=e176]: Mid · Engineering · 2d ago
+                - button "Save" [ref=e177]:
+                  - img [ref=e178]
+              - generic [ref=e180]: "Aligns with your target role: Backend Engineer"
+              - generic [ref=e181]: Backend SDE II
+              - generic [ref=e182]:
+                - img [ref=e183]
+                - text: Bangalore, IN
+              - generic [ref=e186]:
+                - generic [ref=e189]: 92%
+                - generic [ref=e190]: STRONG MATCH
+              - generic [ref=e191]: via LinkedIn
+            - generic [ref=e192] [cursor=pointer]:
+              - generic [ref=e193]:
+                - generic [ref=e194]: PM
+                - generic [ref=e195]:
+                  - generic [ref=e196]: Postman
+                  - generic [ref=e197]: Mid · Engineering · 1d ago
+                - button "Save" [ref=e198]:
+                  - img [ref=e199]
+              - generic [ref=e201]: Strong fit for Backend Engineer — 6 skills align
+              - generic [ref=e202]: Python Engineer
+              - generic [ref=e203]:
+                - img [ref=e204]
+                - text: Bangalore, IN
+              - generic [ref=e207]:
+                - generic [ref=e210]: 88%
+                - generic [ref=e211]: GOOD MATCH
+              - generic [ref=e212]: via Naukri
+            - generic [ref=e213] [cursor=pointer]:
+              - generic [ref=e214]:
+                - generic [ref=e215]: ME
+                - generic [ref=e216]:
+                  - generic [ref=e217]: Meesho
+                  - generic [ref=e218]: Mid · Engineering · 5h ago
+                - button "Save" [ref=e219]:
+                  - img [ref=e220]
+              - generic [ref=e222]: Strong fit — 5 skills align
+              - generic [ref=e223]: SWE-II Backend
+              - generic [ref=e224]:
+                - img [ref=e225]
+                - text: Bangalore, IN
+              - generic [ref=e228]:
+                - generic [ref=e231]: 85%
+                - generic [ref=e232]: GOOD MATCH
+              - generic [ref=e233]: via Wellfound
+            - generic [ref=e234] [cursor=pointer]:
+              - generic [ref=e235]:
+                - generic [ref=e236]: ZE
+                - generic [ref=e237]:
+                  - generic [ref=e238]: Zepto
+                  - generic [ref=e239]: Mid · Engineering · 1d ago
+                - button "Save" [ref=e240]:
+                  - img [ref=e241]
+              - generic [ref=e243]: "Matches your target role: Backend Engineer"
+              - generic [ref=e244]: Backend Engineer
+              - generic [ref=e245]:
+                - img [ref=e246]
+                - text: Mumbai, IN
+              - generic [ref=e249]:
+                - generic [ref=e252]: 82%
+                - generic [ref=e253]: GOOD MATCH
+              - generic [ref=e254]: via CutShort
+        - generic [ref=e264]:
+          - generic [ref=e265]:
+            - generic [ref=e266]: SA
+            - generic [ref=e267]:
+              - generic [ref=e268]: Sarvam AI
+              - generic [ref=e269]: Bangalore, IN · Mid
+            - button "Save job" [ref=e270] [cursor=pointer]:
+              - img [ref=e271]
+          - generic [ref=e273]: AI Engineer
+          - generic [ref=e274]:
+            - generic [ref=e275]:
+              - img [ref=e276]
+              - text: Bangalore, IN
+            - generic [ref=e279]: Mid-level
+            - generic [ref=e280]: Posted 3h ago
+          - generic [ref=e281]:
+            - button "Apply with CV" [ref=e282] [cursor=pointer]:
+              - img [ref=e283]
+              - text: Apply with CV
+            - button "Cover letter" [ref=e285] [cursor=pointer]:
+              - img [ref=e286]
+              - text: Cover letter
+          - generic [ref=e289]:
+            - generic [ref=e290]:
+              - generic [ref=e292]: 94%
+              - generic [ref=e293]:
+                - generic [ref=e294]: Strong fit
+                - generic [ref=e295]: "Aligns with your target role: AI/ML Engineer"
+              - generic [ref=e296] [cursor=pointer]: WHY YOU MATCH
+            - generic [ref=e297]:
+              - img [ref=e299]
+              - generic [ref=e302]:
+                - generic [ref=e303]: Role fit
+                - generic [ref=e304]: You're targeting AI/ML Engineer — this is an exact role match.
+            - generic [ref=e305]:
+              - img [ref=e307]
+              - generic [ref=e310]:
+                - generic [ref=e311]: Experience
+                - generic [ref=e312]: Your experience working with AI tools and API integrations is relevant here.
+          - generic [ref=e313]:
+            - generic [ref=e314] [cursor=pointer]: Overview
+            - generic [ref=e315] [cursor=pointer]: Company
+            - generic [ref=e316] [cursor=pointer]:
+              - img [ref=e317]
+              - text: Original Job Post
+          - generic [ref=e320]:
+            - heading "About the role" [level=4] [ref=e321]
+            - paragraph [ref=e322]: Sarvam AI is building India's first foundational AI model for Indian languages. We need engineers passionate about NLP, large language models, and making AI accessible.
+            - heading "Responsibilities" [level=4] [ref=e323]
+            - list [ref=e324]:
+              - listitem [ref=e325]: Train and fine-tune LLMs for Indian language understanding
+              - listitem [ref=e326]: Build evaluation pipelines and benchmark datasets
+              - listitem [ref=e327]: Deploy models to production with low-latency serving
+            - heading "Requirements" [level=4] [ref=e328]
+            - list [ref=e329]:
+              - listitem [ref=e330]: Experience with PyTorch or JAX
+              - listitem [ref=e331]: Familiarity with transformer architectures
+              - listitem [ref=e332]: Strong Python and ML ops skills

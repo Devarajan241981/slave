@@ -1,0 +1,319 @@
+- generic [ref=e1]:
+  - img "Banner" [ref=e3]
+  - main [ref=e4]:
+    - generic [ref=e5]:
+      - link "Postman Logo" [ref=e7] [cursor=pointer]:
+        - /url: https://www.postman.com/company/careers/
+        - img "Postman Logo" [ref=e8]
+      - generic [ref=e9]:
+        - link "Back to jobs" [ref=e10] [cursor=pointer]:
+          - /url: https://job-boards.greenhouse.io/postman
+          - img [ref=e11]
+          - text: Back to jobs
+        - generic [ref=e14]:
+          - generic [ref=e15]:
+            - heading "Backend and System Engineer, Flows" [level=1] [ref=e16]
+            - generic [ref=e17]:
+              - img [ref=e18]
+              - generic [ref=e20]: New York, New York, United States
+          - button "Apply" [ref=e21] [cursor=pointer]
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - heading "Who Are We?" [level=2] [ref=e24]:
+              - strong [ref=e25]: Who Are We?
+            - paragraph [ref=e26]: Postman is the world’s leading API platform, used by more than 45 million+ developers and 500,000 organizations, including 98% of the Fortune 500. Postman is helping developers and professionals across the globe build the API-first world by simplifying each step of the API lifecycle and streamlining collaboration—enabling users to create better APIs, faster.
+            - paragraph [ref=e27]: The company is headquartered in San Francisco and has offices in Boston, New York, Austin, Tokyo, London, and Bangalore - where Postman was founded. Postman is privately held, with funding from Battery Ventures, BOND, Coatue, CRV, Insight Partners, and Nexus Venture Partners. Learn more at postman.com or connect with Postman on X via @getpostman.
+            - paragraph [ref=e28]:
+              - text: "P.S: We highly recommend reading"
+              - link "The \"API-First World\" graphic novel" [ref=e29] [cursor=pointer]:
+                - /url: https://api-first-world.com/
+              - text: to understand the bigger picture and our vision at Postman.
+          - generic [ref=e30]:
+            - heading "The Opportunity" [level=2] [ref=e31]:
+              - strong [ref=e32]: The Opportunity
+            - paragraph [ref=e33]:
+              - text: At Postman, we are revolutionizing the way developers build, trace, and automate API workflows with
+              - link "Postman Flows" [ref=e34] [cursor=pointer]:
+                - /url: https://www.postman.com/product/flows
+              - text: ", a powerful visual programming tool designed to simplify the development and sharing of API-powered applications. With an intuitive drag-and-drop interface, Postman Flows enables teams to collaborate and showcase their APIs regardless of technical expertise."
+            - paragraph [ref=e35]: We are looking for a Software and Systems Engineer to help scale and maintain the Flows runtime system. This system runs mission-critical automations in the cloud, with a focus on low latency, high throughput, and high availability. You’ll play a vital role in developing, deploying, and operating our backend services and infrastructure in a Kubernetes-based cloud environment.
+            - paragraph [ref=e36]: We’re looking for an experienced engineer who is excited not only about hands-on building as we ship and iterate on a weekly basis to get our product ready for GA, but who can also serve as a role model and mentor to other engineers. This role involves making key technical decisions and improvements to the system, as well as effectively making impact through influence within and across teams that span multiple time zones.
+            - paragraph [ref=e37]: If you’re driven to deliver high-quality solutions, we want you on our team!
+            - paragraph [ref=e38]:
+              - emphasis [ref=e39]: You can read more about our Flows product vision
+              - link "here" [ref=e40] [cursor=pointer]:
+                - /url: https://www.linkedin.com/pulse/building-real-world-ai-application-withapis-using-postman-rabbah-3bbbe
+                - emphasis [ref=e41]: here
+              - emphasis [ref=e42]: .
+            - heading "What You’ll Do" [level=2] [ref=e43]:
+              - strong [ref=e44]: What You’ll Do
+            - paragraph [ref=e45]:
+              - strong [ref=e46]: Backend Development & Operations
+            - list [ref=e47]:
+              - listitem [ref=e48]: Develop high-quality, responsive APIs using modern backend technologies.
+              - listitem [ref=e49]: Ensure APIs are secure and optimized for speed, scalability, and availability.
+              - listitem [ref=e50]: Maintain operational excellence through test-driven development, strong test coverage, and detailed playbooks.
+            - paragraph [ref=e51]:
+              - strong [ref=e52]: Collaboration & Teamwork
+            - list [ref=e53]:
+              - listitem [ref=e54]: Work closely with frontend engineers, designers, and product managers to design innovative backend solutions.
+              - listitem [ref=e55]: Participate in code reviews and share knowledge to maintain high code quality across the team.
+              - listitem [ref=e56]: Collaborate with the team to ensure seamless integration with Postman’s architecture.
+            - paragraph [ref=e57]:
+              - strong [ref=e58]: System Integration & Maintenance
+            - list [ref=e59]:
+              - listitem [ref=e60]: Continuously benchmark, refactor and optimize code for high performance and availability.
+              - listitem [ref=e61]: Develop tools to automate engineering workflows and ensure backend efficiency.
+              - listitem [ref=e62]: Ensure uptime, reliability, and effective troubleshooting through observability and operational support.
+            - paragraph [ref=e63]:
+              - strong [ref=e64]: Cloud Infrastructure & Management
+            - list [ref=e65]:
+              - listitem [ref=e66]: Design, build, and manage scalable, secure software and infrastructure in a Kubernetes environment across AWS, Azure, or GCP
+              - listitem [ref=e67]: Use Crossplane for multi-cloud resource management.
+              - listitem [ref=e68]: Implement Infrastructure as Code using tools like Terraform, CloudFormation, and Helm.
+            - heading "About You" [level=2] [ref=e69]:
+              - strong [ref=e70]: About You
+            - paragraph [ref=e71]: You must have a strong background in system and software development, be familiar with modern distributed systems, and have a proven track record of delivery and impact. You’ll be expected to contribute quickly and thrive in a fast-paced, dynamic environment.
+            - paragraph [ref=e72]:
+              - strong [ref=e73]: Must Have Qualifications
+              - text: ":"
+            - list [ref=e74]:
+              - listitem [ref=e75]: 8+ years of experience shipping production-level software.
+              - listitem [ref=e76]: Strong foundation in Node.js and/or Golang.
+              - listitem [ref=e77]: Proven track record of delivering impactful projects independently and as part of a team.
+              - listitem [ref=e78]: Strong hands-on experience with Kubernetes and cloud infrastructure APIs (AWS, GCP, or Azure).
+              - listitem [ref=e79]: A deep commitment to test-driven development, operational excellence, and robust software practices.
+            - paragraph [ref=e80]:
+              - strong [ref=e81]: Nice-to-Have
+              - text: ":"
+            - list [ref=e82]:
+              - listitem [ref=e83]: Experience contributing to 0-to-1 products (building from scratch).
+              - listitem [ref=e84]: Background working with developer tools or similar technical products.
+              - listitem [ref=e85]: Familiarity with developer tools for Serverless or PaaS.
+            - paragraph [ref=e86]: The reasonably estimated base salary for this role ranges from $210,000 to $240,000, plus a competitive equity package. Actual compensation is based on the candidate's skills, qualifications, and experience.
+          - generic [ref=e87]:
+            - heading "What Else?" [level=2] [ref=e88]:
+              - strong [ref=e89]: What Else?
+            - paragraph [ref=e90]: In addition to Postman's pay-on-performance philosophy, and a flexible schedule working with a fun, collaborative team, Postman offers a comprehensive set of benefits, including full medical coverage, flexible PTO, wellness reimbursement, and a monthly lunch stipend. Along with that, our wellness programs will help you stay in the best of your physical and mental health. Our frequent and fascinating team-building events will keep you connected, while our donation-matching program can support the causes you care about. We’re building a long-term company with an inclusive culture where everyone can be the best version of themselves.
+            - paragraph [ref=e91]: At Postman we value in person collaboration. We are in office 5 days a week for all roles based out of our hubs in San Francisco Bay Area, Boston, Austin, New York City, Tokyo and London. For roles based in Bangalore, employees currently work in the office three days a week and will transition to five days per week by the end of the year. We were thoughtful in our approach which is based on collaboration and grounded in feedback from our workforce, leadership team, and peers. The benefits of our in office model will be shared knowledge, brainstorming sessions, communication, and building trust in-person that cannot be replicated via zoom.
+            - heading "Our Values" [level=2] [ref=e92]:
+              - strong [ref=e93]: Our Values
+            - paragraph [ref=e94]: At Postman, we create with the same curiosity that we see in our users. We value transparency and honest communication about not only successes, but also failures. In our work, we focus on specific goals that add up to a larger vision. Our inclusive work culture ensures that everyone is valued equally as important pieces of our final product. We are dedicated to delivering the best products we can.
+            - heading "Equal opportunity" [level=2] [ref=e95]:
+              - strong [ref=e96]: Equal opportunity
+            - paragraph [ref=e97]: Postman is an Equal Employment Opportunity and Affirmative Action Employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender perception or identity, national origin, age, marital status, protected veteran status, or disability status. Headhunters and recruitment agencies may not submit resumes/CVs through this website or directly to managers. Postman does not accept unsolicited headhunter and agency resumes. Postman will not pay fees to any third-party agency or company that does not have a signed agreement with Postman.
+        - generic [ref=e98]:
+          - img [ref=e99]
+          - generic [ref=e101]:
+            - paragraph [ref=e102]: Create a Job Alert
+            - paragraph [ref=e103]: Interested in building your career at Postman? Get future opportunities sent straight to your email.
+            - link "Create alert" [ref=e104] [cursor=pointer]:
+              - /url: https://my.greenhouse.io/users/sign_in?job_board=postman&source=job_alert_post
+      - separator [ref=e105]
+      - generic [ref=e106]:
+        - generic [ref=e107]:
+          - generic [ref=e108]:
+            - heading "Apply for this job" [level=2] [ref=e110]
+            - generic [ref=e111]:
+              - paragraph [ref=e113]: "*"
+              - paragraph [ref=e114]: indicates a required field
+          - button "Quick Apply with MyGreenhouse" [ref=e117] [cursor=pointer]
+        - generic [ref=e118]:
+          - generic [ref=e119]:
+            - generic [ref=e122]:
+              - generic [ref=e123]: First Name*
+              - textbox "First Name" [ref=e124]
+            - generic [ref=e127]:
+              - generic [ref=e128]: Last Name*
+              - textbox "Last Name" [ref=e129]
+            - generic [ref=e132]:
+              - generic [ref=e133]: Email*
+              - textbox "Email" [ref=e134]
+            - group "Phone" [ref=e136]:
+              - generic [ref=e137]: Phone
+              - generic [ref=e140]:
+                - generic [ref=e141]: Country*
+                - generic [ref=e142]:
+                  - log [ref=e144]
+                  - generic [ref=e146]:
+                    - combobox "Country" [ref=e149]
+                    - button "Toggle flyout" [ref=e151] [cursor=pointer]:
+                      - img [ref=e152]
+                  - textbox
+              - generic [ref=e156]:
+                - generic [ref=e157]: Phone*
+                - textbox "Phone" [ref=e159]
+            - group "Resume/CV*" [ref=e161]:
+              - generic [ref=e162]: Resume/CV*
+              - generic [ref=e164]:
+                - generic [ref=e166]:
+                  - button "Attach" [ref=e167] [cursor=pointer]
+                  - generic [ref=e168]: Attach
+                  - button "Attach" [ref=e169]
+                - generic [ref=e171]:
+                  - button "Enter manually" [ref=e172] [cursor=pointer]
+                  - generic [ref=e173]: Enter manually
+                - paragraph [ref=e174]: "Accepted file types: pdf, doc, docx, txt, rtf"
+            - group "Cover Letter" [ref=e176]:
+              - generic [ref=e177]: Cover Letter
+              - generic [ref=e179]:
+                - generic [ref=e181]:
+                  - button "Attach" [ref=e182] [cursor=pointer]
+                  - generic [ref=e183]: Attach
+                  - button "Attach" [ref=e184]
+                - generic [ref=e186]:
+                  - button "Enter manually" [ref=e187] [cursor=pointer]
+                  - generic [ref=e188]: Enter manually
+                - paragraph [ref=e189]: "Accepted file types: pdf, doc, docx, txt, rtf"
+          - generic [ref=e190]:
+            - separator [ref=e191]
+            - generic [ref=e194]:
+              - generic [ref=e195]: LinkedIn Profile*
+              - textbox "LinkedIn Profile" [ref=e196]
+            - generic [ref=e199]:
+              - generic [ref=e200]: Are you currently eligible to legally work in the United States? *
+              - generic [ref=e201]:
+                - log [ref=e203]
+                - generic [ref=e205]:
+                  - generic [ref=e206]:
+                    - generic [ref=e207]: Select...
+                    - combobox "Are you currently eligible to legally work in the United States?" [ref=e209]
+                  - button "Toggle flyout" [ref=e211] [cursor=pointer]:
+                    - img [ref=e212]
+                - textbox
+            - generic [ref=e216]:
+              - generic [ref=e217]: If hired, do you now or in the future require immigration support or visa sponsorship to continue working in the United States? *
+              - generic [ref=e218]:
+                - log [ref=e220]: Yes, 1 of 2.2 results available.Use Up and Down to choose options, press Enter to select the currently focused option, press Escape to exit the menu, press Tab to select the option and exit the menu.
+                - generic [ref=e222]:
+                  - generic [ref=e223]:
+                    - generic [ref=e224]: Select...
+                    - combobox "If hired, do you now or in the future require immigration support or visa sponsorship to continue working in the United States?" [expanded] [active] [ref=e226]
+                  - button "Toggle flyout" [ref=e228] [cursor=pointer]:
+                    - img [ref=e229]
+                - listbox [ref=e393]:
+                  - option "Yes" [ref=e394]
+                  - option "No" [ref=e395]
+                - textbox
+            - generic [ref=e233]:
+              - generic [ref=e234]: Are you available to work in our San Francisco office two days a week, plus one day in Berkeley, Cupertino, or SF? The role offers remote flexibility outside of the required three in-office days and may be subject to change. *
+              - generic [ref=e235]:
+                - log [ref=e237]
+                - generic [ref=e239]:
+                  - generic [ref=e240]:
+                    - generic [ref=e241]: Select...
+                    - combobox "Are you available to work in our San Francisco office two days a week, plus one day in Berkeley, Cupertino, or SF? The role offers remote flexibility outside of the required three in-office days and may be subject to change." [ref=e243]
+                  - button "Toggle flyout" [ref=e245] [cursor=pointer]:
+                    - img [ref=e246]
+                - textbox
+          - generic [ref=e248]:
+            - separator [ref=e249]
+            - generic [ref=e250]:
+              - heading "Voluntary Self-Identification" [level=2] [ref=e251]
+              - paragraph [ref=e252]: For government reporting purposes, we ask candidates to respond to the below self-identification survey. Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring process or thereafter. Any information that you do provide will be recorded and maintained in a confidential file.
+              - paragraph [ref=e253]: As set forth in Postman’s Equal Employment Opportunity policy, we do not discriminate on the basis of any protected group status under any applicable law.
+            - generic [ref=e256]:
+              - generic [ref=e257]: Gender
+              - generic [ref=e258]:
+                - log [ref=e260]
+                - generic [ref=e262]:
+                  - generic [ref=e263]:
+                    - generic [ref=e264]: Select...
+                    - combobox "Gender" [ref=e266]
+                  - button "Toggle flyout" [ref=e268] [cursor=pointer]:
+                    - img [ref=e269]
+            - generic [ref=e271]:
+              - generic [ref=e273]:
+                - generic [ref=e274]: Are you Hispanic/Latino?
+                - generic [ref=e275]:
+                  - log [ref=e277]
+                  - generic [ref=e279]:
+                    - generic [ref=e280]:
+                      - generic [ref=e281]: Select...
+                      - combobox "Are you Hispanic/Latino?" [ref=e283]
+                    - button "Toggle flyout" [ref=e285] [cursor=pointer]:
+                      - img [ref=e286]
+              - link "Race & Ethnicity Definitions" [ref=e288] [cursor=pointer]:
+                - /url: https://job-boards.cdn.greenhouse.io/docs/2023/RaceEthnicityDefinitions.pdf
+            - generic [ref=e289]:
+              - paragraph [ref=e290]: "If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection. As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories is as follows:"
+              - paragraph [ref=e291]: "A \"disabled veteran\" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability."
+              - paragraph [ref=e292]: A "recently separated veteran" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service.
+              - paragraph [ref=e293]: An "active duty wartime or campaign badge veteran" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.
+              - paragraph [ref=e294]: An "Armed forces service medal veteran" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985.
+            - generic [ref=e297]:
+              - generic [ref=e298]: Veteran Status
+              - generic [ref=e299]:
+                - log [ref=e301]
+                - generic [ref=e303]:
+                  - generic [ref=e304]:
+                    - generic [ref=e305]: Select...
+                    - combobox "Veteran Status" [ref=e307]
+                  - button "Toggle flyout" [ref=e309] [cursor=pointer]:
+                    - img [ref=e310]
+            - separator [ref=e312]
+            - generic [ref=e313]:
+              - heading "Voluntary Self-Identification of Disability" [level=2] [ref=e314]
+              - generic [ref=e315]:
+                - generic [ref=e316]:
+                  - generic [ref=e317]: Form CC-305
+                  - generic [ref=e318]: Page 1 of 1
+                - generic [ref=e319]:
+                  - generic [ref=e320]: OMB Control Number 1250-0005
+                  - generic [ref=e321]: Expires 04/30/2026
+              - strong [ref=e322]: Why are you being asked to complete this form?
+              - paragraph [ref=e323]: We are a federal contractor or subcontractor. The law requires us to provide equal employment opportunity to qualified people with disabilities. We have a goal of having at least 7% of our workers as people with disabilities. The law says we must measure our progress towards this goal. To do this, we must ask applicants and employees if they have a disability or have ever had one. People can become disabled, so we need to ask this question at least every five years.
+              - paragraph [ref=e324]:
+                - text: Completing this form is voluntary, and we hope that you will choose to do so. Your answer is confidential. No one who makes hiring decisions will see it. Your decision to complete the form and your answer will not harm you in any way. If you want to learn more about the law or this form, visit the U.S. Department of Labor’s Office of Federal Contract Compliance Programs (OFCCP) website at
+                - link "www.dol.gov/ofccp" [ref=e325] [cursor=pointer]:
+                  - /url: https://www.dol.gov/ofccp
+                - text: .
+              - strong [ref=e326]: How do you know if you have a disability?
+              - paragraph [ref=e327]:
+                - text: A disability is a condition that substantially limits one or more of your “major life activities.” If you have or have ever had such a condition, you are a person with a disability.
+                - strong [ref=e328]: "Disabilities include, but are not limited to:"
+              - list [ref=e329]:
+                - listitem [ref=e330]: Alcohol or other substance use disorder (not currently using drugs illegally)
+                - listitem [ref=e331]: Autoimmune disorder, for example, lupus, fibromyalgia, rheumatoid arthritis, HIV/AIDS
+                - listitem [ref=e332]: Blind or low vision
+                - listitem [ref=e333]: Cancer (past or present)
+                - listitem [ref=e334]: Cardiovascular or heart disease
+                - listitem [ref=e335]: Celiac disease
+                - listitem [ref=e336]: Cerebral palsy
+                - listitem [ref=e337]: Deaf or serious difficulty hearing
+                - listitem [ref=e338]: Diabetes
+                - listitem [ref=e339]: Disfigurement, for example, disfigurement caused by burns, wounds, accidents, or congenital disorders
+                - listitem [ref=e340]: Epilepsy or other seizure disorder
+                - listitem [ref=e341]: Gastrointestinal disorders, for example, Crohn's Disease, irritable bowel syndrome
+                - listitem [ref=e342]: Intellectual or developmental disability
+                - listitem [ref=e343]: Mental health conditions, for example, depression, bipolar disorder, anxiety disorder, schizophrenia, PTSD
+                - listitem [ref=e344]: Missing limbs or partially missing limbs
+                - listitem [ref=e345]: Mobility impairment, benefiting from the use of a wheelchair, scooter, walker, leg brace(s) and/or other supports
+                - listitem [ref=e346]: Nervous system condition, for example, migraine headaches, Parkinson’s disease, multiple sclerosis (MS)
+                - listitem [ref=e347]: Neurodivergence, for example, attention-deficit/hyperactivity disorder (ADHD), autism spectrum disorder, dyslexia, dyspraxia, other learning disabilities
+                - listitem [ref=e348]: Partial or complete paralysis (any cause)
+                - listitem [ref=e349]: Pulmonary or respiratory conditions, for example, tuberculosis, asthma, emphysema
+                - listitem [ref=e350]: Short stature (dwarfism)
+                - listitem [ref=e351]: Traumatic brain injury
+            - generic [ref=e354]:
+              - generic [ref=e355]: Disability Status
+              - generic [ref=e356]:
+                - log [ref=e358]
+                - generic [ref=e360]:
+                  - generic [ref=e361]:
+                    - generic [ref=e362]: Select...
+                    - combobox "Disability Status" [ref=e364]
+                  - button "Toggle flyout" [ref=e366] [cursor=pointer]:
+                    - img [ref=e367]
+            - paragraph [ref=e370]: "PUBLIC BURDEN STATEMENT: According to the Paperwork Reduction Act of 1995 no persons are required to respond to a collection of information unless such collection displays a valid OMB control number. This survey should take about 5 minutes to complete."
+          - button "Submit application" [ref=e372] [cursor=pointer]
+  - contentinfo [ref=e373]:
+    - generic [ref=e374]:
+      - paragraph [ref=e375]: Powered by
+      - link "Greenhouse logo" [ref=e376] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e377]
+  - iframe [ref=e391]:
+    - generic [ref=f3e6]:
+      - text: protected by
+      - strong [ref=f3e7]: reCAPTCHA

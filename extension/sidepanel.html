@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<title>SLAVE</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+body{
+  font-family:-apple-system,BlinkMacSystemFont,'Inter','Segoe UI',sans-serif;
+  background:#F8FAFC;color:#0F172A;font-size:13px;
+  width:100%;height:100vh;display:flex;flex-direction:column;
+  line-height:1.5;overflow:hidden;
+}
+
+/* ── Top bar ── */
+.topbar{
+  display:flex;align-items:center;gap:10px;
+  padding:11px 14px;
+  background:#1E293B;
+  border-bottom:1px solid #334155;
+  flex-shrink:0;
+}
+.topbar-logo{
+  width:26px;height:26px;border-radius:7px;flex-shrink:0;
+  background:#22C55E;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:900;color:#fff;
+}
+.topbar-title{font-size:13px;font-weight:700;color:#F1F5F9}
+.topbar-sub{font-size:10px;color:#94A3B8}
+.topbar-right{margin-left:auto;display:flex;align-items:center;gap:8px}
+.agent-badge{
+  display:flex;align-items:center;gap:5px;
+  padding:3px 8px;border-radius:99px;font-size:10px;font-weight:600;
+  background:rgba(34,197,94,.12);color:#22C55E;border:1px solid rgba(34,197,94,.2);
+}
+.agent-badge.idle{background:rgba(148,163,184,.1);color:#94A3B8;border-color:rgba(148,163,184,.2)}
+.agent-dot{width:5px;height:5px;border-radius:50%;background:currentColor;flex-shrink:0}
+.agent-dot.pulse{animation:pulse .9s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+
+/* ── Tab nav ── */
+.tab-nav{
+  display:flex;border-bottom:1px solid #E2E8F0;
+  background:#fff;flex-shrink:0;overflow-x:auto;
+}
+.tab-nav::-webkit-scrollbar{display:none}
+.tab-btn{
+  flex:1;min-width:52px;padding:9px 4px 8px;
+  display:flex;flex-direction:column;align-items:center;gap:2px;
+  border:none;background:none;cursor:pointer;
+  font-size:9.5px;font-weight:600;color:#94A3B8;
+  border-bottom:2px solid transparent;transition:all .15s;white-space:nowrap;
+}
+.tab-btn .tab-icon{font-size:16px;line-height:1}
+.tab-btn:hover{color:#475569}
+.tab-btn.active{color:#22C55E;border-bottom-color:#22C55E}
+
+/* ── Content area ── */
+.content{flex:1;overflow-y:auto;padding:14px}
+.content::-webkit-scrollbar{width:4px}
+.content::-webkit-scrollbar-thumb{background:#CBD5E1;border-radius:2px}
+
+/* ── Sections ── */
+.section{display:none}
+.section.active{display:block}
+
+/* ── Profile card ── */
+.profile-card{
+  background:#fff;border:1px solid #E2E8F0;border-radius:12px;
+  padding:16px;margin-bottom:12px;
+}
+.profile-header{display:flex;gap:12px;align-items:flex-start;margin-bottom:12px}
+.avatar{
+  width:48px;height:48px;border-radius:50%;flex-shrink:0;
+  background:linear-gradient(135deg,#1E293B,#334155);
+  display:flex;align-items:center;justify-content:center;
+  color:#F1F5F9;font-size:16px;font-weight:700;overflow:hidden;
+}
+.avatar img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.profile-info{flex:1;min-width:0}
+.profile-name{font-size:15px;font-weight:700;color:#0F172A;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.profile-role{font-size:11px;color:#64748B;margin-bottom:6px}
+.profile-chips{display:flex;gap:4px;flex-wrap:wrap}
+.chip{
+  padding:2px 8px;border-radius:99px;font-size:10px;font-weight:600;
+  background:#F1F5F9;color:#475569;border:1px solid #E2E8F0;
+}
+.chip.green{background:rgba(34,197,94,.1);color:#16A34A;border-color:rgba(34,197,94,.2)}
+.chip.blue{background:rgba(59,130,246,.08);color:#2563EB;border-color:rgba(59,130,246,.15)}
+
+/* Profile meta rows */
+.meta-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.meta-item{background:#F8FAFC;border-radius:8px;padding:8px 10px}
+.meta-lbl{font-size:9.5px;color:#94A3B8;font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
+.meta-val{font-size:12px;color:#0F172A;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* ── Stats row ── */
+.stats-row{display:flex;gap:8px;margin-bottom:12px}
+.stat-box{
+  flex:1;background:#fff;border:1px solid #E2E8F0;border-radius:10px;
+  padding:10px 6px;text-align:center;
+}
+.stat-num{font-size:22px;font-weight:800;color:#0F172A;line-height:1}
+.stat-lbl{font-size:9px;color:#94A3B8;margin-top:3px;text-transform:uppercase;letter-spacing:.06em}
+.stat-box.active .stat-num{color:#22C55E}
+
+/* ── Primary button ── */
+.btn-primary{
+  width:100%;padding:12px 16px;border-radius:10px;font-size:13px;font-weight:700;
+  background:#22C55E;color:#fff;border:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  transition:background .15s,transform .1s;margin-bottom:10px;
+}
+.btn-primary:hover{background:#16A34A}
+.btn-primary:active{transform:scale(.98)}
+.btn-primary:disabled{opacity:.5;cursor:not-allowed}
+
+/* ── Fill result ── */
+.fill-result{
+  display:none;margin-bottom:10px;font-size:12px;font-weight:600;text-align:center;
+  padding:8px 12px;border-radius:9px;
+}
+.fill-ok{background:rgba(34,197,94,.08);color:#16A34A;border:1px solid rgba(34,197,94,.2)}
+.fill-warn{background:rgba(251,191,36,.08);color:#B45309;border:1px solid rgba(251,191,36,.2)}
+.fill-err{background:rgba(220,38,38,.08);color:#DC2626;border:1px solid rgba(220,38,38,.2)}
+
+/* ── Card ── */
+.card{background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:14px;margin-bottom:10px}
+.card-title{font-size:12px;font-weight:700;color:#0F172A;margin-bottom:4px}
+.card-sub{font-size:11px;color:#64748B;margin-bottom:12px;line-height:1.5}
+
+/* ── Action grid ── */
+.action-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.btn-action{
+  padding:12px 10px;border-radius:10px;font-size:11.5px;font-weight:600;
+  background:#fff;color:#1E293B;border:1px solid #E2E8F0;
+  cursor:pointer;transition:all .15s;
+  display:flex;align-items:flex-start;gap:8px;text-align:left;
+}
+.btn-action:hover{background:#F1F5F9;border-color:#CBD5E1}
+.btn-action:active{transform:scale(.97)}
+.btn-action:disabled{opacity:.5;cursor:not-allowed}
+.btn-action .icon{font-size:18px;flex-shrink:0;margin-top:1px}
+.btn-action .label{font-size:11.5px;font-weight:700;line-height:1.3;color:#0F172A}
+.btn-action .sub{font-size:9.5px;color:#94A3B8;margin-top:1px}
+
+/* ── Section label ── */
+.section-label{
+  font-size:10px;font-weight:700;color:#94A3B8;text-transform:uppercase;
+  letter-spacing:.07em;margin:10px 0 7px;
+}
+
+/* ── Recent applications ── */
+.app-item{
+  display:flex;align-items:center;gap:10px;
+  padding:10px 12px;background:#fff;border-radius:9px;margin-bottom:6px;
+  border:1px solid #E2E8F0;
+}
+.app-item:last-child{margin-bottom:0}
+.status-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.s-applied{background:#22C55E}
+.s-skipped{background:#F59E0B}
+.s-failed{background:#EF4444}
+.s-error{background:#8B5CF6}
+.app-info{flex:1;min-width:0}
+.app-role{font-size:12px;font-weight:600;color:#0F172A;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.app-co{font-size:10.5px;color:#94A3B8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.app-score{font-size:10px;font-weight:700;color:#22C55E;flex-shrink:0}
+.app-time{font-size:9.5px;color:#CBD5E1;flex-shrink:0}
+
+/* ── Settings form ── */
+.field{margin-bottom:12px}
+.field label{display:block;font-size:10.5px;font-weight:600;color:#64748B;text-transform:uppercase;letter-spacing:.04em;margin-bottom:5px}
+.field input{
+  width:100%;background:#F8FAFC;border:1.5px solid #E2E8F0;
+  border-radius:9px;padding:10px 12px;color:#0F172A;font-size:12.5px;
+  outline:none;transition:border-color .15s;
+}
+.field input:focus{border-color:#22C55E;background:#fff}
+.field input::placeholder{color:#CBD5E1}
+
+.err{
+  display:none;margin-top:8px;padding:9px 12px;
+  background:rgba(220,38,38,.06);border:1px solid rgba(220,38,38,.2);
+  border-radius:8px;font-size:11px;color:#DC2626;
+}
+.ok-msg{
+  display:none;margin-top:8px;padding:9px 12px;
+  background:rgba(34,197,94,.06);border:1px solid rgba(34,197,94,.2);
+  border-radius:8px;font-size:11px;color:#16A34A;
+}
+
+.hint{font-size:10.5px;color:#94A3B8;line-height:1.7;margin-top:10px}
+.hint strong{color:#64748B}
+
+/* ── Resume section ── */
+.resume-card{
+  background:#fff;border:1px solid #E2E8F0;border-radius:12px;
+  padding:16px;margin-bottom:10px;
+}
+.resume-icon{font-size:32px;text-align:center;margin-bottom:8px}
+.resume-title{font-size:13px;font-weight:700;text-align:center;margin-bottom:4px}
+.resume-desc{font-size:11px;color:#64748B;text-align:center;margin-bottom:14px;line-height:1.6}
+.tag-row{display:flex;gap:5px;flex-wrap:wrap;justify-content:center;margin-bottom:14px}
+.tag{padding:3px 10px;border-radius:99px;font-size:10px;font-weight:600;background:#EFF6FF;color:#2563EB;border:1px solid #DBEAFE}
+
+/* ── Cover letter section ── */
+.cover-preview{
+  background:#F8FAFC;border:1px solid #E2E8F0;border-radius:9px;
+  padding:12px;font-size:11.5px;color:#475569;line-height:1.7;
+  min-height:80px;margin-bottom:10px;white-space:pre-wrap;font-style:italic;
+}
+
+/* ── QA / Open-ended section ── */
+.qa-item{
+  background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:12px;
+  margin-bottom:8px;
+}
+.qa-q{font-size:11px;font-weight:700;color:#0F172A;margin-bottom:6px}
+.qa-a{font-size:11px;color:#475569;line-height:1.6}
+.qa-copy{
+  margin-top:8px;padding:4px 10px;border-radius:6px;font-size:10.5px;font-weight:600;
+  background:#F1F5F9;border:1px solid #E2E8F0;cursor:pointer;color:#475569;
+}
+.qa-copy:hover{background:#E2E8F0}
+
+/* ── Empty states ── */
+.empty{text-align:center;padding:30px 16px;color:#94A3B8}
+.empty-icon{font-size:32px;margin-bottom:8px}
+.empty-text{font-size:12px;line-height:1.6}
+
+/* ── Btn secondary ── */
+.btn-secondary{
+  width:100%;padding:10px 14px;border-radius:9px;font-size:12px;font-weight:600;
+  background:#F1F5F9;color:#1E293B;border:1px solid #E2E8F0;
+  cursor:pointer;transition:all .15s;margin-top:6px;
+}
+.btn-secondary:hover{background:#E2E8F0}
+
+/* ── Status info bar ── */
+.info-bar{
+  display:flex;align-items:center;gap:8px;padding:9px 12px;
+  background:#F0FDF4;border:1px solid #BBF7D0;border-radius:9px;
+  font-size:11px;color:#15803D;font-weight:600;margin-bottom:10px;
+}
+.info-bar.warn{background:#FFFBEB;border-color:#FDE68A;color:#92400E}
+.info-bar .info-icon{font-size:14px;flex-shrink:0}
+
+/* ── divider ── */
+.divider{border:none;border-top:1px solid #F1F5F9;margin:10px 0}
+
+/* ── loading ── */
+.skeleton{background:linear-gradient(90deg,#F1F5F9 25%,#E2E8F0 50%,#F1F5F9 75%);background-size:200% 100%;animation:shimmer 1.2s infinite;border-radius:5px;height:13px;margin-bottom:7px}
+@keyframes shimmer{0%{background-position:200%}100%{background-position:-200%}}
+
+/* Scrollbar for content */
+.content{scrollbar-width:thin;scrollbar-color:#CBD5E1 transparent}
+
+/* ── History filter chips ── */
+.h-chip{
+  padding:4px 12px;border-radius:99px;font-size:11px;font-weight:600;
+  background:#F1F5F9;color:#64748B;border:1.5px solid #E2E8F0;cursor:pointer;
+  transition:all .15s;user-select:none;
+}
+.h-chip.active{background:#22C55E;color:#fff;border-color:#22C55E}
+.h-chip:hover:not(.active){background:#E2E8F0}
+
+/* ── History item ── */
+.hist-item{
+  background:#fff;border:1px solid #E2E8F0;border-radius:10px;
+  padding:10px 12px;margin-bottom:6px;
+  display:flex;align-items:flex-start;gap:10px;
+}
+.hist-item:last-child{margin-bottom:0}
+.hist-bullet{
+  width:8px;height:8px;border-radius:50%;background:#22C55E;
+  flex-shrink:0;margin-top:5px;
+}
+.hist-info{flex:1;min-width:0}
+.hist-role{font-size:12px;font-weight:700;color:#0F172A;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hist-co{font-size:11px;color:#64748B;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:1px}
+.hist-meta{display:flex;align-items:center;gap:6px;margin-top:4px;flex-wrap:wrap}
+.hist-tag{font-size:10px;color:#94A3B8}
+.hist-fields{font-size:10px;font-weight:600;padding:1px 7px;border-radius:99px;background:rgba(34,197,94,.1);color:#16A34A}
+
+/* ── Score badge ── */
+.score-badge{
+  display:inline-flex;align-items:center;gap:4px;padding:2px 8px;
+  border-radius:99px;font-size:10px;font-weight:700;
+}
+.score-good{background:rgba(34,197,94,.1);color:#16A34A}
+.score-warn{background:rgba(251,191,36,.1);color:#B45309}
+.score-bad{background:rgba(239,68,68,.1);color:#DC2626}
+</style>
+</head>
+<body>
+
+<!-- Top bar -->
+<div class="topbar">
+  <div class="topbar-logo">S</div>
+  <div>
+    <div class="topbar-title">SLAVE</div>
+    <div class="topbar-sub">Job Application Agent</div>
+  </div>
+  <div class="topbar-right">
+    <div class="agent-badge idle" id="agent-badge">
+      <div class="agent-dot" id="agent-dot"></div>
+      <span id="agent-status-text">Idle</span>
+    </div>
+  </div>
+</div>
+
+<!-- Tab nav -->
+<nav class="tab-nav">
+  <button class="tab-btn active" data-tab="fill">
+    <span class="tab-icon">⚡</span>Fill
+  </button>
+  <button class="tab-btn" data-tab="profile">
+    <span class="tab-icon">👤</span>Profile
+  </button>
+  <button class="tab-btn" data-tab="resume">
+    <span class="tab-icon">📄</span>Resume
+  </button>
+  <button class="tab-btn" data-tab="cover">
+    <span class="tab-icon">✍️</span>Cover
+  </button>
+  <button class="tab-btn" data-tab="history">
+    <span class="tab-icon">📊</span>History
+  </button>
+  <button class="tab-btn" data-tab="settings">
+    <span class="tab-icon">⚙️</span>Settings
+  </button>
+</nav>
+
+<!-- Content area -->
+<div class="content" id="content">
+
+  <!-- ═══ FILL TAB ═══ -->
+  <div class="section active" id="tab-fill">
+
+    <!-- Not connected state -->
+    <div id="fill-not-connected" style="display:none">
+      <div class="empty">
+        <div class="empty-icon">🔌</div>
+        <div class="empty-text">Not connected to SLAVE.<br>Go to <strong>Settings</strong> tab to connect.</div>
+      </div>
+    </div>
+
+    <!-- Connected state -->
+    <div id="fill-connected">
+      <!-- Profile mini card -->
+      <div class="profile-card" id="mini-profile-card">
+        <div class="profile-header">
+          <div class="avatar" id="mini-avatar">?</div>
+          <div class="profile-info">
+            <div class="profile-name" id="mini-name">Loading…</div>
+            <div class="profile-role" id="mini-role"></div>
+            <div class="profile-chips" id="mini-chips"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats-row">
+        <div class="stat-box" id="sb-applied">
+          <div class="stat-num" id="stat-applied">—</div>
+          <div class="stat-lbl">Applied</div>
+        </div>
+        <div class="stat-box" id="sb-today">
+          <div class="stat-num" id="stat-today">—</div>
+          <div class="stat-lbl">Session</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="stat-rate">—</div>
+          <div class="stat-lbl">Rate</div>
+        </div>
+      </div>
+
+      <!-- Primary fill button -->
+      <button class="btn-primary" id="btn-fill">
+        <span>⚡</span><span>Auto-Fill This Page</span>
+      </button>
+      <div class="fill-result" id="fill-result"></div>
+
+      <!-- Quick actions -->
+      <div class="section-label">Quick Actions</div>
+      <div class="action-grid">
+        <button class="btn-action" id="quick-resume">
+          <span class="icon">📄</span>
+          <div>
+            <div class="label">Tailored Resume</div>
+            <div class="sub">Download JD-matched</div>
+          </div>
+        </button>
+        <button class="btn-action" id="quick-cover">
+          <span class="icon">✍️</span>
+          <div>
+            <div class="label">Cover Letter</div>
+            <div class="sub">Copy to clipboard</div>
+          </div>
+        </button>
+        <button class="btn-action" id="quick-qa">
+          <span class="icon">💬</span>
+          <div>
+            <div class="label">Answer Questions</div>
+            <div class="sub">Why hire you? etc.</div>
+          </div>
+        </button>
+        <button class="btn-action" id="quick-refresh">
+          <span class="icon">↺</span>
+          <div>
+            <div class="label">Refresh Profile</div>
+            <div class="sub">Reload from server</div>
+          </div>
+        </button>
+      </div>
+
+      <!-- Recent activity preview -->
+      <div class="section-label">Recent Activity</div>
+      <div id="fill-recent-apps">
+        <div class="empty">
+          <div class="empty-icon">📋</div>
+          <div class="empty-text">No applications yet this session.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ PROFILE TAB ═══ -->
+  <div class="section" id="tab-profile">
+    <div id="profile-loading">
+      <div class="skeleton" style="height:48px;border-radius:50%;width:48px;margin-bottom:10px"></div>
+      <div class="skeleton"></div>
+      <div class="skeleton" style="width:60%"></div>
+    </div>
+    <div id="profile-content" style="display:none">
+      <div class="profile-card">
+        <div class="profile-header">
+          <div class="avatar" id="prof-avatar">?</div>
+          <div class="profile-info">
+            <div class="profile-name" id="prof-name">—</div>
+            <div class="profile-role" id="prof-role"></div>
+            <div class="profile-chips" id="prof-chips"></div>
+          </div>
+        </div>
+        <div class="meta-grid" id="prof-meta"></div>
+      </div>
+
+      <!-- Skills -->
+      <div class="card">
+        <div class="card-title">Primary Skills</div>
+        <div style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap" id="prof-skills-primary"></div>
+      </div>
+      <div class="card">
+        <div class="card-title">Secondary Skills</div>
+        <div style="margin-top:8px;display:flex;gap:5px;flex-wrap:wrap" id="prof-skills-secondary"></div>
+      </div>
+
+      <!-- Education & Experience -->
+      <div class="card" id="prof-edu-card"></div>
+    </div>
+  </div>
+
+  <!-- ═══ RESUME TAB ═══ -->
+  <div class="section" id="tab-resume">
+    <div class="resume-card">
+      <div class="resume-icon">📄</div>
+      <div class="resume-title">Tailored Resume</div>
+      <div class="resume-desc">
+        Generates a resume that matches your uploaded format exactly — same font, spacing, and page count.
+        JD-matched skills are reordered first and keywords are <strong>bolded</strong>.
+      </div>
+      <div class="tag-row">
+        <span class="tag">Same format</span>
+        <span class="tag">JD keywords bolded</span>
+        <span class="tag">Skills reordered</span>
+        <span class="tag">1 page → 1 page</span>
+      </div>
+      <button class="btn-primary" id="btn-gen-resume" style="margin-bottom:0">
+        <span>📥</span><span>Generate &amp; Download</span>
+      </button>
+      <div class="fill-result" id="resume-result"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Upload Resume</div>
+      <div class="card-sub">The base resume to format-match. Upload in SLAVE dashboard → Profile → Resume.</div>
+      <button class="btn-secondary" id="btn-open-slave-resume">Open SLAVE Dashboard →</button>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Default Resume</div>
+      <div class="card-sub">Download the original uploaded resume without any tailoring.</div>
+      <button class="btn-secondary" id="btn-dl-default">Download Original</button>
+    </div>
+  </div>
+
+  <!-- ═══ COVER LETTER TAB ═══ -->
+  <div class="section" id="tab-cover">
+    <div class="card">
+      <div class="card-title">Cover Letter / Summary</div>
+      <div class="card-sub">Generates a professional cover line tailored to the current job description. Copied to your clipboard.</div>
+      <div class="cover-preview" id="cover-preview">Your tailored cover letter will appear here…</div>
+      <button class="btn-primary" id="btn-gen-cover" style="margin-bottom:6px">
+        <span>✍️</span><span>Generate from this JD</span>
+      </button>
+      <button class="btn-secondary" id="btn-copy-cover" style="display:none">📋 Copy to Clipboard</button>
+      <div class="fill-result" id="cover-result"></div>
+    </div>
+
+    <!-- Answer open questions -->
+    <div class="card">
+      <div class="card-title">Open-Ended Questions</div>
+      <div class="card-sub">Answers "Why should we hire you?", "Tell us about yourself", and similar questions using your profile + the JD.</div>
+      <button class="btn-primary" id="btn-answer-qa" style="margin-bottom:0">
+        <span>💬</span><span>Generate Answers</span>
+      </button>
+    </div>
+    <div id="qa-list"></div>
+  </div>
+
+  <!-- ═══ HISTORY TAB ═══ -->
+  <div class="section" id="tab-history">
+
+    <!-- Stats row -->
+    <div class="stats-row" style="margin-bottom:12px">
+      <div class="stat-box active">
+        <div class="stat-num" id="h-stat-total">—</div>
+        <div class="stat-lbl">Total Fills</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" id="h-stat-today">—</div>
+        <div class="stat-lbl">Today</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" id="h-stat-week">—</div>
+        <div class="stat-lbl">This Week</div>
+      </div>
+    </div>
+
+    <!-- Search bar -->
+    <div style="position:relative;margin-bottom:8px">
+      <span style="position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#94A3B8;font-size:13px;pointer-events:none">🔍</span>
+      <input id="hist-search" type="text" placeholder="Search company or role…"
+        style="width:100%;padding:9px 12px 9px 32px;border:1.5px solid #E2E8F0;border-radius:9px;font-size:12px;background:#fff;color:#0F172A;outline:none;font-family:inherit"
+        oninput="filterHistory()"/>
+    </div>
+
+    <!-- Date filter chips -->
+    <div style="display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap">
+      <span class="h-chip active" onclick="setHistDate(this,'all')">All time</span>
+      <span class="h-chip" onclick="setHistDate(this,'today')">Today</span>
+      <span class="h-chip" onclick="setHistDate(this,'week')">This week</span>
+      <span class="h-chip" onclick="setHistDate(this,'month')">This month</span>
+    </div>
+
+    <!-- History list -->
+    <div id="history-list">
+      <div class="empty">
+        <div class="empty-icon">📋</div>
+        <div class="empty-text">No fills recorded yet.<br>Use the ⚡ Fill button on job pages!</div>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:6px;margin-top:10px">
+      <button class="btn-secondary" id="btn-open-slave-hist" style="flex:1">Full history in SLAVE →</button>
+      <button class="btn-secondary" id="btn-clear-hist" style="flex:0 0 auto;color:#DC2626;border-color:rgba(220,38,38,.3)">Clear</button>
+    </div>
+  </div>
+
+  <!-- ═══ SETTINGS TAB ═══ -->
+  <div class="section" id="tab-settings">
+    <div class="card">
+      <div class="card-title">Server Connection</div>
+      <div class="card-sub">Connect to your running SLAVE server to fetch your profile and generate resumes.</div>
+      <div class="field">
+        <label>Server URL</label>
+        <input type="url" id="s-url" placeholder="http://localhost:8765"/>
+      </div>
+      <div class="field">
+        <label>API Key</label>
+        <input type="password" id="s-key" placeholder="jbr_xxxxx"/>
+      </div>
+      <button class="btn-primary" id="btn-save-settings" style="margin-bottom:0">
+        <span>🔗</span><span>Connect</span>
+      </button>
+      <div class="err" id="s-err"></div>
+      <div class="ok-msg" id="s-ok"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Current Connection</div>
+      <div class="meta-grid">
+        <div class="meta-item">
+          <div class="meta-lbl">Server</div>
+          <div class="meta-val" id="cur-url">Not connected</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-lbl">Status</div>
+          <div class="meta-val" id="cur-status">—</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title">Extension</div>
+      <div class="meta-grid">
+        <div class="meta-item">
+          <div class="meta-lbl">Version</div>
+          <div class="meta-val">3.0.0</div>
+        </div>
+        <div class="meta-item">
+          <div class="meta-lbl">Model</div>
+          <div class="meta-val" id="cur-model">—</div>
+        </div>
+      </div>
+      <button class="btn-secondary" id="btn-open-slave-settings" style="margin-top:8px">Open SLAVE Dashboard →</button>
+    </div>
+
+    <div class="hint">
+      Find your API key in the SLAVE dashboard<br>
+      <strong>Settings → Developer → API Key</strong>
+    </div>
+  </div>
+
+</div><!-- /content -->
+
+<script src="sidepanel.js"></script>
+</body>
+</html>

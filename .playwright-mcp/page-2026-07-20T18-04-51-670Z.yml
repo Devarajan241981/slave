@@ -1,0 +1,84 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]: SLAVE Agent — Resume Tailoring Pipeline
+    - generic [ref=e5]: Backend Engineer @ Razorpay Payments
+  - generic [ref=e7]:
+    - generic [ref=e8] [cursor=pointer]:
+      - generic [ref=e9]: ✓
+      - generic [ref=e10]: Parse CV
+    - generic [ref=e11] [cursor=pointer]:
+      - generic [ref=e12]: ✓
+      - generic [ref=e13]: Read JD
+    - generic [ref=e14] [cursor=pointer]:
+      - generic [ref=e15]: ✓
+      - generic [ref=e16]: Reorder Skills
+    - generic [ref=e17] [cursor=pointer]:
+      - generic [ref=e18]: ✓
+      - generic [ref=e19]: Write Summary
+    - generic [ref=e20] [cursor=pointer]:
+      - generic [ref=e21]: "5"
+      - generic [ref=e22]: Done
+  - generic [ref=e23]:
+    - generic [ref=e29]: "resume_tailor.py — 5/5: Done ✓"
+    - text: › › › ›
+    - generic [ref=e116]:
+      - generic [ref=e117]:
+        - generic [ref=e118]:
+          - generic [ref=e119]: "1"
+          - generic [ref=e120]: page PDF
+        - generic [ref=e121]:
+          - generic [ref=e122]: 14s
+          - generic [ref=e123]: total time
+        - generic [ref=e124]:
+          - generic [ref=e125]: "7"
+          - generic [ref=e126]: skill categories
+        - generic [ref=e127]:
+          - generic [ref=e128]: ✓
+          - generic [ref=e129]: cached
+      - generic [ref=e130]:
+        - generic [ref=e131]:
+          - generic [ref=e132]: Jai Chandra Kumar Devarajan
+          - generic [ref=e133]: Bangalore, India | +91 9663397727 | Immediate Joiner | jaichandra.kumar@seaedu.ac.in
+        - generic [ref=e135]:
+          - generic [ref=e136]: PROFESSIONAL SUMMARY
+          - generic [ref=e137]: As a Backend Engineer at Razorpay Payments, I'm excited to leverage my experience with FastAPI and Django REST Framework to design high-throughput APIs. With a strong foundation in Python and PostgreSQL, I'm confident in contributing to the company's mission of simplifying payments.
+        - generic [ref=e139]:
+          - generic [ref=e140]: TECHNICAL SKILLS
+          - generic [ref=e141]:
+            - generic [ref=e142]: "Backend:"
+            - generic [ref=e143]: Django, Django REST Framework (DRF), FastAPI, Flask, REST API Development, Microservices
+          - generic [ref=e144]:
+            - generic [ref=e145]: "Languages:"
+            - generic [ref=e146]: Python, JavaScript, TypeScript, Java, C++
+          - generic [ref=e147]:
+            - generic [ref=e148]: "Databases:"
+            - generic [ref=e149]: PostgreSQL (Optimization), MongoDB, Redis
+          - generic [ref=e150]:
+            - generic [ref=e151]: "Cloud & DevOps:"
+            - generic [ref=e152]: AWS (EC2, Lambda), GCP, Docker, CI/CD Pipelines, GitHub Actions
+          - generic [ref=e153]:
+            - generic [ref=e154]: "Tools & Methods:"
+            - generic [ref=e155]: Git, GitLab, Jira, Postman, Agile/Scrum, Technical Leadership
+          - generic [ref=e156]:
+            - generic [ref=e157]: "AI & LLMs:"
+            - generic [ref=e158]: OpenAI GPT-4, Gemini API, LLM Integration, AI Agent Pipelines, Prompt Engineering
+          - generic [ref=e159]:
+            - generic [ref=e160]: "Frontend:"
+            - generic [ref=e161]: React.js, Next.js, TypeScript, Tailwind CSS, shadcn/ui, MERN Stack
+        - generic [ref=e163]:
+          - generic [ref=e164]: INDUSTRY EXPERIENCE
+          - generic [ref=e165]: Full Stack Developer Intern, Netpy Technologies | Tech Lead & Project Manager | Bangalore
+          - generic [ref=e166]: • Engineered scalable REST APIs using Django REST Framework and FastAPI for high-traffic production environments.
+          - generic [ref=e167]: • Integrated OpenAI GPT-4 and Gemini APIs to build AI-powered features and automated agent pipelines for clients.
+          - generic [ref=e168]: • Established Docker-based CI/CD pipelines with GitHub Actions for fast, reliable continuous delivery to production.
+        - generic [ref=e170]:
+          - generic [ref=e171]: PROJECTS
+          - generic [ref=e172]: StackSense – Observability & Monitoring Platform (Founder) Oct 2025 – Jun 2026
+          - generic [ref=e173]: • Engineered distributed microservices monitoring using real-time event triggers, FastAPI, and metrics aggregation pipelines.
+          - generic [ref=e174]: Gill Organics – Organic Farm-Box Delivery Platform (Django + React/Next.js)
+          - generic [ref=e175]: • Built a full-stack organic farm-box delivery platform with JWT auth, Redis caching, and PostgreSQL optimization.
+          - generic [ref=e176]: "…and all sections: Education, Certifications, Achievements"
+  - generic [ref=e35]:
+    - button "← Back" [ref=e36] [cursor=pointer]
+    - generic [ref=e51]: Step 5 of 5
+    - button "↺ Restart" [active] [ref=e177] [cursor=pointer]

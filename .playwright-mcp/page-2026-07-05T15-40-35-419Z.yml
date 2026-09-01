@@ -1,0 +1,373 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation:
+      - generic:
+        - link "Tetriz":
+          - /url: /
+          - img "Tetriz"
+        - list [ref=e3]:
+          - listitem [ref=e4]:
+            - button "Agents" [ref=e6]:
+              - text: Agents
+              - img [ref=e7]
+          - listitem [ref=e9]:
+            - link "Pricing" [ref=e10] [cursor=pointer]:
+              - /url: /#pricing
+          - listitem [ref=e11]:
+            - link "FAQs" [ref=e12] [cursor=pointer]:
+              - /url: /faq/
+          - listitem [ref=e13]:
+            - link "Blog" [ref=e14] [cursor=pointer]:
+              - /url: /blog/
+        - generic:
+          - link "Book a demo":
+            - /url: https://calendly.com/surbhi-tetriz-ai
+    - main [ref=e15]:
+      - generic [ref=e17]:
+        - generic [ref=e18]:
+          - heading "Build the AI-native Engineering org, with Tetriz" [level=1] [ref=e19]
+          - paragraph [ref=e20]: It moves every engineer up the AI adoption curve, so AI stops being a pilot and starts being how the team ships
+          - link "Book a demo" [ref=e21] [cursor=pointer]:
+            - /url: https://calendly.com/surbhi-tetriz-ai
+            - text: Book a demo
+            - img [ref=e22]
+        - generic [ref=e25]:
+          - img "AI Impact dashboard" [ref=e26]
+          - img "AI Adoption dashboard" [ref=e27]
+          - img "AI Impact dashboard" [ref=e28]
+          - img "AI ROI dashboard" [ref=e29]
+      - generic [ref=e33]:
+        - heading "Four stages, one direction" [level=2] [ref=e34]
+        - paragraph [ref=e35]: Tetriz maps where every engineer is on the AI curve, and moves them up
+        - generic [ref=e36]:
+          - generic [ref=e37]:
+            - tabpanel "Experimenting" [ref=e38]:
+              - paragraph [ref=e39]: A few engineers experimenting
+              - paragraph [ref=e40]: No org-wide picture of who's using what
+            - tabpanel [ref=e41]:
+              - paragraph [ref=e42]: Most engineers have a license
+              - paragraph [ref=e43]: Use is uneven, no one knows what's working
+            - tabpanel [ref=e44]:
+              - paragraph [ref=e45]: AI is in the daily loop
+              - paragraph [ref=e46]: Quality and ROI are tracked, tooling decisions are data-driven
+            - tabpanel [ref=e47]:
+              - paragraph [ref=e48]: AI is how the team ships
+              - paragraph [ref=e49]: Adoption is universal, ROI is reported to finance every week
+          - tablist "AI adoption stages" [ref=e50]:
+            - img
+            - list [ref=e51]:
+              - listitem [ref=e52]:
+                - tab "Experimenting" [selected] [ref=e53]:
+                  - generic [ref=e55]: Experimenting
+              - listitem [ref=e56]:
+                - tab "Adopting" [ref=e57]:
+                  - generic [ref=e59]: Adopting
+              - listitem [ref=e60]:
+                - tab "Mastering" [ref=e61]:
+                  - generic [ref=e63]: Mastering
+              - listitem [ref=e64]:
+                - tab "Leading" [ref=e65]:
+                  - generic [ref=e67]: Leading
+      - generic [ref=e71]:
+        - heading "Three signals that turn AI use into engineering craft" [level=2] [ref=e72]
+        - generic [ref=e73]:
+          - generic [ref=e75]:
+            - heading "Saturation" [level=3] [ref=e77]
+            - paragraph [ref=e78]: Catch sessions running out of context before they ship broken code
+          - generic [ref=e85]:
+            - img "Saturation dashboard" [ref=e87]
+            - img [ref=e89]
+            - img [ref=e91]
+            - img [ref=e93]
+      - generic [ref=e97]:
+        - generic [ref=e98]:
+          - heading "The proof, in adoption, impact, and ROI" [level=2] [ref=e99]
+          - paragraph [ref=e100]: Three layers of numbers, all moving in the same direction
+        - generic [ref=e101]:
+          - generic [ref=e102]:
+            - generic [ref=e103]:
+              - generic [ref=e104]:
+                - img [ref=e106]
+                - heading "Adoption" [level=3] [ref=e111]
+              - generic [ref=e112]:
+                - paragraph [ref=e113]: How much engineering work AI is actually doing, across every tool in use.
+                - list [ref=e114]:
+                  - listitem [ref=e115]:
+                    - generic [ref=e117]: "% PRs attributable to AI"
+                  - listitem [ref=e118]:
+                    - generic [ref=e120]: "% code (LOC) attributable to AI"
+                  - listitem [ref=e121]:
+                    - generic [ref=e123]: "% issues closed with AI"
+                  - listitem [ref=e124]:
+                    - generic [ref=e126]: Coding-tools split across Cursor, Claude, Copilot, Codex
+            - generic [ref=e128]:
+              - img [ref=e130]
+              - heading "Impact" [level=3] [ref=e132]
+            - generic [ref=e134]:
+              - img [ref=e136]
+              - heading "ROI" [level=3] [ref=e141]
+          - img "Adoption dashboard" [ref=e144]
+      - generic [ref=e147]:
+        - generic [ref=e148]:
+          - heading "Every engineer becomes AI-native, one session at a time" [level=2] [ref=e149]:
+            - text: Every engineer becomes AI-native,
+            - text: one session at a time
+          - paragraph [ref=e150]: Personal Leverage Scores from real merged PRs, with prescriptive coaching on what to sharpen each session
+        - generic [ref=e151]:
+          - generic:
+            - generic:
+              - img "Tetriz"
+          - generic [ref=e152]:
+            - generic [ref=e154]: "[QUALITY]"
+            - heading "Input Quality Scorecard" [level=3] [ref=e155]
+            - paragraph [ref=e156]: Six-dimension prompt quality per session, 7-day trend, weak spots flagged.
+      - generic [ref=e159]:
+        - generic [ref=e160]:
+          - heading "One connection, reads every tool" [level=2] [ref=e161]
+          - paragraph [ref=e162]: Role-based access, audited connections, zero new policy
+        - generic "Integrations marquee" [ref=e163]:
+          - generic [ref=e164]:
+            - generic [ref=e165]:
+              - img "Cursor" [ref=e167]
+              - generic [ref=e168]: Cursor
+            - generic [ref=e169]:
+              - img [ref=e171]
+              - generic [ref=e173]: Claude Code
+            - generic [ref=e174]:
+              - img "GitHub Copilot" [ref=e176]
+              - generic [ref=e177]: GitHub Copilot
+            - generic [ref=e178]:
+              - img "Codex" [ref=e180]
+              - generic [ref=e181]: Codex
+            - generic [ref=e182]:
+              - img "Kiro" [ref=e184]
+              - generic [ref=e185]: Kiro
+            - generic [ref=e186]:
+              - img "Antigravity" [ref=e188]
+              - generic [ref=e189]: Antigravity
+            - generic [ref=e190]:
+              - img [ref=e192]
+              - generic [ref=e194]: GitHub
+            - generic [ref=e195]:
+              - img [ref=e197]
+              - generic [ref=e199]: GitLab
+            - generic [ref=e200]:
+              - img [ref=e202]
+              - generic [ref=e204]: Bitbucket
+            - generic [ref=e205]:
+              - img [ref=e207]
+              - generic [ref=e211]: Jira
+            - generic [ref=e212]:
+              - img "Linear" [ref=e214]
+              - generic [ref=e215]: Linear
+            - generic [ref=e216]:
+              - img "Confluence" [ref=e218]
+              - generic [ref=e219]: Confluence
+            - generic [ref=e220]:
+              - img [ref=e222]
+              - generic [ref=e227]: Slack
+            - generic [ref=e228]:
+              - img [ref=e230]
+              - generic [ref=e235]: Google Workspace
+            - generic [ref=e236]:
+              - img [ref=e238]
+              - generic [ref=e239]: Cursor
+            - generic [ref=e240]:
+              - img [ref=e242]
+              - generic [ref=e244]: Claude Code
+            - generic [ref=e245]:
+              - img [ref=e247]
+              - generic [ref=e248]: GitHub Copilot
+            - generic [ref=e249]:
+              - img [ref=e251]
+              - generic [ref=e252]: Codex
+            - generic [ref=e253]:
+              - img [ref=e255]
+              - generic [ref=e256]: Kiro
+            - generic [ref=e257]:
+              - img [ref=e259]
+              - generic [ref=e260]: Antigravity
+            - generic [ref=e261]:
+              - img [ref=e263]
+              - generic [ref=e265]: GitHub
+            - generic [ref=e266]:
+              - img [ref=e268]
+              - generic [ref=e270]: GitLab
+            - generic [ref=e271]:
+              - img [ref=e273]
+              - generic [ref=e275]: Bitbucket
+            - generic [ref=e276]:
+              - img [ref=e278]
+              - generic [ref=e282]: Jira
+            - generic [ref=e283]:
+              - img [ref=e285]
+              - generic [ref=e286]: Linear
+            - generic [ref=e287]:
+              - img [ref=e289]
+              - generic [ref=e290]: Confluence
+            - generic [ref=e291]:
+              - img [ref=e293]
+              - generic [ref=e298]: Slack
+            - generic [ref=e299]:
+              - img [ref=e301]
+              - generic [ref=e306]: Google Workspace
+      - generic [ref=e308]:
+        - heading "Per engineer pricing" [level=2] [ref=e310]
+        - generic [ref=e312]:
+          - generic [ref=e313]:
+            - generic [ref=e314]:
+              - heading "Lite" [level=3] [ref=e315]
+              - generic [ref=e316]: Coming Soon
+            - generic [ref=e317]:
+              - generic [ref=e318]: $9
+              - generic [ref=e319]: /seat/month
+            - paragraph [ref=e320]: Bring Your Own Key (BYOK) model.
+            - list [ref=e322]:
+              - listitem [ref=e323]:
+                - img [ref=e324]
+                - generic [ref=e326]: All four agents
+              - listitem [ref=e327]:
+                - img [ref=e328]
+                - generic [ref=e330]: Coding, Issue, and PR connectors
+              - listitem [ref=e331]:
+                - img [ref=e332]
+                - generic [ref=e334]: Bring your own LLM API key
+              - listitem [ref=e335]:
+                - img [ref=e336]
+                - generic [ref=e338]: Email support
+          - generic [ref=e340]:
+            - generic [ref=e341]:
+              - heading "Pro" [level=3] [ref=e342]
+              - generic [ref=e343]:
+                - img [ref=e344]
+                - text: Recommended
+            - generic [ref=e346]:
+              - generic [ref=e347]: $29
+              - generic [ref=e348]: /seat/month
+            - paragraph [ref=e349]: Tetriz-hosted LLM, end to end.
+            - list [ref=e351]:
+              - listitem [ref=e352]:
+                - generic [ref=e353]: "Everything in Lite, plus:"
+              - listitem [ref=e354]:
+                - img [ref=e355]
+                - generic [ref=e357]: Tetriz-hosted LLM access
+              - listitem [ref=e358]:
+                - img [ref=e359]
+                - generic [ref=e361]: SSO (Google / Microsoft)
+              - listitem [ref=e362]:
+                - img [ref=e363]
+                - generic [ref=e365]: Audit log
+            - link "Book a demo" [ref=e367] [cursor=pointer]:
+              - /url: https://calendly.com/surbhi-tetriz-ai
+          - generic [ref=e368]:
+            - heading "Max" [level=3] [ref=e370]
+            - generic [ref=e371]:
+              - generic [ref=e372]: $49
+              - generic [ref=e373]: /seat/month
+            - paragraph [ref=e374]: Google Workspace and Slack signals.
+            - list [ref=e376]:
+              - listitem [ref=e377]:
+                - generic [ref=e378]: "Everything in Pro, plus:"
+              - listitem [ref=e379]:
+                - img [ref=e380]
+                - generic [ref=e382]: Google Workspace connector
+              - listitem [ref=e383]:
+                - img [ref=e384]
+                - generic [ref=e386]: Slack connector
+              - listitem [ref=e387]:
+                - img [ref=e388]
+                - generic [ref=e390]: Priority support
+            - link "Book a demo" [ref=e392] [cursor=pointer]:
+              - /url: https://calendly.com/surbhi-tetriz-ai
+          - generic [ref=e393]:
+            - heading "Enterprise" [level=3] [ref=e395]
+            - generic [ref=e397]: Custom
+            - paragraph [ref=e398]: For 100+ engineer orgs and bespoke needs.
+            - list [ref=e400]:
+              - listitem [ref=e401]:
+                - generic [ref=e402]: "Everything in Max, plus:"
+              - listitem [ref=e403]:
+                - img [ref=e404]
+                - generic [ref=e406]: SAML / Okta SSO
+              - listitem [ref=e407]:
+                - img [ref=e408]
+                - generic [ref=e410]: Multiple concurrent connectors
+              - listitem [ref=e411]:
+                - img [ref=e412]
+                - generic [ref=e414]: Org-wide attribution
+              - listitem [ref=e415]:
+                - img [ref=e416]
+                - generic [ref=e418]: Custom data export
+              - listitem [ref=e419]:
+                - img [ref=e420]
+                - generic [ref=e422]: Dedicated support agent
+            - link "Talk to sales" [ref=e424] [cursor=pointer]:
+              - /url: https://calendly.com/surbhi-tetriz-ai
+      - generic [ref=e425]:
+        - generic [ref=e427]:
+          - heading "What CTOs and Leaders told us" [level=2] [ref=e428]
+          - paragraph [ref=e429]: And why we built Tetriz
+        - generic [ref=e430]:
+          - generic [ref=e432]:
+            - article [ref=e434]:
+              - paragraph [ref=e435]: “Make me a hero in board meetings. That's a $50K product.”
+              - paragraph [ref=e438]: CTO · Series C startup
+            - article [ref=e440]:
+              - paragraph [ref=e441]: “People expect magic. You must now do what you did yesterday with one-tenth of the people.”
+              - paragraph [ref=e444]: CTO · Fintech, >$1Bn TPV
+            - article [ref=e446]:
+              - paragraph [ref=e447]: “You don't want to measure the quality of input. You want to measure the quality of output.”
+              - paragraph [ref=e450]: CTO · Developer Tools platform
+            - article [ref=e452]:
+              - paragraph [ref=e453]: “We are doing a lot of stuff but are blind on effectiveness.”
+              - paragraph [ref=e456]: VP Eng · Enterprise SaaS
+            - article [ref=e458]:
+              - paragraph [ref=e459]: “I don't have a good way of doing metrics-based AI analysis. It is definitely vague right now.”
+              - paragraph [ref=e462]: CTO · B2B SaaS
+            - article [ref=e464]:
+              - paragraph [ref=e465]: “Make me a hero in board meetings. That's a $50K product.”
+              - paragraph [ref=e468]: CTO · Series C startup
+            - article [ref=e470]:
+              - paragraph [ref=e471]: “People expect magic. You must now do what you did yesterday with one-tenth of the people.”
+              - paragraph [ref=e474]: CTO · Fintech, >$1Bn TPV
+            - article [ref=e476]:
+              - paragraph [ref=e477]: “You don't want to measure the quality of input. You want to measure the quality of output.”
+              - paragraph [ref=e480]: CTO · Developer Tools platform
+            - article [ref=e482]:
+              - paragraph [ref=e483]: “We are doing a lot of stuff but are blind on effectiveness.”
+              - paragraph [ref=e486]: VP Eng · Enterprise SaaS
+            - article [ref=e488]:
+              - paragraph [ref=e489]: “I don't have a good way of doing metrics-based AI analysis. It is definitely vague right now.”
+              - paragraph [ref=e492]: CTO · B2B SaaS
+          - generic [ref=e494]:
+            - article [ref=e496]:
+              - paragraph [ref=e497]: “There's a year-on-year productivity increase you need to show. 20%. You can't just say they're now writing 120 lines of code.”
+              - paragraph [ref=e500]: TPM · FAANG
+            - article [ref=e502]:
+              - paragraph [ref=e503]: “The primary bottleneck is code reviews. We need ways to speed this up.”
+              - paragraph [ref=e506]: Engineering Leader · B2B SaaS
+            - article [ref=e508]:
+              - paragraph [ref=e509]: “Specific instructions were given. They didn't do it. Just generated some code, it's working, so they just push it.”
+              - paragraph [ref=e512]: Engineering Leader · Mid-market SaaS
+            - article [ref=e514]:
+              - paragraph [ref=e515]: “Right now there is no tool. I have to manually go and ask the status. I have to actually follow up.”
+              - paragraph [ref=e518]: Engineering Leader · Enterprise
+            - article [ref=e520]:
+              - paragraph [ref=e521]: “DORA is not enough. We need a post-shipment quality metric.”
+              - paragraph [ref=e524]: Engineering Leader cohort synthesis
+            - article [ref=e526]:
+              - paragraph [ref=e527]: “There's a year-on-year productivity increase you need to show. 20%. You can't just say they're now writing 120 lines of code.”
+              - paragraph [ref=e530]: TPM · FAANG
+            - article [ref=e532]:
+              - paragraph [ref=e533]: “The primary bottleneck is code reviews. We need ways to speed this up.”
+              - paragraph [ref=e536]: Engineering Leader · B2B SaaS
+            - article [ref=e538]:
+              - paragraph [ref=e539]: “Specific instructions were given. They didn't do it. Just generated some code, it's working, so they just push it.”
+              - paragraph [ref=e542]: Engineering Leader · Mid-market SaaS
+            - article [ref=e544]:
+              - paragraph [ref=e545]: “Right now there is no tool. I have to manually go and ask the status. I have to actually follow up.”
+              - paragraph [ref=e548]: Engineering Leader · Enterprise
+            - article [ref=e550]:
+              - paragraph [ref=e551]: “DORA is not enough. We need a post-shipment quality metric.”
+              - paragraph [ref=e554]: Engineering Leader cohort synthesis
+  - alert [ref=e555]

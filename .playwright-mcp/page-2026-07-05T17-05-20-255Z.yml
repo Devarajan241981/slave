@@ -1,0 +1,90 @@
+- generic [active] [ref=e1]:
+  - text: · · · · · · · · · · · · ✓ ✓ ✓ ✓ — — ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]: SLAVE
+        - generic [ref=e7]: BETA
+      - navigation [ref=e8]:
+        - generic [ref=e9]: Discover
+        - button "▦ Dashboard" [ref=e10] [cursor=pointer]:
+          - generic [ref=e11]: ▦
+          - text: Dashboard
+        - button "Jobs NEW" [ref=e12] [cursor=pointer]:
+          - img [ref=e14]
+          - text: Jobs
+          - generic [ref=e17]: NEW
+        - button "☰ Applications" [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]: ☰
+          - text: Applications
+        - button "▶ Agent Runs" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: ▶
+          - text: Agent Runs
+        - generic [ref=e22]: Workspace
+        - button "◫ Resumes" [ref=e23] [cursor=pointer]:
+          - generic [ref=e24]: ◫
+          - text: Resumes
+        - button "⬡ Portals" [ref=e25] [cursor=pointer]:
+          - generic [ref=e26]: ⬡
+          - text: Portals
+        - button "◎ Profile" [ref=e27] [cursor=pointer]:
+          - generic [ref=e28]: ◎
+          - text: Profile
+        - button "◈ CV Builder" [ref=e29] [cursor=pointer]:
+          - generic [ref=e30]: ◈
+          - text: CV Builder
+        - 'button "{} Developer" [ref=e31] [cursor=pointer]':
+          - generic [ref=e32]: "{}"
+          - text: Developer
+      - generic [ref=e34]:
+        - generic [ref=e35]: J
+        - generic [ref=e36]: devarajanchandu@gmail.com
+        - button "⏻" [ref=e37] [cursor=pointer]
+    - main [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]:
+          - button "Toggle sidebar" [ref=e41] [cursor=pointer]:
+            - img [ref=e42]
+          - generic [ref=e46]: Dashboard
+        - generic [ref=e47]:
+          - generic [ref=e50]: Idle
+          - button "▶ Run Agent" [ref=e51] [cursor=pointer]
+      - generic [ref=e53]:
+        - generic [ref=e54]:
+          - generic [ref=e55]:
+            - img [ref=e57]
+            - generic [ref=e59]:
+              - generic [ref=e60]: You're on the free plan — 20 applications/day
+              - generic [ref=e61]: Upgrade to Pro ($12/mo) — we handle AI, 50 apps/hour, no API key needed.
+          - generic [ref=e62]:
+            - button "Upgrade → Pro" [ref=e63] [cursor=pointer]
+            - button "✕" [ref=e64] [cursor=pointer]
+        - generic [ref=e65]:
+          - generic [ref=e66]:
+            - generic [ref=e67]: Applied
+            - generic [ref=e68]: "0"
+          - generic [ref=e69]:
+            - generic [ref=e70]: Companies
+            - generic [ref=e71]: "0"
+          - generic [ref=e72]:
+            - generic [ref=e73]: Failed / Errors
+            - generic [ref=e74]: "14"
+          - generic [ref=e75]:
+            - generic [ref=e76]: Skipped
+            - generic [ref=e77]: "262"
+        - generic [ref=e79]: Recent Applications
+        - table [ref=e81]:
+          - rowgroup [ref=e82]:
+            - row "Company Role Location Score Status Source When" [ref=e83]:
+              - columnheader "Company" [ref=e84]
+              - columnheader "Role" [ref=e85]
+              - columnheader "Location" [ref=e86]
+              - columnheader "Score" [ref=e87]
+              - columnheader "Status" [ref=e88]
+              - columnheader "Source" [ref=e89]
+              - columnheader "When" [ref=e90]
+          - rowgroup [ref=e91]:
+            - row "◌ No applications here yet." [ref=e92]:
+              - cell "◌ No applications here yet." [ref=e93]:
+                - generic [ref=e94]: ◌
+                - paragraph [ref=e95]: No applications here yet.

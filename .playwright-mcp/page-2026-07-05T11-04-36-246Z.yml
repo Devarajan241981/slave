@@ -1,0 +1,74 @@
+- generic [active] [ref=e1]:
+  - text: ✓ ✓ ✓ ✓ — — ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]: SLAVE
+        - generic [ref=e7]: BETA
+      - navigation [ref=e8]:
+        - generic [ref=e9]: Overview
+        - button "▦ Dashboard" [ref=e10] [cursor=pointer]:
+          - generic [ref=e11]: ▦
+          - text: Dashboard
+        - button "☰ Applications" [ref=e12] [cursor=pointer]:
+          - generic [ref=e13]: ☰
+          - text: Applications
+        - button "▶ Agent Runs" [ref=e14] [cursor=pointer]:
+          - generic [ref=e15]: ▶
+          - text: Agent Runs
+        - generic [ref=e16]: Setup
+        - button "◫ Resumes" [ref=e17] [cursor=pointer]:
+          - generic [ref=e18]: ◫
+          - text: Resumes
+        - button "⬡ Portals" [ref=e19] [cursor=pointer]:
+          - generic [ref=e20]: ⬡
+          - text: Portals
+        - button "◎ Profile" [ref=e21] [cursor=pointer]:
+          - generic [ref=e22]: ◎
+          - text: Profile
+        - button "◈ CV Builder" [ref=e23] [cursor=pointer]:
+          - generic [ref=e24]: ◈
+          - text: CV Builder
+        - 'button "{} Developer" [ref=e25] [cursor=pointer]':
+          - generic [ref=e26]: "{}"
+          - text: Developer
+      - generic [ref=e28]:
+        - generic [ref=e29]: J
+        - generic [ref=e30]: devarajanchandu@gmail.com
+        - button "⏻" [ref=e31] [cursor=pointer]
+    - main [ref=e32]:
+      - generic [ref=e33]:
+        - generic [ref=e34]: Dashboard
+        - generic [ref=e35]:
+          - generic [ref=e38]: Idle
+          - button "▶ Run Agent" [ref=e39] [cursor=pointer]
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - generic [ref=e43]:
+            - generic [ref=e44]: Applied
+            - generic [ref=e45]: "0"
+          - generic [ref=e46]:
+            - generic [ref=e47]: Companies
+            - generic [ref=e48]: "0"
+          - generic [ref=e49]:
+            - generic [ref=e50]: Failed / Errors
+            - generic [ref=e51]: "14"
+          - generic [ref=e52]:
+            - generic [ref=e53]: Skipped
+            - generic [ref=e54]: "262"
+        - generic [ref=e56]: Recent Applications
+        - table [ref=e58]:
+          - rowgroup [ref=e59]:
+            - row "Company Role Location Score Status Source When" [ref=e60]:
+              - columnheader "Company" [ref=e61]
+              - columnheader "Role" [ref=e62]
+              - columnheader "Location" [ref=e63]
+              - columnheader "Score" [ref=e64]
+              - columnheader "Status" [ref=e65]
+              - columnheader "Source" [ref=e66]
+              - columnheader "When" [ref=e67]
+          - rowgroup [ref=e68]:
+            - row "◌ No applications here yet." [ref=e69]:
+              - cell "◌ No applications here yet." [ref=e70]:
+                - generic [ref=e71]: ◌
+                - paragraph [ref=e72]: No applications here yet.

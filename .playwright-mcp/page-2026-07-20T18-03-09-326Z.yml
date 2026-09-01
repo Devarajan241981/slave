@@ -1,0 +1,32 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]: SLAVE Agent — Resume Tailoring Pipeline
+    - generic [ref=e5]: Backend Engineer @ Razorpay Payments
+  - generic [ref=e7]:
+    - generic [ref=e8] [cursor=pointer]:
+      - generic [ref=e9]: "1"
+      - generic [ref=e10]: Parse CV
+    - generic [ref=e11] [cursor=pointer]:
+      - generic [ref=e12]: "2"
+      - generic [ref=e13]: Read JD
+    - generic [ref=e14] [cursor=pointer]:
+      - generic [ref=e15]: "3"
+      - generic [ref=e16]: Reorder Skills
+    - generic [ref=e17] [cursor=pointer]:
+      - generic [ref=e18]: "4"
+      - generic [ref=e19]: Write Summary
+    - generic [ref=e20] [cursor=pointer]:
+      - generic [ref=e21]: "5"
+      - generic [ref=e22]: Done
+  - generic [ref=e23]:
+    - generic [ref=e29]: resume_tailor.py
+    - generic [ref=e31]:
+      - heading "Watch your resume get tailored — live" [level=2] [ref=e32]:
+        - text: Watch your resume
+        - text: get tailored — live
+      - paragraph [ref=e33]: For every job, SLAVE reads your CV, parses the JD, asks Ollama to reorder your skills and write a targeted summary, then builds a 1-page PDF — all in under 15 seconds.
+      - generic [ref=e34]: "Model: llama3.1:8b · Running: localhost:11434"
+    - text: › › › › • • • • •
+  - generic [ref=e35]:
+    - button "← Back" [disabled] [ref=e36]
+    - button "▶ Watch it happen" [ref=e37] [cursor=pointer]

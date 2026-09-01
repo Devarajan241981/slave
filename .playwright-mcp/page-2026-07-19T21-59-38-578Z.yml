@@ -1,0 +1,37 @@
+- generic [active] [ref=e1]:
+  - img
+  - img
+  - generic [ref=e5]:
+    - link "Naukri.com" [ref=e6] [cursor=pointer]:
+      - /url: https://www.naukri.com
+      - img "Naukri.com" [ref=e7]
+    - navigation "Main navigation":
+      - list [ref=e8]:
+        - listitem [ref=e9]:
+          - link "Jobs" [ref=e10] [cursor=pointer]:
+            - /url: https://www.naukri.com
+            - generic [ref=e11]: Jobs
+        - listitem [ref=e12]:
+          - link "Companies" [ref=e13] [cursor=pointer]:
+            - /url: https://www.naukri.com/companies-hiring-in-india?src=gnbCompanies_homepage_srch
+            - generic [ref=e14]: Companies
+        - listitem [ref=e15]:
+          - link "Services" [ref=e16] [cursor=pointer]:
+            - /url: https://resume.naukri.com/?fftid=100001
+            - generic [ref=e17]: Services
+    - generic [ref=e18] [cursor=pointer]:
+      - button "Search jobs here" [ref=e19]
+      - generic [ref=e20]: Search jobs here
+      - button [ref=e21]:
+        - generic [ref=e22]: 
+    - generic [ref=e23]:
+      - link "Login" [ref=e24] [cursor=pointer]:
+        - /url: https://login.naukri.com/nLogin/Login.php
+      - link "Register" [ref=e25] [cursor=pointer]:
+        - /url: https://www.naukri.com/registration/createAccount?othersrcp=22636
+    - list [ref=e26]:
+      - listitem [ref=e27]:
+        - button "For employers" [ref=e28]:
+          - generic [ref=e29]:
+            - text: For employers
+            - generic [ref=e30]: 

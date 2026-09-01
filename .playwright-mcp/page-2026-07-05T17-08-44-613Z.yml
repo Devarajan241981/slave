@@ -1,0 +1,103 @@
+- generic [active] [ref=e1]:
+  - text: · · · · · · · · · · · · ✓ ✓ ✓ ✓ — — ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]: SLAVE
+        - generic [ref=e7]: BETA
+      - navigation [ref=e8]:
+        - generic [ref=e9]: Discover
+        - button "▦ Dashboard" [ref=e10] [cursor=pointer]:
+          - generic [ref=e11]: ▦
+          - text: Dashboard
+        - button "Jobs NEW" [ref=e12] [cursor=pointer]:
+          - img [ref=e14]
+          - text: Jobs
+          - generic [ref=e17]: NEW
+        - button "☰ Applications" [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]: ☰
+          - text: Applications
+        - button "▶ Agent Runs" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: ▶
+          - text: Agent Runs
+        - generic [ref=e22]: Workspace
+        - button "◫ Resumes" [ref=e23] [cursor=pointer]:
+          - generic [ref=e24]: ◫
+          - text: Resumes
+        - button "⬡ Portals" [ref=e25] [cursor=pointer]:
+          - generic [ref=e26]: ⬡
+          - text: Portals
+        - button "◎ Profile" [ref=e27] [cursor=pointer]:
+          - generic [ref=e28]: ◎
+          - text: Profile
+        - button "◈ CV Builder" [ref=e29] [cursor=pointer]:
+          - generic [ref=e30]: ◈
+          - text: CV Builder
+        - 'button "{} Developer" [ref=e31] [cursor=pointer]':
+          - generic [ref=e32]: "{}"
+          - text: Developer
+      - generic [ref=e34]:
+        - generic [ref=e35]: J
+        - generic [ref=e36]: devarajanchandu@gmail.com
+        - button "⏻" [ref=e37] [cursor=pointer]
+    - main [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]:
+          - button "Toggle sidebar" [ref=e41] [cursor=pointer]:
+            - img [ref=e42]
+          - generic [ref=e46]: Agent Runs
+        - generic [ref=e47]:
+          - generic [ref=e50]: Idle
+          - button "▶ Run Agent" [ref=e51] [cursor=pointer]
+      - generic [ref=e4595]:
+        - generic [ref=e4596]:
+          - generic [ref=e4597]:
+            - generic [ref=e4598]:
+              - text: "Run #3"
+              - generic [ref=e4599]: interrupted
+            - generic [ref=e4600]: 5 Jul 10:11 am → 5 Jul 10:22 am
+          - generic [ref=e4601]:
+            - generic [ref=e4602]:
+              - generic [ref=e4603]: "0"
+              - generic [ref=e4604]: Applied
+            - generic [ref=e4605]:
+              - generic [ref=e4606]: "0"
+              - generic [ref=e4607]: Skipped
+            - generic [ref=e4608]:
+              - generic [ref=e4609]: "0"
+              - generic [ref=e4610]: Failed
+          - button "View Log" [ref=e4611] [cursor=pointer]
+        - generic [ref=e4612]:
+          - generic [ref=e4613]:
+            - generic [ref=e4614]:
+              - text: "Run #2"
+              - generic [ref=e4615]: interrupted
+            - generic [ref=e4616]: 5 Jul 10:00 am → 5 Jul 10:08 am
+          - generic [ref=e4617]:
+            - generic [ref=e4618]:
+              - generic [ref=e4619]: "0"
+              - generic [ref=e4620]: Applied
+            - generic [ref=e4621]:
+              - generic [ref=e4622]: "0"
+              - generic [ref=e4623]: Skipped
+            - generic [ref=e4624]:
+              - generic [ref=e4625]: "0"
+              - generic [ref=e4626]: Failed
+          - button "View Log" [ref=e4627] [cursor=pointer]
+        - generic [ref=e4628]:
+          - generic [ref=e4629]:
+            - generic [ref=e4630]:
+              - text: "Run #1"
+              - generic [ref=e4631]: interrupted
+            - generic [ref=e4632]: 16 Jun 02:51 pm → 16 Jun 02:55 pm
+          - generic [ref=e4633]:
+            - generic [ref=e4634]:
+              - generic [ref=e4635]: "0"
+              - generic [ref=e4636]: Applied
+            - generic [ref=e4637]:
+              - generic [ref=e4638]: "0"
+              - generic [ref=e4639]: Skipped
+            - generic [ref=e4640]:
+              - generic [ref=e4641]: "0"
+              - generic [ref=e4642]: Failed
+          - button "View Log" [ref=e4643] [cursor=pointer]

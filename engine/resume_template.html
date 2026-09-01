@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Jai Chandra Kumar Devarajan — Resume</title>
+<style>
+/* ── Tokens ──────────────────────────────────────── */
+:root {
+  --ink:    #17181C;
+  --accent: #1A5637;
+  --link:   #1558C0;
+  --muted:  #555B6E;
+}
+
+/* ── Print ───────────────────────────────────────── */
+@page { size: A4 portrait; margin: 12mm 14mm 10mm 14mm; }
+
+/* ── Reset ───────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: #c8c8c8; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; padding: 16px 0; font-family: system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; }
+
+/* ── A4 paper shell ──────────────────────────────── */
+.page {
+  width: 210mm;
+  height: 297mm;
+  overflow: hidden;          /* hard A4 boundary */
+  background: #fff;
+  margin: 0 auto;
+  box-shadow: 0 4px 32px rgba(0,0,0,.25);
+  position: relative;
+}
+
+/* ── Content area (this gets auto-scaled to fit) ─── */
+.c {
+  padding: 12mm 14mm 10mm 14mm;
+  transform-origin: top left;
+  /* width stays 210mm; height is natural */
+}
+
+/* Print: strip chrome */
+@media print {
+  html { background: none; }
+  body { padding: 0; }
+  .page { width: auto; height: auto; overflow: visible; box-shadow: none; margin: 0; }
+  .c { transform: none !important; }
+}
+
+/* ── Header ──────────────────────────────────────── */
+h1 {
+  font-size: 20pt; font-weight: 800; text-transform: uppercase;
+  letter-spacing: .05em; text-align: center; color: var(--ink); line-height: 1;
+}
+.hdr-sub { text-align: center; font-size: 8.2pt; color: var(--ink); margin-top: 1.2mm; }
+.hdr-links { text-align: center; font-size: 8.2pt; margin-top: 0.8mm; }
+.hdr-links a { color: var(--link); text-decoration: none; font-weight: 600; }
+.pipe { color: var(--muted); margin: 0 1.5mm; }
+.hr-name { border: none; border-top: 1.2pt solid var(--ink); margin: 2mm 0 0; }
+
+/* ── Sections ────────────────────────────────────── */
+section { margin-top: 2.2mm; }
+.sh {
+  font-size: 7.9pt; font-weight: 800; text-transform: uppercase;
+  letter-spacing: .13em; color: var(--accent);
+  border-bottom: .9pt solid var(--accent);
+  padding-bottom: 0.4mm; margin-bottom: 1.4mm;
+}
+
+/* ── Base text ───────────────────────────────────── */
+.c { font-size: 8.4pt; line-height: 1.34; color: var(--ink); }
+p  { font-size: 8.4pt; line-height: 1.34; }
+
+/* ── Skills ──────────────────────────────────────── */
+#skills { display: flex; flex-direction: column; gap: 0.35mm; }
+.sk { display: flex; gap: 1.5mm; font-size: 8.4pt; line-height: 1.34; }
+.sk-k { font-weight: 700; white-space: nowrap; min-width: 24mm; flex-shrink: 0; }
+
+/* ── Experience ──────────────────────────────────── */
+.xp-row { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
+.xp-title { font-weight: 700; font-size: 8.5pt; }
+.xp-title a { color: var(--link); text-decoration: none; font-weight: 700; }
+.xp-date { font-size: 8.2pt; white-space: nowrap; flex-shrink: 0; }
+.xp-sub { font-size: 8.2pt; font-style: italic; margin-bottom: 1.1mm; }
+
+/* ── Bullets ─────────────────────────────────────── */
+ul { list-style: none; padding: 0; }
+ul li {
+  font-size: 8.2pt; line-height: 1.34;
+  padding-left: 3mm; position: relative; margin-bottom: 0.55mm;
+}
+ul li::before { content: '•'; position: absolute; left: 0; }
+
+/* ── Projects ────────────────────────────────────── */
+.pj { margin-bottom: 1.6mm; }
+.pj-row { display: flex; justify-content: space-between; align-items: baseline; gap: 2mm; }
+.pj-title { font-weight: 700; font-size: 8.5pt; }
+.pj-arr { color: var(--link); text-decoration: none; font-weight: 700; flex-shrink: 0; font-size: 8.5pt; }
+
+/* ── Education ───────────────────────────────────── */
+.edu { margin-bottom: 1.3mm; }
+.edu-row { display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
+.edu-name { font-weight: 700; font-size: 8.5pt; }
+.edu-name a { color: var(--link); text-decoration: none; font-weight: 700; }
+.edu-date { font-size: 8.2pt; white-space: nowrap; flex-shrink: 0; }
+.edu-deg { font-size: 8.2pt; font-style: italic; }
+
+/* ── Certs / Achievements / Publications ─────────── */
+.lr {
+  display: flex; justify-content: space-between; align-items: baseline;
+  gap: 3mm; padding-left: 3mm; position: relative;
+  font-size: 8.2pt; line-height: 1.34; margin-bottom: 0.55mm;
+}
+.lr::before { content: '•'; position: absolute; left: 0; }
+.lr-link { color: var(--link); font-weight: 700; text-decoration: none; white-space: nowrap; flex-shrink: 0; }
+
+/* ── Viewport scaling (web preview only) ─────────── */
+@media screen {
+  .page { cursor: default; }
+}
+</style>
+</head>
+<body>
+<div class="page" id="pg">
+<div class="c" id="cv">
+
+  <!-- HEADER -->
+  <h1>Jai Chandra Kumar Devarajan</h1>
+  <div class="hdr-sub">Bangalore, India &nbsp;|&nbsp; +91 9663397727 &nbsp;|&nbsp; Immediate Joiner</div>
+  <div class="hdr-links">
+    <a href="mailto:jaichandra.kumar@seaedu.ac.in">Mail</a><span class="pipe">|</span><a href="https://github.com/YOUR_GITHUB">GitHub</a><span class="pipe">|</span><a href="https://linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a><span class="pipe">|</span><a href="https://YOUR_PORTFOLIO">Portfolio</a>
+  </div>
+  <hr class="hr-name">
+
+  <!-- PROFESSIONAL SUMMARY — LLM edits the text inside #summary only -->
+  <section>
+    <div class="sh">Professional Summary</div>
+    <p id="summary">Computer Science graduate (B.E., June 2026) with 9 months of production internship experience as a Python Backend Developer and Technical Lead. Specializes in Django REST Framework, FastAPI, and AI/LLM integration (OpenAI GPT-4, Gemini). Built AI agent pipelines, REST APIs, and microservices in production. Immediately available with no notice period.</p>
+  </section>
+
+  <!-- TECHNICAL SKILLS — LLM reorders the .sk rows inside #skills only -->
+  <section>
+    <div class="sh">Technical Skills</div>
+    <div id="skills">
+      <div class="sk" id="sk-languages"><div class="sk-k">Languages:</div><div>Python, JavaScript, TypeScript, Java, C++</div></div>
+      <div class="sk" id="sk-backend"><div class="sk-k">Backend:</div><div>Django, Django REST Framework (DRF), FastAPI, Flask, REST API Development, Microservices Architecture</div></div>
+      <div class="sk" id="sk-ai"><div class="sk-k">AI &amp; LLMs:</div><div>OpenAI GPT-4, Gemini API, LLM Integration, AI Agent Pipelines, n8n, Make.com, Prompt Engineering, Webhooks</div></div>
+      <div class="sk" id="sk-databases"><div class="sk-k">Databases:</div><div>PostgreSQL (Optimization), MongoDB, Redis</div></div>
+      <div class="sk" id="sk-frontend"><div class="sk-k">Frontend:</div><div>React.js, Next.js, TypeScript, Tailwind CSS, shadcn/ui, MERN Stack</div></div>
+      <div class="sk" id="sk-cloud"><div class="sk-k">Cloud &amp; DevOps:</div><div>AWS (EC2, Lambda), GCP, Docker, CI/CD Pipelines, GitHub Actions</div></div>
+      <div class="sk" id="sk-tools"><div class="sk-k">Tools &amp; Methods:</div><div>Git, GitLab, Jira, Postman, Selenium, Agile/Scrum, Technical Leadership</div></div>
+    </div>
+  </section>
+
+  <!-- INDUSTRY EXPERIENCE -->
+  <section>
+    <div class="sh">Industry Experience</div>
+    <div class="xp-row">
+      <div class="xp-title">Full Stack Developer Intern, <a href="https://netpy.in">Netpy Technologies</a></div>
+      <div class="xp-date">Oct 2025 – Jun 2026</div>
+    </div>
+    <div class="xp-sub">Tech Lead &amp; Project Manager &nbsp;|&nbsp; Bangalore</div>
+    <ul>
+      <li>Led a team of 4 engineers, owning end-to-end architecture, sprint planning, and delivery for production-grade client projects.</li>
+      <li>Engineered scalable REST APIs using Django REST Framework and FastAPI for high-traffic production environments.</li>
+      <li>Integrated OpenAI GPT-4 and Gemini APIs to build AI-powered features and automated agent pipelines for clients.</li>
+      <li>Established Docker-based CI/CD pipelines with GitHub Actions for fast, reliable continuous delivery to production.</li>
+      <li>Implemented JWT authentication, Redis caching, and RBAC for granular access control across distributed microservices.</li>
+    </ul>
+  </section>
+
+  <!-- PROJECTS -->
+  <section>
+    <div class="sh">Projects</div>
+
+    <div class="pj">
+      <div class="pj-row">
+        <div class="pj-title">StackSense – Observability &amp; Monitoring Platform (Founder)</div>
+        <a class="pj-arr" href="https://stacksense.io">→</a>
+      </div>
+      <ul>
+        <li>Engineered distributed microservices monitoring using real-time event triggers, FastAPI, and metrics aggregation pipelines.</li>
+        <li>Built telemetry pipelines for anomaly detection and dependency mapping to optimize performance at scale.</li>
+      </ul>
+    </div>
+
+    <div class="pj">
+      <div class="pj-row">
+        <div class="pj-title">Gill Organics – Organic Farm-Box Delivery Platform (Django + React/Next.js)</div>
+        <a class="pj-arr" href="https://gillorganics.in">→</a>
+      </div>
+      <ul>
+        <li>Built a full-stack farm-box delivery platform with Django REST Framework + React/Next.js (App Router), featuring role-based Customer, Packer, and Driver modules with end-to-end fulfillment tracking.</li>
+        <li>Implemented JWT auth, Redis caching, and PostgreSQL query optimization; streamlined pack-to-dispatch workflow, improving transaction reliability by 6% and reducing catalog/tracking latency.</li>
+      </ul>
+    </div>
+
+    <div class="pj">
+      <div class="pj-row">
+        <div class="pj-title">Bigpool – Multi-Vendor E-Commerce Marketplace (Next.js 16 + TypeScript)</div>
+        <a class="pj-arr" href="https://bigpool.in">→</a>
+      </div>
+      <ul>
+        <li>Built a full-stack multi-vendor marketplace with Next.js 16, React 19, TypeScript, Tailwind/shadcn-ui; customer and seller portals across 8+ categories with Zustand global state, cart, and checkout.</li>
+        <li>JWT/bcrypt auth, Supabase (PostgreSQL), Razorpay payments (UPI/card/netbanking), Resend email; shipped as installable PWA with Capacitor (Android), Cloudinary uploads, deployed on Render + Cloudflare.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section>
+    <div class="sh">Education</div>
+    <div class="edu">
+      <div class="edu-row">
+        <div class="edu-name"><a href="#">S.E.A College of Engineering, Bangalore</a></div>
+        <div class="edu-date">2022 – Jun 2026</div>
+      </div>
+      <div class="edu-deg">B.E. – Computer Science &amp; Engineering</div>
+    </div>
+    <div class="edu">
+      <div class="edu-row">
+        <div class="edu-name">RK Vision PU College</div>
+        <div class="edu-date">2020 – 2022</div>
+      </div>
+      <div class="edu-deg">PUC – PCMB</div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section>
+    <div class="sh">Certifications</div>
+    <div class="lr"><span>Introduction to Data Science</span><a class="lr-link" href="#">Cisco</a></div>
+    <div class="lr"><span>Advanced Software Engineering</span><a class="lr-link" href="#">Walmart</a></div>
+    <div class="lr"><span>AWS EC2 &amp; Lambda</span><a class="lr-link" href="#">Simplilearn</a></div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section>
+    <div class="sh">Achievements</div>
+    <div class="lr"><span>Regional Round Winner</span><a class="lr-link" href="#">TCS TechBytes</a></div>
+    <div class="lr"><span>Solved 100+ DSA problems on competitive platforms</span></div>
+    <div class="lr"><span>University Hackathon Finalist – S.E.A College</span></div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section>
+    <div class="sh">Publications</div>
+    <div class="lr">
+      <span>"Confidential Stock Trading on Encrypted VMs" – International Journal for Multidisciplinary Research (IJFMR), 2025.</span>
+      <a class="lr-link" href="#">→</a>
+    </div>
+  </section>
+
+</div><!-- .c -->
+</div><!-- .page -->
+
+<script>
+(function () {
+  var pg = document.getElementById('pg');   // A4 box  (297mm tall, overflow:hidden)
+  var cv = document.getElementById('cv');   // content (natural height)
+
+  function fit() {
+    cv.style.transform = '';               // reset first
+    cv.style.width = '';
+
+    var avail = pg.clientHeight;           // px equivalent of 297mm minus vertical padding
+    var used  = cv.scrollHeight;
+
+    if (used > avail) {
+      var s = avail / used;
+      /* scale content to fit; expand width so text reflows at correct column width */
+      cv.style.transformOrigin = 'top left';
+      cv.style.transform = 'scale(' + s + ')';
+      cv.style.width = (100 / s) + '%';
+    }
+
+    /* viewport scaling so A4 paper fits the browser window */
+    var vw   = window.innerWidth;
+    var pgW  = pg.offsetWidth;            /* ≈794px = 210mm at 96dpi */
+    var zoom = Math.min(1, (vw - 32) / pgW);
+    pg.style.zoom = zoom < 1 ? zoom : '';
+  }
+
+  window.addEventListener('resize', fit);
+  fit();
+})();
+</script>
+</body>
+</html>

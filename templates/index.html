@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Agent Dashboard</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d27;
+      --surface2: #242736;
+      --border: #2e3246;
+      --accent: #6c63ff;
+      --accent2: #00d4aa;
+      --success: #22c55e;
+      --warn: #f59e0b;
+      --danger: #ef4444;
+      --text: #e2e8f0;
+      --muted: #8892a4;
+      --sidebar: 260px;
+    }
+
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+           background: var(--bg); color: var(--text); min-height: 100vh; }
+
+    /* ── Layout ── */
+    .layout { display: grid; grid-template-columns: var(--sidebar) 1fr; height: 100vh; }
+
+    /* ── Sidebar ── */
+    .sidebar {
+      background: var(--surface);
+      border-right: 1px solid var(--border);
+      display: flex; flex-direction: column;
+      overflow: hidden;
+    }
+    .sidebar-header {
+      padding: 20px 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .logo { display: flex; align-items: center; gap: 10px; }
+    .logo-icon { font-size: 24px; }
+    .logo-text { font-size: 15px; font-weight: 700; color: var(--text); line-height: 1.2; }
+    .logo-sub  { font-size: 11px; color: var(--muted); }
+
+    .nav { padding: 12px 8px; flex: 1; overflow-y: auto; }
+    .nav-item {
+      display: flex; align-items: center; gap: 10px;
+      padding: 9px 12px; border-radius: 8px;
+      cursor: pointer; font-size: 13px; color: var(--muted);
+      transition: all 0.15s; margin-bottom: 2px;
+    }
+    .nav-item:hover { background: var(--surface2); color: var(--text); }
+    .nav-item.active { background: rgba(108,99,255,0.15); color: var(--accent); }
+    .nav-item .icon { font-size: 16px; width: 20px; text-align: center; }
+
+    .sidebar-footer {
+      padding: 14px 18px;
+      border-top: 1px solid var(--border);
+      font-size: 11px; color: var(--muted);
+    }
+    .status-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%;
+                  background: var(--success); margin-right: 5px; }
+    .status-dot.idle { background: var(--muted); }
+    .status-dot.running { background: var(--accent2); animation: pulse 1s infinite; }
+
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
+
+    /* ── Main ── */
+    .main { display: flex; flex-direction: column; overflow: hidden; }
+
+    .topbar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 0 24px;
+      height: 56px;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-shrink: 0;
+    }
+    .topbar-title { font-size: 15px; font-weight: 600; }
+    .topbar-actions { display: flex; gap: 10px; align-items: center; }
+
+    .btn {
+      padding: 7px 16px; border-radius: 8px; font-size: 13px;
+      font-weight: 600; cursor: pointer; border: none; transition: all 0.15s;
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: #7c74ff; }
+    .btn-primary:disabled { background: var(--surface2); color: var(--muted); cursor: not-allowed; }
+    .btn-success { background: var(--success); color: #fff; }
+    .btn-outline {
+      background: transparent; color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-outline:hover { background: var(--surface2); }
+    .btn-danger { background: var(--danger); color: #fff; }
+
+    .content { flex: 1; overflow-y: auto; padding: 24px; }
+
+    /* ── Cards ── */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 14px; margin-bottom: 24px;
+    }
+    .stat-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px 18px;
+    }
+    .stat-label { font-size: 11px; color: var(--muted); text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-bottom: 6px; }
+    .stat-value { font-size: 28px; font-weight: 700; line-height: 1; }
+    .stat-sub   { font-size: 11px; color: var(--muted); margin-top: 4px; }
+    .c-green  { color: var(--success); }
+    .c-red    { color: var(--danger); }
+    .c-yellow { color: var(--warn); }
+    .c-accent { color: var(--accent); }
+    .c-accent2{ color: var(--accent2); }
+
+    /* ── Table ── */
+    .table-wrap {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; overflow: hidden; margin-bottom: 24px;
+    }
+    .table-header {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .table-title { font-size: 14px; font-weight: 600; }
+    .filter-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+
+    input, select {
+      background: var(--surface2); border: 1px solid var(--border);
+      color: var(--text); border-radius: 7px; padding: 6px 10px;
+      font-size: 12px; outline: none;
+    }
+    input:focus, select:focus { border-color: var(--accent); }
+
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th {
+      background: var(--surface2); color: var(--muted);
+      text-transform: uppercase; letter-spacing: 0.04em;
+      font-size: 10px; padding: 10px 14px; text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    td { padding: 10px 14px; border-bottom: 1px solid var(--border); }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: var(--surface2); }
+
+    .badge {
+      display: inline-block; padding: 2px 8px; border-radius: 99px;
+      font-size: 10px; font-weight: 600;
+    }
+    .badge-applied { background: rgba(34,197,94,0.15); color: var(--success); }
+    .badge-failed  { background: rgba(239,68,68,0.15);  color: var(--danger); }
+    .badge-error   { background: rgba(245,158,11,0.15); color: var(--warn); }
+    .badge-skipped { background: rgba(136,146,164,0.12); color: var(--muted); }
+
+    .tag { display: inline-block; padding: 1px 6px; border-radius: 4px;
+           font-size: 10px; background: rgba(108,99,255,0.12); color: var(--accent); }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Companies panel ── */
+    .companies-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px;
+    }
+    .co-group {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; overflow: hidden;
+    }
+    .co-group-header {
+      padding: 12px 16px; background: var(--surface2);
+      border-bottom: 1px solid var(--border);
+      font-size: 12px; font-weight: 600; display: flex; gap: 8px; align-items: center;
+    }
+    .co-list { padding: 8px 0; max-height: 340px; overflow-y: auto; }
+    .co-item {
+      padding: 6px 16px; font-size: 12px; color: var(--muted);
+      border-bottom: 1px solid rgba(255,255,255,0.03);
+    }
+    .co-item:last-child { border: none; }
+
+    /* ── Log panel ── */
+    .log-box {
+      background: #0a0c12; border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px; font-family: monospace;
+      font-size: 11px; color: #aab; line-height: 1.7;
+      max-height: 420px; overflow-y: auto;
+    }
+    .log-line.info    { color: #7ec8e3; }
+    .log-line.warning { color: var(--warn); }
+    .log-line.error   { color: var(--danger); }
+    .log-line.applied { color: var(--success); }
+
+    /* ── Cron settings ── */
+    .cron-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 20px; margin-bottom: 24px;
+    }
+    .cron-title { font-size: 14px; font-weight: 600; margin-bottom: 14px; }
+    .cron-row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+    .cron-field { display: flex; flex-direction: column; gap: 5px; }
+    .cron-field label { font-size: 11px; color: var(--muted); }
+    .cron-field input[type=number] { width: 80px; }
+    .cron-schedule {
+      font-family: monospace; font-size: 12px; color: var(--accent2);
+      background: var(--surface2); padding: 8px 12px; border-radius: 7px;
+      flex: 1; min-width: 200px;
+    }
+
+    /* ── Tabs ── */
+    .tab-bar {
+      display: flex; gap: 4px; padding: 0; margin-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    .tab {
+      padding: 10px 18px; font-size: 13px; cursor: pointer;
+      color: var(--muted); border-bottom: 2px solid transparent;
+      margin-bottom: -1px; transition: all 0.15s; background: none; border-left: none; border-right: none; border-top: none;
+    }
+    .tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+    .tab:hover:not(.active) { color: var(--text); }
+
+    /* views */
+    .view { display: none; }
+    .view.active { display: block; }
+
+    /* scrollbar */
+    ::-webkit-scrollbar { width: 5px; height: 5px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 99px; }
+
+    /* run animation */
+    .spin { animation: spin 1s linear infinite; display: inline-block; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .empty { text-align: center; padding: 40px; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+<div class="layout">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <div class="logo">
+        <div class="logo-icon">🤖</div>
+        <div>
+          <div class="logo-text">Job Agent</div>
+          <div class="logo-sub">Jai Chandra Kumar</div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <div class="nav-item active" onclick="showView('dashboard')">
+        <span class="icon">📊</span> Dashboard
+      </div>
+      <div class="nav-item" onclick="showView('jobs')">
+        <span class="icon">💼</span> Applications
+      </div>
+      <div class="nav-item" onclick="showView('companies')">
+        <span class="icon">🏢</span> Companies
+      </div>
+      <div class="nav-item" onclick="showView('log')">
+        <span class="icon">📋</span> Live Log
+      </div>
+      <div class="nav-item" onclick="showView('sessions')">
+        <span class="icon">🔑</span> Sessions
+      </div>
+      <div class="nav-item" onclick="showView('settings')">
+        <span class="icon">⚙️</span> Settings
+      </div>
+    </nav>
+
+    <div class="sidebar-footer">
+      <span class="status-dot idle" id="agent-dot"></span>
+      <span id="agent-label">Agent idle</span><br>
+      <span style="margin-top:4px;display:block">Last run: <span id="last-run">—</span></span>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <div class="main">
+    <div class="topbar">
+      <div class="topbar-title" id="page-title">Dashboard</div>
+      <div class="topbar-actions">
+        <button class="btn btn-outline" onclick="refreshAll()">↻ Refresh</button>
+        <button class="btn btn-primary" id="run-btn" onclick="runAgent()">▶ Run Now</button>
+      </div>
+    </div>
+
+    <div class="content">
+
+      <!-- ── DASHBOARD VIEW ── -->
+      <div class="view active" id="view-dashboard">
+        <div class="stats-grid" id="stats-grid">
+          <div class="stat-card">
+            <div class="stat-label">Total Applied</div>
+            <div class="stat-value c-green" id="s-applied">—</div>
+            <div class="stat-sub">all time</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Companies</div>
+            <div class="stat-value c-accent" id="s-companies">—</div>
+            <div class="stat-sub">unique</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Tracked Companies</div>
+            <div class="stat-value c-accent2" id="s-tracked">—</div>
+            <div class="stat-sub">in scraper</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Failed</div>
+            <div class="stat-value c-red" id="s-failed">—</div>
+            <div class="stat-sub">form errors</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">Skipped</div>
+            <div class="stat-value c-yellow" id="s-skipped">—</div>
+            <div class="stat-sub">low score</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-label">URLs in DB</div>
+            <div class="stat-value" id="s-urls">—</div>
+            <div class="stat-sub">dedup cache</div>
+          </div>
+        </div>
+
+        <!-- Recent applications -->
+        <div class="table-wrap">
+          <div class="table-header">
+            <div class="table-title">Recent Applications</div>
+            <button class="btn btn-outline" onclick="showView('jobs')">View all →</button>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th><th>Company</th><th>Role</th>
+                <th>Location</th><th>Score</th><th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="recent-tbody">
+              <tr><td colspan="6" class="empty">Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ── JOBS VIEW ── -->
+      <div class="view" id="view-jobs">
+        <div class="table-wrap">
+          <div class="table-header">
+            <div class="table-title">All Applications</div>
+            <div class="filter-row">
+              <input id="filter-company" placeholder="Filter company..." oninput="loadJobs()" />
+              <select id="filter-status" onchange="loadJobs()">
+                <option value="">All status</option>
+                <option value="applied">Applied</option>
+                <option value="failed">Failed</option>
+                <option value="error">Error</option>
+                <option value="skipped_low_score">Skipped</option>
+              </select>
+            </div>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>Date</th><th>Company</th><th>Role</th>
+                <th>Location</th><th>Work Type</th><th>Score</th><th>Status</th><th>Link</th>
+              </tr>
+            </thead>
+            <tbody id="jobs-tbody">
+              <tr><td colspan="8" class="empty">Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- ── COMPANIES VIEW ── -->
+      <div class="view" id="view-companies">
+        <div class="companies-grid" id="companies-grid">
+          <div class="co-group">
+            <div class="co-group-header">🌿 Greenhouse <span id="gh-count" style="color:var(--muted)"></span></div>
+            <div class="co-list" id="gh-list">Loading...</div>
+          </div>
+          <div class="co-group">
+            <div class="co-group-header">⚡ Lever <span id="lv-count" style="color:var(--muted)"></span></div>
+            <div class="co-list" id="lv-list">Loading...</div>
+          </div>
+          <div class="co-group">
+            <div class="co-group-header">✨ Ashby <span id="ash-count" style="color:var(--muted)"></span></div>
+            <div class="co-list" id="ash-list">Loading...</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── LOG VIEW ── -->
+      <div class="view" id="view-log">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+          <span style="font-size:14px;font-weight:600">Live Log <span id="log-running-badge"></span></span>
+          <button class="btn btn-outline" onclick="loadLog()">↻ Refresh log</button>
+        </div>
+        <div class="log-box" id="log-box">Loading...</div>
+      </div>
+
+      <!-- ── SESSIONS VIEW ── -->
+      <div class="view" id="view-sessions">
+        <div class="cron-card">
+          <div class="cron-title">🔑 Google Login Sessions</div>
+          <p style="font-size:13px;color:var(--muted);margin-bottom:20px;line-height:1.6">
+            Click <b style="color:var(--accent2)">Setup</b> on any portal. A visible browser will open —
+            just click <b>"Sign in with Google"</b>, select your Google account, and the session is saved automatically.
+            <br>You only need to do this <b>once per portal</b> (sessions last weeks/months).
+          </p>
+
+          <div id="sessions-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;">
+            <!-- populated by JS -->
+          </div>
+        </div>
+
+        <div class="cron-card" style="background:rgba(108,99,255,0.05);border-color:rgba(108,99,255,0.2)">
+          <div style="font-size:13px;color:var(--text)">
+            <b>How it works:</b><br>
+            <ol style="margin:10px 0 0 16px;line-height:2;color:var(--muted);font-size:12px">
+              <li>Click <b style="color:var(--accent2)">Setup Session</b> on a portal</li>
+              <li>A real Chrome browser opens on your screen</li>
+              <li>Click <b>"Sign in with Google"</b> in that browser</li>
+              <li>Select your Google account → approve permissions</li>
+              <li>Browser closes automatically, session is saved ✅</li>
+              <li>All future runs apply jobs automatically — no password needed</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── SETTINGS VIEW ── -->
+      <div class="view" id="view-settings">
+        <div class="cron-card">
+          <div class="cron-title">⏰ Cron Schedule</div>
+          <div class="cron-row">
+            <div class="cron-field">
+              <label>Hour (0–23)</label>
+              <input type="number" id="cron-hour" min="0" max="23" value="6" />
+            </div>
+            <div class="cron-field">
+              <label>Minute (0–59)</label>
+              <input type="number" id="cron-minute" min="0" max="59" value="0" />
+            </div>
+            <button class="btn btn-success" onclick="saveCron()">💾 Save Schedule</button>
+          </div>
+          <div style="margin-top:14px;">
+            <div class="cron-field" style="flex-direction:row;align-items:center;gap:10px;">
+              <label style="color:var(--muted);font-size:12px;">Active cron:</label>
+              <div class="cron-schedule" id="cron-display">Loading...</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cron-card">
+          <div class="cron-title">👤 Candidate Profile</div>
+          <table style="font-size:13px;">
+            <tbody id="profile-tbody"></tbody>
+          </table>
+        </div>
+
+        <div class="cron-card">
+          <div class="cron-title">🎯 Score Threshold</div>
+          <div class="cron-row">
+            <div class="cron-field">
+              <label>Min score to apply (current: <span id="score-val">35</span>)</label>
+              <input type="range" id="score-range" min="20" max="80" value="35"
+                     oninput="document.getElementById('score-val').textContent=this.value" />
+            </div>
+            <div style="font-size:12px;color:var(--muted);max-width:300px;">
+              Lower = more applications, less selective.<br>
+              Recommended: 35–50 for backend roles.
+            </div>
+          </div>
+        </div>
+
+        <div class="cron-card">
+          <div class="cron-title">🔐 Portal Credentials</div>
+          <p style="font-size:12px;color:var(--muted);margin-bottom:16px;">
+            Add your passwords so the agent can log in and apply on Naukri, Wellfound, LinkedIn etc.
+            Stored locally only.
+          </p>
+          <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;">
+            <div class="cron-field">
+              <label style="font-weight:600;color:var(--text);margin-bottom:6px">🟠 Naukri</label>
+              <input id="naukri-email" placeholder="Email" style="margin-bottom:6px" />
+              <input id="naukri-pass" type="password" placeholder="Password" />
+            </div>
+            <div class="cron-field">
+              <label style="font-weight:600;color:var(--text);margin-bottom:6px">🔵 LinkedIn</label>
+              <input id="li-email" placeholder="Email" style="margin-bottom:6px" />
+              <input id="li-pass" type="password" placeholder="Password" />
+            </div>
+            <div class="cron-field">
+              <label style="font-weight:600;color:var(--text);margin-bottom:6px">🟢 Internshala</label>
+              <input id="is-email" placeholder="Email" style="margin-bottom:6px" />
+              <input id="is-pass" type="password" placeholder="Password" />
+            </div>
+            <div class="cron-field">
+              <label style="font-weight:600;color:var(--text);margin-bottom:6px">⚡ Wellfound</label>
+              <input id="wf-email" placeholder="Email" style="margin-bottom:6px" />
+              <input id="wf-pass" type="password" placeholder="Password" />
+            </div>
+            <div class="cron-field">
+              <label style="font-weight:600;color:var(--text);margin-bottom:6px">✂️ Cutshort</label>
+              <input id="cs-email" placeholder="Email" style="margin-bottom:6px" />
+              <input id="cs-pass" type="password" placeholder="Password" />
+            </div>
+            <div class="cron-field">
+              <label style="font-weight:600;color:var(--text);margin-bottom:6px">⚙️ Instahyre</label>
+              <input id="ih-email" placeholder="Email" style="margin-bottom:6px" />
+              <input id="ih-pass" type="password" placeholder="Password" />
+            </div>
+            <div class="cron-field">
+              <label style="font-weight:600;color:var(--text);margin-bottom:6px">🔍 Indeed India</label>
+              <input id="in-email" placeholder="Email" style="margin-bottom:6px" />
+              <input id="in-pass" type="password" placeholder="Password" />
+            </div>
+            <div class="cron-field" style="background:var(--surface2);border-radius:8px;padding:10px;">
+              <label style="font-weight:600;color:var(--accent2);margin-bottom:6px">🆓 No Login Needed</label>
+              <div style="font-size:11px;color:var(--muted);line-height:1.8">
+                ✅ RemoteOK (Python remote jobs)<br>
+                ✅ Y Combinator Work at a Startup<br>
+                ✅ Greenhouse / Lever / Ashby<br>
+                <span style="color:var(--warn)">(discovery only — CAPTCHA blocks forms)</span>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top:14px;">
+            <button class="btn btn-success" onclick="saveCredentials()">💾 Save Credentials</button>
+            <span id="creds-saved" style="font-size:12px;color:var(--success);margin-left:10px;display:none">Saved!</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /content -->
+  </div><!-- /main -->
+</div><!-- /layout -->
+
+<script>
+const API = '';
+
+// ── Navigation ────────────────────────────────────────────────────────────
+const TITLES = {dashboard:'Dashboard',jobs:'Applications',companies:'Companies',log:'Live Log',sessions:'Sessions',settings:'Settings'};
+function showView(name) {
+  document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+  document.getElementById('view-' + name).classList.add('active');
+  document.querySelectorAll('.nav-item').forEach(n => {
+    if (n.textContent.trim().toLowerCase().includes(TITLES[name].toLowerCase().split(' ')[0]))
+      n.classList.add('active');
+  });
+  document.getElementById('page-title').textContent = TITLES[name];
+
+  if (name === 'jobs')      loadJobs();
+  if (name === 'companies') loadCompanies();
+  if (name === 'log')       loadLog();
+  if (name === 'sessions')  loadSessions();
+  if (name === 'settings')  loadSettings();
+}
+
+// ── Stats ─────────────────────────────────────────────────────────────────
+async function loadStats() {
+  const [s, c] = await Promise.all([
+    fetch('/api/stats').then(r=>r.json()),
+    fetch('/api/companies').then(r=>r.json()),
+  ]);
+  document.getElementById('s-applied').textContent   = s.total_applications;
+  document.getElementById('s-companies').textContent = s.unique_companies;
+  document.getElementById('s-tracked').textContent   = c.total;
+  document.getElementById('s-failed').textContent    = s.failed + s.errors;
+  document.getElementById('s-skipped').textContent   = s.skipped;
+  document.getElementById('s-urls').textContent      = s.urls_in_db;
+  document.getElementById('last-run').textContent    = s.last_run || '—';
+}
+
+async function loadRecent() {
+  const jobs = await fetch('/api/jobs?status=applied&limit=20').then(r=>r.json());
+  const tbody = document.getElementById('recent-tbody');
+  if (!jobs.length) { tbody.innerHTML = '<tr><td colspan="6" class="empty">No applications yet. Click ▶ Run Now!</td></tr>'; return; }
+  tbody.innerHTML = jobs.map(j => `
+    <tr>
+      <td style="color:var(--muted)">${(j['Date Added']||'').split(' ')[0]}</td>
+      <td><b>${j.Company||''}</b></td>
+      <td style="max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${j.Role||''}</td>
+      <td style="color:var(--muted)">${j.Location||''}</td>
+      <td><span class="tag">${j['Match Score']||'?'}</span></td>
+      <td>${badge(j.Status)}</td>
+    </tr>`).join('');
+}
+
+// ── Jobs ──────────────────────────────────────────────────────────────────
+async function loadJobs() {
+  const company = document.getElementById('filter-company').value;
+  const status  = document.getElementById('filter-status').value;
+  const url = `/api/jobs?limit=500${company?'&company='+encodeURIComponent(company):''}${status?'&status='+status:''}`;
+  const jobs = await fetch(url).then(r=>r.json());
+  const tbody = document.getElementById('jobs-tbody');
+  if (!jobs.length) { tbody.innerHTML = '<tr><td colspan="8" class="empty">No results</td></tr>'; return; }
+  tbody.innerHTML = jobs.map(j => `
+    <tr>
+      <td style="color:var(--muted);white-space:nowrap">${(j['Date Added']||'').split(' ')[0]}</td>
+      <td><b>${j.Company||''}</b></td>
+      <td style="max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"
+          title="${j.Role||''}">${j.Role||''}</td>
+      <td style="color:var(--muted)">${j.Location||''}</td>
+      <td style="color:var(--muted)">${j['Work Type']||''}</td>
+      <td><span class="tag">${j['Match Score']||'?'}</span></td>
+      <td>${badge(j.Status)}</td>
+      <td>${j['Source URL']?`<a href="${j['Source URL']}" target="_blank">↗</a>`:''}</td>
+    </tr>`).join('');
+}
+
+// ── Companies ─────────────────────────────────────────────────────────────
+async function loadCompanies() {
+  const c = await fetch('/api/companies').then(r=>r.json());
+  const render = (id, list) => {
+    document.getElementById(id).innerHTML = list.map(co =>
+      `<div class="co-item">${co}</div>`).join('');
+  };
+  document.getElementById('gh-count').textContent  = `(${c.greenhouse.length})`;
+  document.getElementById('lv-count').textContent  = `(${c.lever.length})`;
+  document.getElementById('ash-count').textContent = `(${c.ashby.length})`;
+  render('gh-list',  c.greenhouse);
+  render('lv-list',  c.lever);
+  render('ash-list', c.ashby);
+}
+
+// ── Log ───────────────────────────────────────────────────────────────────
+async function loadLog() {
+  const data = await fetch('/api/log?lines=150').then(r=>r.json());
+  const box = document.getElementById('log-box');
+  box.innerHTML = data.lines.map(line => {
+    let cls = '';
+    if (line.includes('Applied')) cls = 'applied';
+    else if (line.includes('WARNING') || line.includes('failed')) cls = 'warning';
+    else if (line.includes('ERROR'))   cls = 'error';
+    else if (line.includes('INFO'))    cls = 'info';
+    return `<div class="log-line ${cls}">${escHtml(line)}</div>`;
+  }).join('') || '<div class="empty">No log output yet.</div>';
+  box.scrollTop = box.scrollHeight;
+}
+
+// ── Settings ──────────────────────────────────────────────────────────────
+async function loadSettings() {
+  loadCredentials();
+  const cron = await fetch('/api/cron').then(r=>r.json());
+  document.getElementById('cron-display').textContent = cron.schedule || 'Not set';
+
+  document.getElementById('profile-tbody').innerHTML = `
+    <tr><td style="color:var(--muted);padding:6px 0;width:140px">Name</td><td>Jai Chandra Kumar Devarajan</td></tr>
+    <tr><td style="color:var(--muted);padding:6px 0">Email</td><td>devarajanchandu@gmail.com</td></tr>
+    <tr><td style="color:var(--muted);padding:6px 0">Phone</td><td>+91 9663397727</td></tr>
+    <tr><td style="color:var(--muted);padding:6px 0">Location</td><td>Bangalore, India</td></tr>
+    <tr><td style="color:var(--muted);padding:6px 0">LinkedIn</td><td><a href="https://linkedin.com/in/devarajan241981" target="_blank">devarajan241981</a></td></tr>
+    <tr><td style="color:var(--muted);padding:6px 0">GitHub</td><td><a href="https://github.com/Devarajan241981" target="_blank">Devarajan241981</a></td></tr>
+  `;
+}
+
+async function saveCron() {
+  const hour   = document.getElementById('cron-hour').value;
+  const minute = document.getElementById('cron-minute').value;
+  await fetch(`/api/cron?hour=${hour}&minute=${minute}`, {method:'POST'});
+  loadSettings();
+  alert(`Cron set to ${hour.padStart(2,'0')}:${minute.padStart(2,'0')} daily ✓`);
+}
+
+// ── Run Agent ─────────────────────────────────────────────────────────────
+async function runAgent() {
+  const btn = document.getElementById('run-btn');
+  btn.disabled = true;
+  btn.innerHTML = '<span class="spin">⟳</span> Running...';
+  await fetch('/api/run', {method:'POST'});
+  pollStatus();
+}
+
+function pollStatus() {
+  const btn = document.getElementById('run-btn');
+  const dot = document.getElementById('agent-dot');
+  const lbl = document.getElementById('agent-label');
+
+  const check = async () => {
+    const s = await fetch('/api/status').then(r=>r.json());
+    if (s.running) {
+      dot.className = 'status-dot running';
+      lbl.textContent = `Running (PID ${s.pid})`;
+      btn.innerHTML = '<span class="spin">⟳</span> Running...';
+      btn.disabled = true;
+      if (document.getElementById('view-log').classList.contains('active')) loadLog();
+      setTimeout(check, 3000);
+    } else {
+      dot.className = 'status-dot idle';
+      lbl.textContent = 'Agent idle';
+      btn.innerHTML = '▶ Run Now';
+      btn.disabled = false;
+      loadStats(); loadRecent();
+      if (document.getElementById('view-log').classList.contains('active')) loadLog();
+    }
+  };
+  setTimeout(check, 2000);
+}
+
+// ── Helpers ───────────────────────────────────────────────────────────────
+function badge(status) {
+  const s = (status || '').toLowerCase();
+  if (s === 'applied')          return '<span class="badge badge-applied">✓ Applied</span>';
+  if (s === 'failed')           return '<span class="badge badge-failed">✗ Failed</span>';
+  if (s === 'error')            return '<span class="badge badge-error">⚠ Error</span>';
+  if (s.includes('skipped'))   return '<span class="badge badge-skipped">— Skipped</span>';
+  return `<span class="badge badge-skipped">${status}</span>`;
+}
+
+function escHtml(s) {
+  return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+
+function refreshAll() {
+  loadStats(); loadRecent();
+  if (document.getElementById('view-jobs').classList.contains('active')) loadJobs();
+  if (document.getElementById('view-companies').classList.contains('active')) loadCompanies();
+  if (document.getElementById('view-log').classList.contains('active')) loadLog();
+}
+
+// ── Sessions ──────────────────────────────────────────────────────────────
+const PORTAL_META = {
+  naukri:      { icon: '🟠', label: 'Naukri',        desc: '#1 India job portal' },
+  linkedin:    { icon: '🔵', label: 'LinkedIn',       desc: 'Easy Apply jobs' },
+  internshala: { icon: '🟢', label: 'Internshala',    desc: 'Fresher & junior roles' },
+  cutshort:    { icon: '✂️', label: 'Cutshort',       desc: 'India tech startups' },
+  instahyre:   { icon: '⚙️', label: 'Instahyre',      desc: 'AI-matched India jobs' },
+  indeed:      { icon: '🔍', label: 'Indeed India',   desc: 'Largest global job board' },
+  // wellfound: blocked by Cloudflare bot detection on login page — scraping only
+};
+
+async function loadSessions() {
+  const data = await fetch('/api/sessions').then(r => r.json());
+  const grid = document.getElementById('sessions-grid');
+  grid.innerHTML = Object.entries(PORTAL_META).map(([key, meta]) => {
+    const s = data[key] || { has_session: false, cookie_count: 0 };
+    const active = s.has_session && s.cookie_count > 0;
+    return `
+    <div style="background:var(--surface2);border:1px solid ${active ? 'var(--success)' : 'var(--border)'};
+                border-radius:12px;padding:16px;">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px">
+        <span style="font-size:22px">${meta.icon}</span>
+        <div>
+          <div style="font-size:13px;font-weight:600">${meta.label}</div>
+          <div style="font-size:11px;color:var(--muted)">${meta.desc}</div>
+        </div>
+        <div style="margin-left:auto">
+          ${active
+            ? '<span class="badge badge-applied">✓ Active</span>'
+            : '<span class="badge badge-skipped">Not set</span>'}
+        </div>
+      </div>
+      ${active
+        ? `<div style="font-size:11px;color:var(--muted);margin-bottom:10px">${s.cookie_count} cookies saved</div>`
+        : '<div style="font-size:11px;color:var(--muted);margin-bottom:10px">No session — click Setup</div>'}
+      <div style="display:flex;gap:8px">
+        <button class="btn btn-primary" style="flex:1;font-size:12px" onclick="setupSession('${key}')">
+          🔑 Setup Session
+        </button>
+        ${active ? `<button class="btn btn-outline" style="font-size:12px" onclick="clearSession('${key}')">✕</button>` : ''}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+async function setupSession(portal) {
+  const meta = PORTAL_META[portal];
+  alert(`Opening browser for ${meta.label}...\n\nIn the browser that appears:\n1. Click "Sign in with Google"\n2. Select your Google account\n3. Approve permissions\n\nThe window will close automatically when done.`);
+  await fetch(`/api/sessions/setup/${portal}`, { method: 'POST' });
+  // Poll until session appears
+  let tries = 0;
+  const poll = setInterval(async () => {
+    tries++;
+    const data = await fetch('/api/sessions').then(r => r.json());
+    if ((data[portal]?.cookie_count || 0) > 0 || tries > 120) {
+      clearInterval(poll);
+      loadSessions();
+      if ((data[portal]?.cookie_count || 0) > 0) {
+        alert(`✅ ${meta.label} session saved! All future runs will use this session.`);
+      }
+    }
+  }, 2000);
+}
+
+async function clearSession(portal) {
+  if (!confirm(`Clear ${PORTAL_META[portal].label} session?`)) return;
+  await fetch(`/api/sessions/${portal}`, { method: 'DELETE' });
+  loadSessions();
+}
+
+// ── Credentials ───────────────────────────────────────────────────────────
+async function saveCredentials() {
+  const g = id => document.getElementById(id)?.value || '';
+  const body = {
+    naukri:      { email: g('naukri-email'), password: g('naukri-pass') },
+    linkedin:    { email: g('li-email'),     password: g('li-pass') },
+    internshala: { email: g('is-email'),     password: g('is-pass') },
+    wellfound:   { email: g('wf-email'),     password: g('wf-pass') },
+    cutshort:    { email: g('cs-email'),     password: g('cs-pass') },
+    instahyre:   { email: g('ih-email'),     password: g('ih-pass') },
+    indeed:      { email: g('in-email'),     password: g('in-pass') },
+  };
+  await fetch('/api/credentials', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(body) });
+  const saved = document.getElementById('creds-saved');
+  saved.style.display = 'inline';
+  setTimeout(() => saved.style.display = 'none', 3000);
+}
+
+async function loadCredentials() {
+  const data = await fetch('/api/credentials').then(r=>r.json());
+  const map = {
+    'naukri-email': data.naukri?.email, 'li-email': data.linkedin?.email,
+    'is-email': data.internshala?.email, 'wf-email': data.wellfound?.email,
+    'cs-email': data.cutshort?.email, 'ih-email': data.instahyre?.email,
+    'in-email': data.indeed?.email,
+  };
+  for (const [id, val] of Object.entries(map)) {
+    if (val && document.getElementById(id)) document.getElementById(id).value = val;
+  }
+}
+
+// ── Init ──────────────────────────────────────────────────────────────────
+loadStats();
+loadRecent();
+pollStatus();
+setInterval(pollStatus, 10000);
+</script>
+</body>
+</html>

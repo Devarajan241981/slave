@@ -1,0 +1,136 @@
+- generic [ref=e2]:
+  - heading "Jai Chandra Kumar Devarajan" [level=1] [ref=e3]
+  - generic [ref=e4]: Bangalore, India | +91 9663397727 | Immediate Joiner
+  - generic [ref=e5]:
+    - link "Mail" [ref=e6] [cursor=pointer]:
+      - /url: mailto:jaichandra.kumar@seaedu.ac.in
+    - text: "|"
+    - link "GitHub" [ref=e7] [cursor=pointer]:
+      - /url: https://github.com/YOUR_GITHUB
+    - text: "|"
+    - link "LinkedIn" [ref=e8] [cursor=pointer]:
+      - /url: https://linkedin.com/in/YOUR_LINKEDIN
+    - text: "|"
+    - link "Portfolio" [ref=e9] [cursor=pointer]:
+      - /url: https://YOUR_PORTFOLIO
+  - separator [ref=e10]
+  - generic [ref=e11]:
+    - generic [ref=e12]: Professional Summary
+    - paragraph [ref=e13]: Computer Science graduate (B.E., June 2026) with 9 months of production internship experience as a Python Backend Developer and Technical Lead. Specializes in Django REST Framework, FastAPI, and AI/LLM integration (OpenAI GPT-4, Gemini). Built AI agent pipelines, REST APIs, and microservices in production. Immediately available with no notice period.
+  - generic [ref=e14]:
+    - generic [ref=e15]: Technical Skills
+    - generic [ref=e16]:
+      - generic [ref=e17]:
+        - generic [ref=e18]: "Languages:"
+        - generic [ref=e19]: Python, JavaScript, TypeScript, Java, C++
+      - generic [ref=e20]:
+        - generic [ref=e21]: "Backend:"
+        - generic [ref=e22]: Django, Django REST Framework (DRF), FastAPI, Flask, REST API Development, Microservices Architecture
+      - generic [ref=e23]:
+        - generic [ref=e24]: "AI & LLMs:"
+        - generic [ref=e25]: OpenAI GPT-4, Gemini API, LLM Integration, AI Agent Pipelines, n8n, Make.com, Prompt Engineering, Webhooks
+      - generic [ref=e26]:
+        - generic [ref=e27]: "Databases:"
+        - generic [ref=e28]: PostgreSQL (Optimization), MongoDB, Redis
+      - generic [ref=e29]:
+        - generic [ref=e30]: "Frontend:"
+        - generic [ref=e31]: React.js, Next.js, TypeScript, Tailwind CSS, shadcn/ui, MERN Stack
+      - generic [ref=e32]:
+        - generic [ref=e33]: "Cloud & DevOps:"
+        - generic [ref=e34]: AWS (EC2, Lambda), GCP, Docker, CI/CD Pipelines, GitHub Actions
+      - generic [ref=e35]:
+        - generic [ref=e36]: "Tools & Methods:"
+        - generic [ref=e37]: Git, GitLab, Jira, Postman, Selenium, Agile/Scrum, Technical Leadership
+  - generic [ref=e38]:
+    - generic [ref=e39]: Industry Experience
+    - generic [ref=e40]:
+      - generic [ref=e41]:
+        - text: Full Stack Developer Intern,
+        - link "Netpy Technologies" [ref=e42] [cursor=pointer]:
+          - /url: https://netpy.in
+      - generic [ref=e43]: Oct 2025 – Jun 2026
+    - generic [ref=e44]: Tech Lead & Project Manager | Bangalore
+    - list [ref=e45]:
+      - listitem [ref=e46]: • Led a team of 4 engineers, owning end-to-end architecture, sprint planning, and delivery for production-grade client projects.
+      - listitem [ref=e47]: • Engineered scalable REST APIs using Django REST Framework and FastAPI for high-traffic production environments.
+      - listitem [ref=e48]: • Integrated OpenAI GPT-4 and Gemini APIs to build AI-powered features and automated agent pipelines for clients.
+      - listitem [ref=e49]: • Established Docker-based CI/CD pipelines with GitHub Actions for fast, reliable continuous delivery to production.
+      - listitem [ref=e50]: • Implemented JWT authentication, Redis caching, and RBAC for granular access control across distributed microservices.
+  - generic [ref=e51]:
+    - generic [ref=e52]: Projects
+    - generic [ref=e53]:
+      - generic [ref=e54]:
+        - generic [ref=e55]: StackSense – Observability & Monitoring Platform (Founder)
+        - link "→" [ref=e56] [cursor=pointer]:
+          - /url: https://stacksense.io
+      - list [ref=e57]:
+        - listitem [ref=e58]: • Engineered distributed microservices monitoring using real-time event triggers, FastAPI, and metrics aggregation pipelines.
+        - listitem [ref=e59]: • Built telemetry pipelines for anomaly detection and dependency mapping to optimize performance at scale.
+    - generic [ref=e60]:
+      - generic [ref=e61]:
+        - generic [ref=e62]: Gill Organics – Organic Farm-Box Delivery Platform (Django + React/Next.js)
+        - link "→" [ref=e63] [cursor=pointer]:
+          - /url: https://gillorganics.in
+      - list [ref=e64]:
+        - listitem [ref=e65]: • Built a full-stack organic farm-box delivery platform with a Django REST Framework backend and a React + Next.js (App Router) frontend, featuring role-based Customer, Packer, and Driver modules plus an order History module for end-to-end fulfillment tracking.
+        - listitem [ref=e66]: • Implemented JWT authentication, Redis caching, and PostgreSQL query optimization to serve high-throughput product catalog and order-tracking APIs at low latency.
+        - listitem [ref=e67]: • Streamlined the pack-and-dispatch workflow from customer order to driver delivery, improving transaction reliability by 6% and reducing catalog/tracking latency.
+    - generic [ref=e68]:
+      - generic [ref=e69]:
+        - generic [ref=e70]: Bigpool – Multi-Vendor E-Commerce Marketplace (Next.js 16 + TypeScript)
+        - link "→" [ref=e71] [cursor=pointer]:
+          - /url: https://bigpool.in
+      - list [ref=e72]:
+        - listitem [ref=e73]: • Built a full-stack multi-vendor marketplace with Next.js 16 (App Router, server components), React 19, TypeScript, and Tailwind CSS/shadcn-ui, with customer and seller portals across 8+ categories, cart, and checkout; global state via Zustand.
+        - listitem [ref=e74]: • Developed backend logic in Next.js API routes with JWT access/refresh-token auth and bcrypt hashing, Supabase (PostgreSQL) for data, Razorpay payments (UPI/card/netbanking), and Resend transactional email.
+        - listitem [ref=e75]: • Shipped an installable PWA with web-push notifications, packaged for Android via Capacitor, using Cloudinary image uploads; deployed on Render behind Cloudflare DNS and tested with Vitest and Testing Library.
+  - generic [ref=e76]:
+    - generic [ref=e77]: Education
+    - generic [ref=e78]:
+      - generic [ref=e79]:
+        - link "S.E.A College of Engineering, Bangalore" [ref=e81] [cursor=pointer]:
+          - /url: https://seacollegebangalore.ac.in
+        - generic [ref=e82]: 2022 – Jun 2026
+      - generic [ref=e83]: B.E. – Computer Science & Engineering
+    - generic [ref=e84]:
+      - generic [ref=e85]:
+        - generic [ref=e86]: RK Vision PU College
+        - generic [ref=e87]: 2020 – 2022
+      - generic [ref=e88]: PUC – PCMB
+  - generic [ref=e89]:
+    - generic [ref=e90]: Certifications
+    - generic [ref=e91]:
+      - text: •
+      - generic [ref=e92]: Introduction to Data Science
+      - link "Cisco" [ref=e93] [cursor=pointer]:
+        - /url: https://cisco.com/verify
+    - generic [ref=e94]:
+      - text: •
+      - generic [ref=e95]: Advanced Software Engineering
+      - link "Walmart" [ref=e96] [cursor=pointer]:
+        - /url: https://walmart.com/verify
+    - generic [ref=e97]:
+      - text: •
+      - generic [ref=e98]: AWS EC2 & Lambda
+      - link "Simplilearn" [ref=e99] [cursor=pointer]:
+        - /url: https://simplilearn.com/verify
+  - generic [ref=e100]:
+    - generic [ref=e101]: Achievements
+    - generic [ref=e102]:
+      - text: •
+      - generic [ref=e103]: Regional Round Winner
+      - link "TCS TechBytes" [ref=e104] [cursor=pointer]:
+        - /url: "#"
+    - generic [ref=e105]:
+      - text: •
+      - generic [ref=e106]: Solved 100+ DSA problems on competitive platforms
+    - generic [ref=e107]:
+      - text: •
+      - generic [ref=e108]: University Hackathon Finalist – S.E.A College
+  - generic [ref=e109]:
+    - generic [ref=e110]: Publications
+    - generic [ref=e111]:
+      - text: •
+      - generic [ref=e112]: "\"Confidential Stock Trading on Encrypted VMs\" – International Journal for Multidisciplinary Research (IJFMR), 2025."
+      - link "→" [ref=e113] [cursor=pointer]:
+        - /url: https://ijfmr.com/papers/2025/YOUR_PAPER_ID

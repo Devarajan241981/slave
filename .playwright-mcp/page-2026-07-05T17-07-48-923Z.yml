@@ -1,0 +1,189 @@
+- generic [active] [ref=e1]:
+  - text: · · · · · · · · · · · · ✓ ✓ ✓ ✓ — — ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓
+  - generic [ref=e3]:
+    - complementary [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]: SLAVE
+        - generic [ref=e7]: BETA
+      - navigation [ref=e8]:
+        - generic [ref=e9]: Discover
+        - button "▦ Dashboard" [ref=e10] [cursor=pointer]:
+          - generic [ref=e11]: ▦
+          - text: Dashboard
+        - button "Jobs NEW" [ref=e12] [cursor=pointer]:
+          - img [ref=e14]
+          - text: Jobs
+          - generic [ref=e17]: NEW
+        - button "☰ Applications" [ref=e18] [cursor=pointer]:
+          - generic [ref=e19]: ☰
+          - text: Applications
+        - button "▶ Agent Runs" [ref=e20] [cursor=pointer]:
+          - generic [ref=e21]: ▶
+          - text: Agent Runs
+        - generic [ref=e22]: Workspace
+        - button "◫ Resumes" [ref=e23] [cursor=pointer]:
+          - generic [ref=e24]: ◫
+          - text: Resumes
+        - button "⬡ Portals" [ref=e25] [cursor=pointer]:
+          - generic [ref=e26]: ⬡
+          - text: Portals
+        - button "◎ Profile" [ref=e27] [cursor=pointer]:
+          - generic [ref=e28]: ◎
+          - text: Profile
+        - button "◈ CV Builder" [ref=e29] [cursor=pointer]:
+          - generic [ref=e30]: ◈
+          - text: CV Builder
+        - 'button "{} Developer" [ref=e31] [cursor=pointer]':
+          - generic [ref=e32]: "{}"
+          - text: Developer
+      - generic [ref=e34]:
+        - generic [ref=e35]: J
+        - generic [ref=e36]: devarajanchandu@gmail.com
+        - button "⏻" [ref=e37] [cursor=pointer]
+    - main [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]:
+          - button "Toggle sidebar" [ref=e41] [cursor=pointer]:
+            - img [ref=e42]
+          - generic [ref=e46]: Jobs
+        - generic [ref=e47]:
+          - generic [ref=e50]: Idle
+          - button "▶ Run Agent" [ref=e51] [cursor=pointer]
+      - generic [ref=e97]:
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - img [ref=e100]
+            - textbox "Search jobs..." [ref=e103]
+          - generic [ref=e104]:
+            - generic [ref=e105] [cursor=pointer]: For you
+            - generic [ref=e106] [cursor=pointer]: Recent
+            - generic [ref=e107] [cursor=pointer]: Skipped
+            - generic [ref=e108] [cursor=pointer]: Saved
+          - generic [ref=e109]:
+            - generic [ref=e110] [cursor=pointer]:
+              - img [ref=e111]
+              - text: India
+            - generic [ref=e113] [cursor=pointer]: Work
+            - generic [ref=e114] [cursor=pointer]: Type
+            - generic [ref=e115] [cursor=pointer]: 24h posted
+            - generic [ref=e116] [cursor=pointer]: Urgent
+            - generic [ref=e117] [cursor=pointer]: × Clear
+          - generic [ref=e118]:
+            - generic [ref=e119] [cursor=pointer]: Backend Engineer
+            - generic [ref=e120] [cursor=pointer]: Full Stack Developer
+            - generic [ref=e121] [cursor=pointer]: AI/ML Engineer
+            - button "+ Add" [ref=e122] [cursor=pointer]
+            - button "Edit" [ref=e123] [cursor=pointer]:
+              - img [ref=e124]
+              - text: Edit
+          - generic [ref=e126]:
+            - generic [ref=e127]: ⚠ Urgent / Limited spots
+            - generic [ref=e128] [cursor=pointer]:
+              - generic [ref=e129]:
+                - generic [ref=e130]: SA
+                - generic [ref=e131]:
+                  - generic [ref=e132]: Sarvam AI
+                  - generic [ref=e133]: Mid · AI/ML · 3h ago
+                - button "Save" [ref=e134]:
+                  - img [ref=e135]
+              - generic [ref=e137]: "Aligns with your target role: AI/ML Engineer"
+              - generic [ref=e138]: AI Engineer
+              - generic [ref=e139]:
+                - img [ref=e140]
+                - text: Bangalore, IN
+              - generic [ref=e143]:
+                - generic [ref=e146]: 94%
+                - generic [ref=e147]: STRONG MATCH
+                - generic [ref=e148]: URGENT
+              - generic [ref=e149]: via LinkedIn
+            - generic [ref=e150] [cursor=pointer]:
+              - generic [ref=e151]:
+                - generic [ref=e152]: GL
+                - generic [ref=e153]:
+                  - generic [ref=e154]: GitLab
+                  - generic [ref=e155]: Mid · Engineering · 2d ago
+                - button "Save" [ref=e156]:
+                  - img [ref=e157]
+              - generic [ref=e159]: "Aligns with your target role: Backend Engineer"
+              - generic [ref=e160]: Backend Engineer (Remote)
+              - generic [ref=e161]:
+                - img [ref=e162]
+                - text: Remote, IN
+              - generic [ref=e165]:
+                - generic [ref=e168]: 90%
+                - generic [ref=e169]: STRONG MATCH
+                - generic [ref=e170]: LIMITED SPOTS
+              - generic [ref=e171]: via Indeed
+            - generic [ref=e172]: All matches
+            - generic [ref=e173] [cursor=pointer]:
+              - generic [ref=e174]:
+                - generic [ref=e175]: RA
+                - generic [ref=e176]:
+                  - generic [ref=e177]: Razorpay
+                  - generic [ref=e178]: Mid · Engineering · 2d ago
+                - button "Save" [ref=e179]:
+                  - img [ref=e180]
+              - generic [ref=e182]: "Aligns with your target role: Backend Engineer"
+              - generic [ref=e183]: Backend SDE II
+              - generic [ref=e184]:
+                - img [ref=e185]
+                - text: Bangalore, IN
+              - generic [ref=e188]:
+                - generic [ref=e191]: 92%
+                - generic [ref=e192]: STRONG MATCH
+              - generic [ref=e193]: via LinkedIn
+            - generic [ref=e194] [cursor=pointer]:
+              - generic [ref=e195]:
+                - generic [ref=e196]: PM
+                - generic [ref=e197]:
+                  - generic [ref=e198]: Postman
+                  - generic [ref=e199]: Mid · Engineering · 1d ago
+                - button "Save" [ref=e200]:
+                  - img [ref=e201]
+              - generic [ref=e203]: Strong fit for Backend Engineer — 6 skills align
+              - generic [ref=e204]: Python Engineer
+              - generic [ref=e205]:
+                - img [ref=e206]
+                - text: Bangalore, IN
+              - generic [ref=e209]:
+                - generic [ref=e212]: 88%
+                - generic [ref=e213]: GOOD MATCH
+              - generic [ref=e214]: via Naukri
+            - generic [ref=e215] [cursor=pointer]:
+              - generic [ref=e216]:
+                - generic [ref=e217]: ME
+                - generic [ref=e218]:
+                  - generic [ref=e219]: Meesho
+                  - generic [ref=e220]: Mid · Engineering · 5h ago
+                - button "Save" [ref=e221]:
+                  - img [ref=e222]
+              - generic [ref=e224]: Strong fit — 5 skills align
+              - generic [ref=e225]: SWE-II Backend
+              - generic [ref=e226]:
+                - img [ref=e227]
+                - text: Bangalore, IN
+              - generic [ref=e230]:
+                - generic [ref=e233]: 85%
+                - generic [ref=e234]: GOOD MATCH
+              - generic [ref=e235]: via Wellfound
+            - generic [ref=e236] [cursor=pointer]:
+              - generic [ref=e237]:
+                - generic [ref=e238]: ZE
+                - generic [ref=e239]:
+                  - generic [ref=e240]: Zepto
+                  - generic [ref=e241]: Mid · Engineering · 1d ago
+                - button "Save" [ref=e242]:
+                  - img [ref=e243]
+              - generic [ref=e245]: "Matches your target role: Backend Engineer"
+              - generic [ref=e246]: Backend Engineer
+              - generic [ref=e247]:
+                - img [ref=e248]
+                - text: Mumbai, IN
+              - generic [ref=e251]:
+                - generic [ref=e254]: 82%
+                - generic [ref=e255]: GOOD MATCH
+              - generic [ref=e256]: via CutShort
+        - generic [ref=e258]:
+          - img [ref=e260]
+          - paragraph [ref=e264]: Select a job to see details
+          - paragraph [ref=e265]: Click any listing on the left to view the full job description, match score, and apply.

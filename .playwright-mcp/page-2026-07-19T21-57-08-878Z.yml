@@ -1,0 +1,1046 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - link [ref=e3] [cursor=pointer]:
+      - /url: "#main-content"
+      - text: Skip to main content
+    - banner [ref=e4]:
+      - navigation [ref=e5]:
+        - link [ref=e6] [cursor=pointer]:
+          - /url: /?trk=public_jobs_nav-header-logo
+          - generic [ref=e7]: LinkedIn
+          - img [ref=e9]
+        - generic [ref=e20]:
+          - button [ref=e22] [cursor=pointer]:
+            - generic [ref=e23]: Jobs
+            - generic:
+              - img
+          - tabpanel [ref=e24]:
+            - search [ref=e25]:
+              - generic [ref=e26]:
+                - combobox [ref=e27]: Python Developer
+                - button [ref=e28] [cursor=pointer]:
+                  - generic [ref=e29]: Clear text
+                  - img [ref=e31]
+              - generic [ref=e35]:
+                - combobox [ref=e36]: Bengaluru South
+                - button [ref=e37] [cursor=pointer]:
+                  - generic [ref=e38]: Clear text
+                  - img [ref=e40]
+              - button [ref=e44] [cursor=pointer]:
+                - img [ref=e46]
+          - status [ref=e48]
+        - generic [ref=e49]:
+          - link [ref=e50] [cursor=pointer]:
+            - /url: https://www.linkedin.com/login?emailAddress=&fromSignIn=&fromSignIn=true&session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fsearch-results%3Fkeywords%3Dpython%2Bdeveloper%26f_AL%3Dtrue&trk=public_jobs_nav-header-signin
+            - text: Sign in
+          - link [ref=e51] [cursor=pointer]:
+            - /url: https://www.linkedin.com/signup/cold-join?source=jobs_registration&session_redirect=https%3A%2F%2Fwww.linkedin.com%2Fjobs%2Fsearch-results%3Fkeywords%3Dpython%2Bdeveloper%26f_AL%3Dtrue&trk=public_jobs_nav-header-join
+            - text: Join now
+    - generic [ref=e54]:
+      - generic [ref=e56]:
+        - list [ref=e58]:
+          - listitem [ref=e59]:
+            - button [ref=e62] [cursor=pointer]:
+              - text: 50 miles (80 km)
+              - img [ref=e64]
+          - listitem [ref=e66]:
+            - button [ref=e69] [cursor=pointer]:
+              - text: Date posted
+              - img [ref=e71]
+          - listitem [ref=e73]:
+            - button [ref=e76] [cursor=pointer]:
+              - text: Company
+              - img [ref=e78]
+          - listitem [ref=e80]:
+            - link [ref=e81] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/search/?keywords=python+developer&location=Bangalore%2C+Karnataka%2C+India&sortBy=DD&trk=public_jobs_filters_f_AL
+              - text: Easy Apply
+          - listitem [ref=e82]:
+            - link [ref=e83] [cursor=pointer]:
+              - /url: https://www.linkedin.com/jobs/search/?keywords=python+developer&location=Bangalore%2C+Karnataka%2C+India&f_AL=true&sortBy=DD&f_EA=true&trk=public_jobs_filters_f_EA
+              - text: Under 10 applicants
+        - button [ref=e85] [cursor=pointer]: Reset
+      - button [ref=e87] [cursor=pointer]:
+        - img [ref=e89]
+        - text: Where are the filters?
+    - main [ref=e92]:
+      - generic [ref=e95]:
+        - generic [ref=e96]:
+          - img [ref=e98]
+          - generic [ref=e100]: Get notified when a new job is posted.
+        - generic [ref=e101]:
+          - button [ref=e102]
+          - generic [ref=e103]: Set alert
+      - heading [level=1] [ref=e105]: 1,000+ Python Developer Jobs in Bengaluru South
+      - list [ref=e107]:
+        - listitem [ref=e108]:
+          - generic [ref=e109]:
+            - link [ref=e110] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-backend-developer-at-terralogic-4438484964?position=1&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=mkZ8RabYNYLRwKKS7KLQAw%3D%3D
+              - generic [ref=e111]: Python Backend Developer
+            - generic [ref=e113]:
+              - heading [level=3] [ref=e114]: Python Backend Developer
+              - heading [level=4] [ref=e115]:
+                - link [ref=e116] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/terralogic?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Terralogic
+              - generic [ref=e117]:
+                - generic [ref=e118]: Greater Bengaluru Area
+                - generic [ref=e119]:
+                  - img [ref=e121]
+                  - generic [ref=e123]: Actively Hiring
+                - time [ref=e124]: 3 days ago
+        - listitem [ref=e125]:
+          - generic [ref=e126]:
+            - link [ref=e127] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-developer-at-synechron-4438404138?position=2&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=4F601W%2FZbQJAefgWY6FN8A%3D%3D
+              - generic [ref=e128]: Python Developer
+            - generic [ref=e130]:
+              - heading [level=3] [ref=e131]: Python Developer
+              - heading [level=4] [ref=e132]:
+                - link [ref=e133] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/synechron?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Synechron
+              - generic [ref=e134]:
+                - generic [ref=e135]: Bengaluru, Karnataka, India
+                - generic [ref=e136]:
+                  - img [ref=e138]
+                  - generic [ref=e140]: Actively Hiring
+                - time [ref=e141]: 4 days ago
+        - listitem [ref=e142]:
+          - generic [ref=e143]:
+            - link [ref=e144] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-developer-backend-developer-at-mishipay-4432384298?position=3&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=Kv8RdKCpdBh7IDMkqyKdxA%3D%3D
+              - generic [ref=e145]: Python Developer / Backend Developer
+            - generic [ref=e147]:
+              - heading [level=3] [ref=e148]: Python Developer / Backend Developer
+              - heading [level=4] [ref=e149]:
+                - link [ref=e150] [cursor=pointer]:
+                  - /url: https://uk.linkedin.com/company/mishipay?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: MishiPay
+              - generic [ref=e151]:
+                - generic [ref=e152]: Bengaluru, Karnataka, India
+                - generic [ref=e155]: Actively Hiring
+                - time [ref=e156]: 2 weeks ago
+        - listitem [ref=e157]:
+          - generic [ref=e158]:
+            - link [ref=e159] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-backend-engineer-at-sagility-4439094072?position=4&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=2dBB%2FWEc4R3Gbe%2FoAW5CzA%3D%3D
+              - generic [ref=e160]: Python Backend Engineer
+            - generic [ref=e162]:
+              - heading [level=3] [ref=e163]: Python Backend Engineer
+              - heading [level=4] [ref=e164]:
+                - link [ref=e165] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/sagility?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Sagility
+              - generic [ref=e166]:
+                - generic [ref=e167]: Bengaluru, Karnataka, India
+                - generic [ref=e170]: Actively Hiring
+                - time [ref=e171]: 1 week ago
+        - listitem [ref=e172]:
+          - generic [ref=e173]:
+            - link [ref=e174] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-backend-developer-at-mishipay-4430870891?position=5&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=%2FDaGs4qaWjjKhtHzzZ6UHw%3D%3D
+              - generic [ref=e175]: Python Backend Developer
+            - generic [ref=e177]:
+              - heading [level=3] [ref=e178]: Python Backend Developer
+              - heading [level=4] [ref=e179]:
+                - link [ref=e180] [cursor=pointer]:
+                  - /url: https://uk.linkedin.com/company/mishipay?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: MishiPay
+              - generic [ref=e181]:
+                - generic [ref=e182]: Bengaluru, Karnataka, India
+                - generic [ref=e185]: Actively Hiring
+                - time [ref=e186]: 3 weeks ago
+        - listitem [ref=e187]:
+          - generic [ref=e188]:
+            - link [ref=e189] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-web-frameworks-at-vmc-soft-technologies-inc-4437137265?position=6&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=G4sY3%2BcXEiAkL8aWPU4Evg%3D%3D
+              - generic [ref=e190]: Python Web Frameworks
+            - generic [ref=e192]:
+              - heading [level=3] [ref=e193]: Python Web Frameworks
+              - heading [level=4] [ref=e194]:
+                - link [ref=e195] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/vmc-soft-technologies-inc?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: VMC Soft Technologies, Inc
+              - generic [ref=e196]:
+                - generic [ref=e197]: Bengaluru, Karnataka, India
+                - generic [ref=e200]: Be an early applicant
+                - time [ref=e201]: 1 week ago
+        - listitem [ref=e202]:
+          - generic [ref=e203]:
+            - link [ref=e204] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-backend-engineer-at-waferwire-cloud-technologies-4431850212?position=7&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=vDH9pQFD8nQy7VObSKbFLA%3D%3D
+              - generic [ref=e205]: Python Backend Engineer
+            - generic [ref=e207]:
+              - heading [level=3] [ref=e208]: Python Backend Engineer
+              - heading [level=4] [ref=e209]:
+                - link [ref=e210] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/waferwire?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: WaferWire Cloud Technologies
+              - generic [ref=e211]:
+                - generic [ref=e212]: Bengaluru, Karnataka, India
+                - generic [ref=e215]: Actively Hiring
+                - time [ref=e216]: 3 weeks ago
+        - listitem [ref=e217]:
+          - generic [ref=e218]:
+            - link [ref=e219] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-developer-at-vaisesika-4437954946?position=8&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=v5u00xZdaSN1PZaBW7zWsg%3D%3D
+              - generic [ref=e220]: Python Developer
+            - generic [ref=e222]:
+              - heading [level=3] [ref=e223]: Python Developer
+              - heading [level=4] [ref=e224]:
+                - link [ref=e225] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/vaisesika?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Vaisesika
+              - generic [ref=e226]:
+                - generic [ref=e227]: Bengaluru, Karnataka, India
+                - time [ref=e228]: 1 week ago
+        - listitem [ref=e229]:
+          - generic [ref=e230]:
+            - link [ref=e231] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-developer-at-artech-l-l-c-4435090985?position=9&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=IftIXK9%2BBfZUSsHucIgSpQ%3D%3D
+              - generic [ref=e232]: Python Developer
+            - generic [ref=e234]:
+              - heading [level=3] [ref=e235]: Python Developer
+              - heading [level=4] [ref=e236]:
+                - link [ref=e237] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/artechllc?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Artech L.L.C.
+              - generic [ref=e238]:
+                - generic [ref=e239]: Bengaluru, Karnataka, India
+                - generic [ref=e242]: Actively Hiring
+                - time [ref=e243]: 2 weeks ago
+        - listitem [ref=e244]:
+          - generic [ref=e245]:
+            - link [ref=e246] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/backend-engineer-at-valyx-4441781401?position=10&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=QgZu60C80X4zkIFxnXGFZA%3D%3D
+              - generic [ref=e247]: Backend Engineer
+            - generic [ref=e249]:
+              - heading [level=3] [ref=e250]: Backend Engineer
+              - heading [level=4] [ref=e251]:
+                - link [ref=e252] [cursor=pointer]:
+                  - /url: https://in.linkedin.com/company/valyx?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Valyx
+              - generic [ref=e253]:
+                - generic [ref=e254]: Greater Bengaluru Area
+                - time [ref=e255]: 9 hours ago
+        - listitem [ref=e256]:
+          - generic [ref=e257]:
+            - link [ref=e258] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-django-developer-role-at-immersivedata-ai-4439992598?position=11&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=9liA8gSSu0bRvHF4KSn5RA%3D%3D
+              - generic [ref=e259]: Python Django Developer Role
+            - generic [ref=e261]:
+              - heading [level=3] [ref=e262]: Python Django Developer Role
+              - heading [level=4] [ref=e263]:
+                - link [ref=e264] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/idata-ai?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: ImmersiveData.AI
+              - generic [ref=e265]:
+                - generic [ref=e266]: Bengaluru, Karnataka, India
+                - generic [ref=e269]: Actively Hiring
+                - time [ref=e270]: 2 days ago
+        - listitem [ref=e271]:
+          - generic [ref=e272]:
+            - link [ref=e273] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/software-development-engineer-at-frnd-4434279608?position=12&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=EJbg%2FrQJPJlEoX5Xkx5uKA%3D%3D
+              - generic [ref=e274]: Software Development Engineer
+            - generic [ref=e276]:
+              - heading [level=3] [ref=e277]: Software Development Engineer
+              - heading [level=4] [ref=e278]:
+                - link [ref=e279] [cursor=pointer]:
+                  - /url: https://in.linkedin.com/company/frnd-app?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: FRND
+              - generic [ref=e280]:
+                - generic [ref=e281]: Bengaluru, Karnataka, India
+                - generic [ref=e284]: Actively Hiring
+                - time [ref=e285]: 3 weeks ago
+        - listitem [ref=e286]:
+          - generic [ref=e287]:
+            - link [ref=e288] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-developer-bangalore-chennai-mumbai-hyderabad-gurgaon-5%2B-years-at-tata-consultancy-services-4391531384?position=13&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=3USWoAv1xSuSsgoloFctmA%3D%3D
+              - generic [ref=e289]: Python Developer (Bangalore/Chennai/Mumbai/Hyderabad/Gurgaon)5+ years
+            - generic [ref=e291]:
+              - heading [level=3] [ref=e292]: Python Developer (Bangalore/Chennai/Mumbai/Hyderabad/Gurgaon)5+ years
+              - heading [level=4] [ref=e293]:
+                - link [ref=e294] [cursor=pointer]:
+                  - /url: https://in.linkedin.com/company/tata-consultancy-services?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Tata Consultancy Services
+              - generic [ref=e295]:
+                - generic [ref=e296]: Bengaluru, Karnataka, India
+                - generic [ref=e299]: Actively Hiring
+                - time [ref=e300]: 1 month ago
+        - listitem [ref=e301]:
+          - generic [ref=e302]:
+            - link [ref=e303] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/software-ai-engineer-at-protecto-4394736649?position=14&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=WKqVUDDh91glieeK2w1YNA%3D%3D
+              - generic [ref=e304]: Software AI Engineer
+            - generic [ref=e306]:
+              - heading [level=3] [ref=e307]: Software AI Engineer
+              - heading [level=4] [ref=e308]:
+                - link [ref=e309] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/protectoai?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Protecto
+              - generic [ref=e310]:
+                - generic [ref=e311]: Bengaluru, Karnataka, India
+                - time [ref=e312]: 3 months ago
+        - listitem [ref=e313]:
+          - generic [ref=e314]:
+            - link [ref=e315] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-developer-at-zeomega-4435111250?position=15&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=%2FosRxDoiZ7CB1jmxV1TEew%3D%3D
+              - generic [ref=e316]: Python Developer
+            - generic [ref=e318]:
+              - heading [level=3] [ref=e319]: Python Developer
+              - heading [level=4] [ref=e320]:
+                - link [ref=e321] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/zeomega?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: ZeOmega
+              - generic [ref=e322]:
+                - generic [ref=e323]: Bengaluru, Karnataka, India
+                - generic [ref=e326]: Actively Hiring
+                - time [ref=e327]: 2 weeks ago
+        - listitem [ref=e328]:
+          - generic [ref=e329]:
+            - link [ref=e330] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-developer-at-persistent-systems-4437672549?position=16&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=cpz4yvKZiyWpP%2F%2B9czkd1Q%3D%3D
+              - generic [ref=e331]: Python Developer
+            - generic [ref=e333]:
+              - heading [level=3] [ref=e334]: Python Developer
+              - heading [level=4] [ref=e335]:
+                - link [ref=e336] [cursor=pointer]:
+                  - /url: https://in.linkedin.com/company/persistent-systems?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Persistent Systems
+              - generic [ref=e337]:
+                - generic [ref=e338]: Bengaluru, Karnataka, India
+                - generic [ref=e341]: Actively Hiring
+                - time [ref=e342]: 5 days ago
+        - listitem [ref=e343]:
+          - generic [ref=e344]:
+            - link [ref=e345] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/backend-platform-engineer-saas-at-izmo-ltd-4366126156?position=17&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=JiC5G9LGYFzleWN4mvvcUw%3D%3D
+              - generic [ref=e346]: Backend Platform Engineer (SaaS)
+            - generic [ref=e348]:
+              - heading [level=3] [ref=e349]: Backend Platform Engineer (SaaS)
+              - heading [level=4] [ref=e350]:
+                - link [ref=e351] [cursor=pointer]:
+                  - /url: https://in.linkedin.com/company/izmo-ltd?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: izmo ltd
+              - generic [ref=e352]:
+                - generic [ref=e353]: Bengaluru East, Karnataka, India
+                - generic [ref=e356]: Be an early applicant
+                - time [ref=e357]: 5 months ago
+        - listitem [ref=e358]:
+          - generic [ref=e359]:
+            - link [ref=e360] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/full-stack-engineer-python-react-at-luxoft-4440998168?position=18&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=3oOdnKUfu6hfwnQqJZg%2Fjw%3D%3D
+              - generic [ref=e361]: Full Stack Engineer (Python/React)
+            - generic [ref=e363]:
+              - heading [level=3] [ref=e364]: Full Stack Engineer (Python/React)
+              - heading [level=4] [ref=e365]:
+                - link [ref=e366] [cursor=pointer]:
+                  - /url: https://ch.linkedin.com/company/luxoft?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Luxoft
+              - generic [ref=e367]:
+                - generic [ref=e368]: Bengaluru, Karnataka, India
+                - generic [ref=e371]: Actively Hiring
+                - time [ref=e372]: 4 days ago
+        - listitem [ref=e373]:
+          - generic [ref=e374]:
+            - link [ref=e375] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/software-development-engineer-2-at-loop-ai-4436475505?position=19&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=FVeDhxz7X7eVlPvqn8eVZw%3D%3D
+              - generic [ref=e376]: Software Development Engineer - 2
+            - generic [ref=e378]:
+              - heading [level=3] [ref=e379]: Software Development Engineer - 2
+              - heading [level=4] [ref=e380]:
+                - link [ref=e381] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/loopaicom?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Loop AI
+              - generic [ref=e382]:
+                - generic [ref=e383]: Bengaluru, Karnataka, India
+                - generic [ref=e386]: Be an early applicant
+                - time [ref=e387]: 1 month ago
+        - listitem [ref=e388]:
+          - generic [ref=e389]:
+            - link [ref=e390] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-developer-at-ltm-4433927339?position=20&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=Ma%2BvoqwU%2BD6EnwIf9W%2BRaQ%3D%3D
+              - generic [ref=e391]: Python Developer
+            - generic [ref=e393]:
+              - heading [level=3] [ref=e394]: Python Developer
+              - heading [level=4] [ref=e395]:
+                - link [ref=e396] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/ltm-larsenandtoubrocompany?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: LTM
+              - generic [ref=e397]:
+                - generic [ref=e398]: Bengaluru, Karnataka, India
+                - time [ref=e399]: 1 week ago
+        - listitem [ref=e400]:
+          - generic [ref=e401]:
+            - link [ref=e402] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/software-engineer-backend-sde-2-at-arcana-4325424519?position=21&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=3IKvSybx4JFOy29tN3%2B%2FNw%3D%3D
+              - generic [ref=e403]: Software Engineer Backend (SDE 2)
+            - generic [ref=e405]:
+              - heading [level=3] [ref=e406]: Software Engineer Backend (SDE 2)
+              - heading [level=4] [ref=e407]:
+                - link [ref=e408] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/arcanaanalytics?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Arcana
+              - generic [ref=e409]:
+                - generic [ref=e410]: Bangalore Urban, Karnataka, India
+                - time [ref=e411]: 1 month ago
+        - listitem [ref=e412]:
+          - generic [ref=e413]:
+            - link [ref=e414] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/backend-developer-at-wareiq-4434827896?position=22&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=onzWslrFD9E7dsChAODINA%3D%3D
+              - generic [ref=e415]: BackEnd Developer
+            - generic [ref=e417]:
+              - heading [level=3] [ref=e418]: BackEnd Developer
+              - heading [level=4] [ref=e419]:
+                - link [ref=e420] [cursor=pointer]:
+                  - /url: https://in.linkedin.com/company/wareiq?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: WareIQ
+              - generic [ref=e421]:
+                - generic [ref=e422]: Bengaluru, Karnataka, India
+                - generic [ref=e425]: Actively Hiring
+                - time [ref=e426]: 1 week ago
+        - listitem [ref=e427]:
+          - generic [ref=e428]:
+            - link [ref=e429] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-full-stack-engineer-at-relevance-lab-4435047032?position=23&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=ao4qORsovX14gidizX2HCQ%3D%3D
+              - generic [ref=e430]: Python Full Stack Engineer
+            - generic [ref=e432]:
+              - heading [level=3] [ref=e433]: Python Full Stack Engineer
+              - heading [level=4] [ref=e434]:
+                - link [ref=e435] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/relevance-lab?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Relevance Lab
+              - generic [ref=e436]:
+                - generic [ref=e437]: Greater Bengaluru Area
+                - generic [ref=e440]: Actively Hiring
+                - time [ref=e441]: 2 weeks ago
+        - listitem [ref=e442]:
+          - generic [ref=e443]:
+            - link [ref=e444] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/backend-engineer-at-techdoquest-4435941798?position=24&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=kmdvNzdEOo0OOxiOOFXnCQ%3D%3D
+              - generic [ref=e445]: Backend Engineer
+            - generic [ref=e447]:
+              - heading [level=3] [ref=e448]: Backend Engineer
+              - heading [level=4] [ref=e449]:
+                - link [ref=e450] [cursor=pointer]:
+                  - /url: https://ca.linkedin.com/company/techdoquest?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: TechDoQuest
+              - generic [ref=e451]:
+                - generic [ref=e452]: Bengaluru, Karnataka, India
+                - generic [ref=e455]: Actively Hiring
+                - time [ref=e456]: 1 week ago
+        - listitem [ref=e457]:
+          - generic [ref=e458]:
+            - link [ref=e459] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/senior-backend-engineer-at-kamakhya-analytics-private-limited-4435536955?position=25&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=VPayaFRgBs4jPhK0XGxa1w%3D%3D
+              - generic [ref=e460]: Senior Backend Engineer
+            - generic [ref=e462]:
+              - heading [level=3] [ref=e463]: Senior Backend Engineer
+              - heading [level=4] [ref=e464]:
+                - link [ref=e465] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/kamakhya-analytics?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Kamakhya Analytics Private Limited
+              - generic [ref=e466]:
+                - generic [ref=e467]: Bengaluru, Karnataka, India
+                - time [ref=e468]: 2 weeks ago
+        - listitem [ref=e469]:
+          - generic [ref=e470]:
+            - link [ref=e471] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/back-end-python-engineer-aws-desktop-at-miratech-4435983140?position=26&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=y8DSAh7M7hRBX4XZhfvFDg%3D%3D
+              - generic [ref=e472]: Back-End Python Engineer (AWS - Desktop)
+            - generic [ref=e474]:
+              - heading [level=3] [ref=e475]: Back-End Python Engineer (AWS - Desktop)
+              - heading [level=4] [ref=e476]:
+                - link [ref=e477] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/miratech?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Miratech
+              - generic [ref=e478]:
+                - generic [ref=e479]: Bengaluru, Karnataka, India
+                - generic [ref=e482]: Be an early applicant
+                - time [ref=e483]: 1 week ago
+        - listitem [ref=e484]:
+          - generic [ref=e485]:
+            - link [ref=e486] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-engineer-at-selector-4380504567?position=27&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=QlixbxpxbPCeGQ2RtQNneA%3D%3D
+              - generic [ref=e487]: Python Engineer
+            - generic [ref=e489]:
+              - heading [level=3] [ref=e490]: Python Engineer
+              - heading [level=4] [ref=e491]:
+                - link [ref=e492] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/selectorai?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Selector
+              - generic [ref=e493]:
+                - generic [ref=e494]: Bengaluru, Karnataka, India
+                - time [ref=e495]: 4 months ago
+        - listitem [ref=e496]:
+          - generic [ref=e497]:
+            - link [ref=e498] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/software-developer-at-macis-infotech-4439215729?position=28&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=4%2BpPYHp4TE1tC52x7Q1i7A%3D%3D
+              - generic [ref=e499]: Software Developer
+            - generic [ref=e501]:
+              - heading [level=3] [ref=e502]: Software Developer
+              - heading [level=4] [ref=e503]:
+                - link [ref=e504] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/macis-infotech?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Macis Infotech
+              - generic [ref=e505]:
+                - generic [ref=e506]: Bengaluru, Karnataka, India
+                - time [ref=e507]: 2 days ago
+        - listitem [ref=e508]:
+          - generic [ref=e509]:
+            - link [ref=e510] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/software-engineer-backend-ai-at-raven-4407327576?position=29&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=VArYrGW67uYxy7x9GyEH3A%3D%3D
+              - generic [ref=e511]: Software Engineer - Backend / AI
+            - generic [ref=e513]:
+              - heading [level=3] [ref=e514]: Software Engineer - Backend / AI
+              - heading [level=4] [ref=e515]:
+                - link [ref=e516] [cursor=pointer]:
+                  - /url: https://in.linkedin.com/company/raven-ai-labs?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Raven
+              - generic [ref=e517]:
+                - generic [ref=e518]: Bengaluru, Karnataka, India
+                - time [ref=e519]: 2 months ago
+        - listitem [ref=e520]:
+          - generic [ref=e521]:
+            - link [ref=e522] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/software-engineer-at-exl-4437282718?position=30&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=T9XQWy28rZgtmg1XQVY1GA%3D%3D
+              - generic [ref=e523]: Software Engineer
+            - generic [ref=e525]:
+              - heading [level=3] [ref=e526]: Software Engineer
+              - heading [level=4] [ref=e527]:
+                - link [ref=e528] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/exl-service?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: EXL
+              - generic [ref=e529]:
+                - generic [ref=e530]: Bangalore Urban, Karnataka, India
+                - generic [ref=e533]: Actively Hiring
+                - time [ref=e534]: 6 days ago
+        - listitem [ref=e535]:
+          - generic [ref=e536]:
+            - link [ref=e537] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-full-stack-developer-react-js-%2B-aws-at-team-geek-solutions-4429246801?position=31&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=IwM%2BVqQYbs%2BNJuO%2Fl7YrVg%3D%3D
+              - generic [ref=e538]: Python Full Stack Developer (React.js + AWS)
+            - generic [ref=e540]:
+              - heading [level=3] [ref=e541]: Python Full Stack Developer (React.js + AWS)
+              - heading [level=4] [ref=e542]:
+                - link [ref=e543] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/teamgeeksolutions?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Team Geek Solutions
+              - generic [ref=e544]:
+                - generic [ref=e545]: Bengaluru, Karnataka, India
+                - generic [ref=e548]: Be an early applicant
+                - time [ref=e549]: 1 month ago
+        - listitem [ref=e550]:
+          - generic [ref=e551]:
+            - link [ref=e552] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/software-development-engineer-iii-at-karbon-business-4436337212?position=32&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=jnXg3WD4xqqVykNI9mnzyA%3D%3D
+              - generic [ref=e553]: Software Development Engineer-III
+            - generic [ref=e555]:
+              - heading [level=3] [ref=e556]: Software Development Engineer-III
+              - heading [level=4] [ref=e557]:
+                - link [ref=e558] [cursor=pointer]:
+                  - /url: https://in.linkedin.com/company/karbonbusiness?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Karbon Business
+              - generic [ref=e559]:
+                - generic [ref=e560]: Bengaluru, Karnataka, India
+                - generic [ref=e563]: Be an early applicant
+                - time [ref=e564]: 1 month ago
+        - listitem [ref=e565]:
+          - generic [ref=e566]:
+            - link [ref=e567] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/core-python-automation-developer-at-vmc-soft-technologies-inc-4431569533?position=33&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=I%2BqHiGUiUEzYt%2BnSpMIyXQ%3D%3D
+              - generic [ref=e568]: Core Python Automation Developer
+            - generic [ref=e570]:
+              - heading [level=3] [ref=e571]: Core Python Automation Developer
+              - heading [level=4] [ref=e572]:
+                - link [ref=e573] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/vmc-soft-technologies-inc?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: VMC Soft Technologies, Inc
+              - generic [ref=e574]:
+                - generic [ref=e575]: Bengaluru, Karnataka, India
+                - generic [ref=e578]: Be an early applicant
+                - time [ref=e579]: 2 weeks ago
+        - listitem [ref=e580]:
+          - generic [ref=e581]:
+            - link [ref=e582] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-developer-at-hexaknox-innovation-labs-4439670743?position=34&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=2Go4ADjP8nOSWDPtoiNGkw%3D%3D
+              - generic [ref=e583]: Python Developer
+            - generic [ref=e585]:
+              - heading [level=3] [ref=e586]: Python Developer
+              - heading [level=4] [ref=e587]:
+                - link [ref=e588] [cursor=pointer]:
+                  - /url: https://in.linkedin.com/company/hexaknox-innovation-labs?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: HexaKnox Innovation Labs
+              - generic [ref=e589]:
+                - generic [ref=e590]: Bengaluru, Karnataka, India
+                - time [ref=e591]: 10 hours ago
+        - listitem [ref=e592]:
+          - generic [ref=e593]:
+            - link [ref=e594] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-gen-ai-at-volto-consulting-4436803040?position=35&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=VZZ%2BbBJCFte4%2FP46qplaSg%3D%3D
+              - generic [ref=e595]: Python Gen AI
+            - generic [ref=e597]:
+              - heading [level=3] [ref=e598]: Python Gen AI
+              - heading [level=4] [ref=e599]:
+                - link [ref=e600] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/volto-consulting?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: VOLTO Consulting
+              - generic [ref=e601]:
+                - generic [ref=e602]: Bengaluru, Karnataka, India
+                - generic [ref=e605]: Actively Hiring
+                - time [ref=e606]: 1 week ago
+        - listitem [ref=e607]:
+          - generic [ref=e608]:
+            - link [ref=e609] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-application-automation-developer-telecom-networking-at-acl-digital-4415279485?position=36&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=w8WemJUvZjz1wi1TqBIGQA%3D%3D
+              - generic [ref=e610]: Python Application Automation Developer - Telecom Networking
+            - generic [ref=e612]:
+              - heading [level=3] [ref=e613]: Python Application Automation Developer - Telecom Networking
+              - heading [level=4] [ref=e614]:
+                - link [ref=e615] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/acl-digital?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: ACL Digital
+              - generic [ref=e616]:
+                - generic [ref=e617]: Bengaluru, Karnataka, India
+                - generic [ref=e620]: Actively Hiring
+                - time [ref=e621]: 3 weeks ago
+        - listitem [ref=e622]:
+          - generic [ref=e623]:
+            - link [ref=e624] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/full-stack-software-engineer-%E2%80%93-backend-at-rhythmx-ai-4356518947?position=37&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=KXkFI75hrn%2BZdUN%2F11c2Bg%3D%3D
+              - generic [ref=e625]: Full Stack Software Engineer – Backend
+            - generic [ref=e627]:
+              - heading [level=3] [ref=e628]: Full Stack Software Engineer – Backend
+              - heading [level=4] [ref=e629]:
+                - link [ref=e630] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/rhythmx-ai?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: RhythmX AI
+              - generic [ref=e631]:
+                - generic [ref=e632]: Bengaluru, Karnataka, India
+                - generic [ref=e635]: Be an early applicant
+                - time [ref=e636]: 5 months ago
+        - listitem [ref=e637]:
+          - generic [ref=e638]:
+            - link [ref=e639] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/technical-lead-python-at-evoluteiq-4440014170?position=38&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=W6lU3bzqOLbUeGS%2FOXASAw%3D%3D
+              - generic [ref=e640]: Technical Lead - Python
+            - generic [ref=e642]:
+              - heading [level=3] [ref=e643]: Technical Lead - Python
+              - heading [level=4] [ref=e644]:
+                - link [ref=e645] [cursor=pointer]:
+                  - /url: https://se.linkedin.com/company/evoluteiq?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: EvoluteIQ
+              - generic [ref=e646]:
+                - generic [ref=e647]: Bengaluru, Karnataka, India
+                - time [ref=e648]: 6 days ago
+        - listitem [ref=e649]:
+          - generic [ref=e650]:
+            - link [ref=e651] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/senior-python-developer-at-tata-consultancy-services-4433656269?position=39&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=aIi9b3GYQ2M6eUK7sq%2BC5w%3D%3D
+              - generic [ref=e652]: Senior Python Developer
+            - generic [ref=e654]:
+              - heading [level=3] [ref=e655]: Senior Python Developer
+              - heading [level=4] [ref=e656]:
+                - link [ref=e657] [cursor=pointer]:
+                  - /url: https://in.linkedin.com/company/tata-consultancy-services?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Tata Consultancy Services
+              - generic [ref=e658]:
+                - generic [ref=e659]: Bengaluru, Karnataka, India
+                - generic [ref=e662]: Actively Hiring
+                - time [ref=e663]: 2 weeks ago
+        - listitem [ref=e664]:
+          - generic [ref=e665]:
+            - link [ref=e666] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/full-stack-ai-engineer-at-techwise-digital-4439809900?position=40&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=xg7wlh%2BrZK1WVDfM%2BId7tw%3D%3D
+              - generic [ref=e667]: Full Stack AI Engineer
+            - generic [ref=e669]:
+              - heading [level=3] [ref=e670]: Full Stack AI Engineer
+              - heading [level=4] [ref=e671]:
+                - link [ref=e672] [cursor=pointer]:
+                  - /url: https://in.linkedin.com/company/techwise-digital?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: TechWise Digital
+              - generic [ref=e673]:
+                - generic [ref=e674]: Bengaluru, Karnataka, India
+                - generic [ref=e677]: Be an early applicant
+                - time [ref=e678]: 5 days ago
+        - listitem [ref=e679]:
+          - generic [ref=e680]:
+            - link [ref=e681] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-developer-5%2B-years-bengaluru-hybrid-at-xponentium-india-4439422518?position=41&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=10zTABvU%2BaojOkoc5kba6Q%3D%3D
+              - generic [ref=e682]: Python Developer (5+ years, Bengaluru, Hybrid)
+            - generic [ref=e684]:
+              - heading [level=3] [ref=e685]: Python Developer (5+ years, Bengaluru, Hybrid)
+              - heading [level=4] [ref=e686]:
+                - link [ref=e687] [cursor=pointer]:
+                  - /url: https://in.linkedin.com/company/xponentium?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Xponentium India
+              - generic [ref=e688]:
+                - generic [ref=e689]: Bengaluru, Karnataka, India
+                - time [ref=e690]: 6 days ago
+        - listitem [ref=e691]:
+          - generic [ref=e692]:
+            - link [ref=e693] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/senior-developer-at-zyoin-group-4438225593?position=42&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=bEs27S7qUrQQ8MZUoU49RA%3D%3D
+              - generic [ref=e694]: Senior Developer
+            - generic [ref=e696]:
+              - heading [level=3] [ref=e697]: Senior Developer
+              - heading [level=4] [ref=e698]:
+                - link [ref=e699] [cursor=pointer]:
+                  - /url: https://in.linkedin.com/company/zyoin?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Zyoin Group
+              - generic [ref=e700]:
+                - generic [ref=e701]: Bengaluru, Karnataka, India
+                - generic [ref=e704]: Actively Hiring
+                - time [ref=e705]: 1 week ago
+        - listitem [ref=e706]:
+          - generic [ref=e707]:
+            - link [ref=e708] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/staff-engineer-python-django-at-ottimate-4436485916?position=43&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=iZjVkccLlk27%2Fn5RgCIq2g%3D%3D
+              - generic [ref=e709]: Staff Engineer - Python & Django
+            - generic [ref=e711]:
+              - heading [level=3] [ref=e712]: Staff Engineer - Python & Django
+              - heading [level=4] [ref=e713]:
+                - link [ref=e714] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/ottimate?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Ottimate
+              - generic [ref=e715]:
+                - generic [ref=e716]: Bengaluru, Karnataka, India
+                - generic [ref=e719]: Be an early applicant
+                - time [ref=e720]: 2 weeks ago
+        - listitem [ref=e721]:
+          - generic [ref=e722]:
+            - link [ref=e723] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/quantitative-developer-at-caxton-associates-4429794394?position=44&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=yWUqMY6ef%2Fz2k8dMnS8uZA%3D%3D
+              - generic [ref=e724]: Quantitative Developer
+            - generic [ref=e726]:
+              - heading [level=3] [ref=e727]: Quantitative Developer
+              - heading [level=4] [ref=e728]:
+                - link [ref=e729] [cursor=pointer]:
+                  - /url: https://uk.linkedin.com/company/caxton-associates?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Caxton Associates
+              - generic [ref=e730]:
+                - generic [ref=e731]: Bengaluru, Karnataka, India
+                - generic [ref=e734]: Be an early applicant
+                - time [ref=e735]: 1 month ago
+        - listitem [ref=e736]:
+          - generic [ref=e737]:
+            - link [ref=e738] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-developer-at-banyan-cloud-4440650506?position=45&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=f1g83AJKYCj51oc%2F8noYUg%3D%3D
+              - generic [ref=e739]: Python Developer
+            - generic [ref=e741]:
+              - heading [level=3] [ref=e742]: Python Developer
+              - heading [level=4] [ref=e743]:
+                - link [ref=e744] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/banyan-cloud?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Banyan Cloud
+              - generic [ref=e745]:
+                - generic [ref=e746]: Bangalore Urban, Karnataka, India
+                - generic [ref=e749]: Actively Hiring
+                - time [ref=e750]: 3 days ago
+        - listitem [ref=e751]:
+          - generic [ref=e752]:
+            - link [ref=e753] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/generative-ai-engineer-at-delta-system-software-inc-4439410324?position=46&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=UPtQTHG%2BR0mUrL3fvAIxXw%3D%3D
+              - generic [ref=e754]: Generative AI Engineer
+            - generic [ref=e756]:
+              - heading [level=3] [ref=e757]: Generative AI Engineer
+              - heading [level=4] [ref=e758]:
+                - link [ref=e759] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/delta-ssi?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Delta System & Software, Inc.
+              - generic [ref=e760]:
+                - generic [ref=e761]: Bengaluru, Karnataka, India
+                - generic [ref=e764]: Actively Hiring
+                - time [ref=e765]: 6 days ago
+        - listitem [ref=e766]:
+          - generic [ref=e767]:
+            - link [ref=e768] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-%2Bgen-ai-engineer-at-persistent-systems-4438000252?position=47&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=UfVrziLSY8qY9ioWwybweg%3D%3D
+              - generic [ref=e769]: Python +Gen AI Engineer
+            - generic [ref=e771]:
+              - heading [level=3] [ref=e772]: Python +Gen AI Engineer
+              - heading [level=4] [ref=e773]:
+                - link [ref=e774] [cursor=pointer]:
+                  - /url: https://in.linkedin.com/company/persistent-systems?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Persistent Systems
+              - generic [ref=e775]:
+                - generic [ref=e776]: Bengaluru, Karnataka, India
+                - generic [ref=e779]: Actively Hiring
+                - time [ref=e780]: 5 days ago
+        - listitem [ref=e781]:
+          - generic [ref=e782]:
+            - link [ref=e783] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-fullstack-developer-robotics-bangalore-at-ksa-inc-4432620444?position=48&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=cp6xLMSm%2BjOdl2xQ9qhcBg%3D%3D
+              - generic [ref=e784]: Python FullStack Developer || Robotics || Bangalore
+            - generic [ref=e786]:
+              - heading [level=3] [ref=e787]: Python FullStack Developer || Robotics || Bangalore
+              - heading [level=4] [ref=e788]:
+                - link [ref=e789] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/ksainc?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: KSA INC
+              - generic [ref=e790]:
+                - generic [ref=e791]: Bengaluru, Karnataka, India
+                - generic [ref=e794]: Be an early applicant
+                - time [ref=e795]: 3 weeks ago
+        - listitem [ref=e796]:
+          - generic [ref=e797]:
+            - link [ref=e798] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/forward-deployed-software-engineer-at-arcana-4328850640?position=49&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=WAEG8n5yvpMCi7VO1cwpVA%3D%3D
+              - generic [ref=e799]: Forward Deployed Software Engineer
+            - generic [ref=e801]:
+              - heading [level=3] [ref=e802]: Forward Deployed Software Engineer
+              - heading [level=4] [ref=e803]:
+                - link [ref=e804] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/arcanaanalytics?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Arcana
+              - generic [ref=e805]:
+                - generic [ref=e806]: Bengaluru, Karnataka, India
+                - time [ref=e807]: 1 month ago
+        - listitem [ref=e808]:
+          - generic [ref=e809]:
+            - link [ref=e810] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/software-engineer-infrastructure-at-kuku-4416121292?position=50&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=mgHN8TCRwm5jmgXq1zJISg%3D%3D
+              - generic [ref=e811]: Software Engineer - Infrastructure
+            - generic [ref=e813]:
+              - heading [level=3] [ref=e814]: Software Engineer - Infrastructure
+              - heading [level=4] [ref=e815]:
+                - link [ref=e816] [cursor=pointer]:
+                  - /url: https://in.linkedin.com/company/kukufm?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Kuku
+              - generic [ref=e817]:
+                - generic [ref=e818]: Bengaluru, Karnataka, India
+                - generic [ref=e821]: Be an early applicant
+                - time [ref=e822]: 2 months ago
+        - listitem [ref=e823]:
+          - generic [ref=e824]:
+            - link [ref=e825] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/full-stack-engineer-at-recro-4435408905?position=51&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=MbAuNnhzgmm4Ce6iNJEldQ%3D%3D
+              - generic [ref=e826]: Full Stack Engineer
+            - generic [ref=e828]:
+              - heading [level=3] [ref=e829]: Full Stack Engineer
+              - heading [level=4] [ref=e830]:
+                - link [ref=e831] [cursor=pointer]:
+                  - /url: https://in.linkedin.com/company/recro-io?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Recro
+              - generic [ref=e832]:
+                - generic [ref=e833]: Bengaluru, Karnataka, India
+                - generic [ref=e836]: Actively Hiring
+                - time [ref=e837]: 2 weeks ago
+        - listitem [ref=e838]:
+          - generic [ref=e839]:
+            - link [ref=e840] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/fullstack-developer-c%2B%2B-python-react-at-techgrove-by-banyan-software-4437568139?position=52&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=GNanV0MeVO819BypGSRbwQ%3D%3D
+              - generic [ref=e841]: Fullstack Developer - (C++ , Python, React)
+            - generic [ref=e843]:
+              - heading [level=3] [ref=e844]: Fullstack Developer - (C++ , Python, React)
+              - heading [level=4] [ref=e845]:
+                - link [ref=e846] [cursor=pointer]:
+                  - /url: https://in.linkedin.com/company/techgrove-by-banyan-software?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: TechGrove by Banyan Software
+              - generic [ref=e847]:
+                - generic [ref=e848]: Bengaluru, Karnataka, India
+                - generic [ref=e851]: Be an early applicant
+                - time [ref=e852]: 1 week ago
+        - listitem [ref=e853]:
+          - generic [ref=e854]:
+            - link [ref=e855] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/senior-python-full-stack-developer-at-infobeans-4433080011?position=53&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=Qoi6MD1ZWkaf7fa%2Fs4IdPA%3D%3D
+              - generic [ref=e856]: Senior Python Full Stack Developer
+            - generic [ref=e858]:
+              - heading [level=3] [ref=e859]: Senior Python Full Stack Developer
+              - heading [level=4] [ref=e860]:
+                - link [ref=e861] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/infobeans?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: InfoBeans
+              - generic [ref=e862]:
+                - generic [ref=e863]: Bangalore Urban, Karnataka, India
+                - generic [ref=e866]: Actively Hiring
+                - time [ref=e867]: 3 weeks ago
+        - listitem [ref=e868]:
+          - generic [ref=e869]:
+            - link [ref=e870] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/full-stack-engineer-at-fractal-4433088457?position=54&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=s2JvKpIAO4JxfBFxGl3M4w%3D%3D
+              - generic [ref=e871]: Full Stack Engineer
+            - generic [ref=e873]:
+              - heading [level=3] [ref=e874]: Full Stack Engineer
+              - heading [level=4] [ref=e875]:
+                - link [ref=e876] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/fractal-analytics?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Fractal
+              - generic [ref=e877]:
+                - generic [ref=e878]: Bengaluru, Karnataka, India
+                - generic [ref=e881]: Actively Hiring
+                - time [ref=e882]: 3 weeks ago
+        - listitem [ref=e883]:
+          - generic [ref=e884]:
+            - link [ref=e885] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/ai-engineer-at-objectways-4439832598?position=55&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=6Ah%2B4Jtq%2BAeEPhfJfmYj5w%3D%3D
+              - generic [ref=e886]: AI Engineer
+            - generic [ref=e888]:
+              - heading [level=3] [ref=e889]: AI Engineer
+              - heading [level=4] [ref=e890]:
+                - link [ref=e891] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/objectways?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Objectways
+              - generic [ref=e892]:
+                - generic [ref=e893]: Bengaluru, Karnataka, India
+                - time [ref=e894]: 5 days ago
+        - listitem [ref=e895]:
+          - generic [ref=e896]:
+            - link [ref=e897] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/ai-developer-at-salvo-software-4414081022?position=56&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=JBXpiUKl06ay20b%2BeGwz5A%3D%3D
+              - generic [ref=e898]: AI Developer
+            - generic [ref=e900]:
+              - heading [level=3] [ref=e901]: AI Developer
+              - heading [level=4] [ref=e902]:
+                - link [ref=e903] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/salvosoftware?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Salvo Software
+              - generic [ref=e904]:
+                - generic [ref=e905]: Bengaluru, Karnataka, India
+                - generic [ref=e908]: Actively Hiring
+                - time [ref=e909]: 1 month ago
+        - listitem [ref=e910]:
+          - generic [ref=e911]:
+            - link [ref=e912] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/lead-software-engineer-python-at-epam-systems-4349752694?position=57&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=5qItSfKwbScTMpLKc0YQqw%3D%3D
+              - generic [ref=e913]: Lead Software Engineer - Python
+            - generic [ref=e915]:
+              - heading [level=3] [ref=e916]: Lead Software Engineer - Python
+              - heading [level=4] [ref=e917]:
+                - link [ref=e918] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/epam-systems?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: EPAM Systems
+              - generic [ref=e919]:
+                - generic [ref=e920]: Bengaluru, Karnataka, India
+                - generic [ref=e923]: Actively Hiring
+                - time [ref=e924]: 2 weeks ago
+        - listitem [ref=e925]:
+          - generic [ref=e926]:
+            - link [ref=e927] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/backend-sde-iii-at-cloudsek-4413027646?position=58&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=wueGWXndlvwu9CKvop4c1g%3D%3D
+              - generic [ref=e928]: Backend SDE-III
+            - generic [ref=e930]:
+              - heading [level=3] [ref=e931]: Backend SDE-III
+              - heading [level=4] [ref=e932]:
+                - link [ref=e933] [cursor=pointer]:
+                  - /url: https://sg.linkedin.com/company/cloudsek?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: CloudSEK
+              - generic [ref=e934]:
+                - generic [ref=e935]: Bengaluru, Karnataka, India
+                - generic [ref=e938]: Be an early applicant
+                - time [ref=e939]: 3 months ago
+        - listitem [ref=e940]:
+          - generic [ref=e941]:
+            - link [ref=e942] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/software-engineer-2-at-black-duck-4436522981?position=59&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=ricMeZY158fGAkGAnwigpQ%3D%3D
+              - generic [ref=e943]: Software Engineer 2
+            - generic [ref=e945]:
+              - heading [level=3] [ref=e946]: Software Engineer 2
+              - heading [level=4] [ref=e947]:
+                - link [ref=e948] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/black-duck-software?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: Black Duck
+              - generic [ref=e949]:
+                - generic [ref=e950]: Bengaluru, Karnataka, India
+                - generic [ref=e953]: Be an early applicant
+                - time [ref=e954]: 1 week ago
+        - listitem [ref=e955]:
+          - generic [ref=e956]:
+            - link [ref=e957] [cursor=pointer]:
+              - /url: https://in.linkedin.com/jobs/view/python-developer-with-basic-java-knowledge-6%2B-years-experience-ust-locations-immediate-joiner-at-ust-4413017760?position=60&pageNum=0&refId=gpY7hUBFgrwfgBEokZemJA%3D%3D&trackingId=bV3T8r9o2Xen1zN7pVcqWQ%3D%3D
+              - generic [ref=e958]: Python Developer with Basic Java Knowledge | 6+ Years Experience | UST Locations | Immediate Joiner
+            - generic [ref=e960]:
+              - heading [level=3] [ref=e961]: Python Developer with Basic Java Knowledge | 6+ Years Experience | UST Locations | Immediate Joiner
+              - heading [level=4] [ref=e962]:
+                - link [ref=e963] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/ustglobal?trk=public_jobs_jserp-result_job-search-card-subtitle
+                  - text: UST
+              - generic [ref=e964]:
+                - generic [ref=e965]: Bengaluru, Karnataka, India
+                - generic [ref=e968]: Actively Hiring
+                - time [ref=e969]: 1 week ago
+    - contentinfo [ref=e972]:
+      - list [ref=e973]:
+        - generic [ref=e974]: LinkedIn
+        - generic [ref=e976]: © 2026
+        - listitem [ref=e977]:
+          - link [ref=e978] [cursor=pointer]:
+            - /url: https://about.linkedin.com?trk=public_jobs_footer-about
+            - text: About
+        - listitem [ref=e979]:
+          - link [ref=e980] [cursor=pointer]:
+            - /url: https://www.linkedin.com/accessibility?trk=public_jobs_footer-accessibility
+            - text: Accessibility
+        - listitem [ref=e981]:
+          - link [ref=e982] [cursor=pointer]:
+            - /url: https://www.linkedin.com/legal/user-agreement?trk=public_jobs_footer-user-agreement
+            - text: User Agreement
+        - listitem [ref=e983]:
+          - link [ref=e984] [cursor=pointer]:
+            - /url: https://www.linkedin.com/legal/privacy-policy?trk=public_jobs_footer-privacy-policy
+            - text: Privacy Policy
+        - listitem [ref=e985]:
+          - link [ref=e986] [cursor=pointer]:
+            - /url: https://www.linkedin.com/legal/cookie-policy?trk=public_jobs_footer-cookie-policy
+            - text: Cookie Policy
+        - listitem [ref=e987]:
+          - link [ref=e988] [cursor=pointer]:
+            - /url: https://www.linkedin.com/legal/copyright-policy?trk=public_jobs_footer-copyright-policy
+            - text: Copyright Policy
+        - listitem [ref=e989]:
+          - link [ref=e990] [cursor=pointer]:
+            - /url: https://brand.linkedin.com/policies?trk=public_jobs_footer-brand-policy
+            - text: Brand Policy
+        - listitem [ref=e991]:
+          - link [ref=e992] [cursor=pointer]:
+            - /url: https://www.linkedin.com/psettings/guest-controls?trk=public_jobs_footer-guest-controls
+            - text: Guest Controls
+        - listitem [ref=e993]:
+          - link [ref=e994] [cursor=pointer]:
+            - /url: https://www.linkedin.com/legal/professional-community-policies?trk=public_jobs_footer-community-guide
+            - text: Community Guidelines
+        - listitem [ref=e995]:
+          - button [ref=e997]: Language
+  - dialog "Sign in to view more jobs" [active] [ref=e1000]:
+    - button "Dismiss" [ref=e1001] [cursor=pointer]:
+      - img [ref=e1003]
+    - generic [ref=e1006]:
+      - heading "Sign in to view more jobs" [level=2] [ref=e1008]
+      - generic [ref=e1009]:
+        - button "Continue with google" [ref=e1012]:
+          - generic [ref=e1013]:
+            - button "Continue with Google" [ref=e1015] [cursor=pointer]:
+              - generic [ref=e1017]:
+                - img [ref=e1020]
+                - generic [ref=e1027]: Continue with Google
+            - iframe
+        - button "Sign in with Email" [ref=e1028] [cursor=pointer]:
+          - img [ref=e1030]
+          - generic [ref=e1032]: Sign in with Email
+        - paragraph [ref=e1034]: or
+        - button "Continue with google" [ref=e1036]:
+          - generic [ref=e1037]:
+            - button "Continue with Google" [ref=e1039] [cursor=pointer]:
+              - generic [ref=e1041]:
+                - img [ref=e1043]
+                - generic [ref=e1050]: Continue with Google
+            - iframe
+        - paragraph [ref=e1051]:
+          - text: New to LinkedIn?
+          - link "Join now" [ref=e1052] [cursor=pointer]:
+            - /url: https://www.linkedin.com/signup/cold-join?source=jobs_registration&trk=public_jobs_contextual-sign-in-modal_join-link
+        - paragraph [ref=e1053]:
+          - text: By clicking Continue to join or sign in, you agree to LinkedIn’s
+          - link "User Agreement" [ref=e1054] [cursor=pointer]:
+            - /url: /legal/user-agreement?trk=linkedin-tc_auth-button_user-agreement
+          - text: ","
+          - link "Privacy Policy" [ref=e1055] [cursor=pointer]:
+            - /url: /legal/privacy-policy?trk=linkedin-tc_auth-button_privacy-policy
+          - text: ", and"
+          - link "Cookie Policy" [ref=e1056] [cursor=pointer]:
+            - /url: /legal/cookie-policy?trk=linkedin-tc_auth-button_cookie-policy
+          - text: .

@@ -1,0 +1,160 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]: SLAVE
+      - generic [ref=e5]:
+        - link "Features" [ref=e6] [cursor=pointer]:
+          - /url: "#features"
+        - link "How it works" [ref=e7] [cursor=pointer]:
+          - /url: "#howitworks"
+        - link "Pricing" [ref=e8] [cursor=pointer]:
+          - /url: "#pricing"
+      - generic [ref=e9]:
+        - button "Sign in" [active] [ref=e10] [cursor=pointer]
+        - button "Get started →" [ref=e11] [cursor=pointer]
+    - generic [ref=e12]:
+      - generic [ref=e13]:
+        - generic [ref=e14]: Now in early access
+        - heading "Apply while you sleep." [level=1] [ref=e16]:
+          - text: Apply while
+          - text: you sleep.
+        - paragraph [ref=e17]: SLAVE is your autonomous job application agent. It scrapes thousands of job boards, scores every match, and submits applications 24/7 — so you don't have to.
+        - generic [ref=e18]:
+          - button "Start for free →" [ref=e19] [cursor=pointer]
+          - button "See how it works" [ref=e20] [cursor=pointer]
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - generic [ref=e23]: 100+
+            - generic [ref=e24]: Apps per hour
+          - generic [ref=e25]:
+            - generic [ref=e26]: "97"
+            - generic [ref=e27]: Companies scraped
+          - generic [ref=e28]:
+            - generic [ref=e29]: "7"
+            - generic [ref=e30]: Job portals
+          - generic [ref=e31]:
+            - generic [ref=e32]: AES-256
+            - generic [ref=e33]: Encrypted creds
+      - generic [ref=e35]:
+        - generic [ref=e40]: slave — run
+        - generic [ref=e41]:
+          - text: "$ slave run ──────────────────────────────────── ✓ Scraping Greenhouse, Lever, Ashby… ✓ Found 1,871 relevant job postings ✓ After filters: 486 jobs to score ──────────────────────────────────── ✓ Applied → Razorpay | Backend SDE [92] ✓ Applied → Postman | Python Dev [88] ✓ Applied → Meesho | SWE-II [85] ✓ Applied → GitLab | Backend Eng [90] ✓ Applied → Sarvam | AI Engineer [94] … 68 more … ──────────────────────────────────── ✓ Done — 73 applied in 11 minutes $"
+          - generic [ref=e42]: ▌
+    - generic [ref=e44]:
+      - generic [ref=e45]: Features
+      - generic [ref=e46]: Everything you need to land your next role
+      - generic [ref=e47]: From scraping to submission, SLAVE handles every step of your job search — automatically.
+      - generic [ref=e48]:
+        - generic [ref=e49]:
+          - generic [ref=e50]: 🤖
+          - generic [ref=e51]: Multi-portal automation
+          - generic [ref=e52]: Applies to jobs on LinkedIn, Naukri, Wellfound, Indeed, Internshala, CutShort, and Instahyre simultaneously.
+        - generic [ref=e53]:
+          - generic [ref=e54]: 🎯
+          - generic [ref=e55]: Intelligent job scoring
+          - generic [ref=e56]: Every job is scored 0–100 against your skills, experience level, location, and salary expectations before applying.
+        - generic [ref=e57]:
+          - generic [ref=e58]: 📄
+          - generic [ref=e59]: AI resume tailoring
+          - generic [ref=e60]: Uses your OpenAI key to rewrite your resume summary and skills section to match each JD — increasing ATS pass rate.
+        - generic [ref=e61]:
+          - generic [ref=e62]: 📊
+          - generic [ref=e63]: Real-time tracking
+          - generic [ref=e64]: Every application is logged with company, role, score, portal, and status. Filter, search, and export anytime.
+        - generic [ref=e65]:
+          - generic [ref=e66]: 🔒
+          - generic [ref=e67]: Military-grade security
+          - generic [ref=e68]: All portal passwords and API keys are encrypted with AES-256 Fernet before storage. Zero plaintext secrets.
+        - generic [ref=e69]:
+          - generic [ref=e70]: ⌨️
+          - generic [ref=e71]: CLI + Python SDK
+          - generic [ref=e72]:
+            - text: Run SLAVE from your terminal with
+            - code [ref=e73]: pip install slave-agent
+            - text: . Integrate into scripts and pipelines with the SDK.
+    - generic [ref=e74]:
+      - generic [ref=e75]: How it works
+      - generic [ref=e76]: Set up once. Run forever.
+      - generic [ref=e77]: Three steps to fully automated job applications.
+      - generic [ref=e78]:
+        - generic [ref=e79]:
+          - generic [ref=e80]: "1"
+          - generic [ref=e81]: Build your profile
+          - generic [ref=e82]: Add your skills, education, salary expectations, and job preferences. Connect your portal credentials securely.
+        - generic [ref=e83]:
+          - generic [ref=e84]: "2"
+          - generic [ref=e85]: Upload your resume
+          - generic [ref=e86]: Upload one or more PDF resumes. Label them — SLAVE picks the best one per JD, and can tailor it with AI.
+        - generic [ref=e87]:
+          - generic [ref=e88]: "3"
+          - generic [ref=e89]: Hit Run
+          - generic [ref=e90]: Click "Run Agent" or schedule a cron job. SLAVE applies to matching jobs while you do other things.
+    - generic [ref=e92]:
+      - generic [ref=e93]: Pricing
+      - generic [ref=e94]: Simple, transparent pricing
+      - generic [ref=e95]: Start free. Upgrade when you need more power.
+      - generic [ref=e96]:
+        - generic [ref=e97]:
+          - generic [ref=e98]: Free
+          - generic [ref=e99]: $0
+          - generic [ref=e100]: forever
+          - list [ref=e101]:
+            - listitem [ref=e102]: ✓ 20 applications / day
+            - listitem [ref=e103]: ✓ 1 resume upload
+            - listitem [ref=e104]: ✓ All 7 portals
+            - listitem [ref=e105]: ✓ Application tracking
+            - listitem [ref=e106]: — AI resume tailoring
+            - listitem [ref=e107]: — CLI access
+          - button "Get started" [ref=e108] [cursor=pointer]
+        - generic [ref=e109]:
+          - generic [ref=e110]: MOST POPULAR
+          - generic [ref=e111]: Pro
+          - generic [ref=e112]: $9
+          - generic [ref=e113]: per month
+          - list [ref=e114]:
+            - listitem [ref=e115]: ✓ Unlimited applications
+            - listitem [ref=e116]: ✓ 5 resume uploads
+            - listitem [ref=e117]: ✓ All 7 portals
+            - listitem [ref=e118]: ✓ Application tracking
+            - listitem [ref=e119]: ✓ AI resume tailoring
+            - listitem [ref=e120]: ✓ CLI + SDK access
+          - button "Start free trial →" [ref=e121] [cursor=pointer]
+        - generic [ref=e122]:
+          - generic [ref=e123]: Scale
+          - generic [ref=e124]: $29
+          - generic [ref=e125]: per month
+          - list [ref=e126]:
+            - listitem [ref=e127]: ✓ Unlimited applications
+            - listitem [ref=e128]: ✓ Unlimited resumes
+            - listitem [ref=e129]: ✓ All 7 portals + custom
+            - listitem [ref=e130]: ✓ Advanced analytics
+            - listitem [ref=e131]: ✓ AI resume tailoring
+            - listitem [ref=e132]: ✓ Priority support
+          - button "Contact us" [ref=e133] [cursor=pointer]
+    - generic [ref=e134]:
+      - generic [ref=e135]: Ready to automate your job search?
+      - paragraph [ref=e136]: Create a free account and start applying in under 5 minutes.
+      - button "Create free account →" [ref=e137] [cursor=pointer]
+    - generic [ref=e138]:
+      - generic [ref=e139]: SLAVE
+      - paragraph [ref=e140]: Autonomous job application agent · Built for developers
+      - paragraph [ref=e141]: © 2026 SLAVE. All rights reserved.
+  - generic [ref=e143]:
+    - generic [ref=e144]:
+      - generic [ref=e145]: SLAVE
+      - generic [ref=e146]: Autonomous Job Agent
+    - generic [ref=e147]:
+      - button "Sign in" [ref=e148] [cursor=pointer]
+      - button "Sign up" [ref=e149] [cursor=pointer]
+    - generic [ref=e150]:
+      - generic [ref=e151]:
+        - generic [ref=e152]: Email
+        - textbox "you@email.com" [ref=e153]
+      - generic [ref=e154]:
+        - generic [ref=e155]: Password
+        - textbox "••••••••" [ref=e156]
+      - button "Sign in" [ref=e157] [cursor=pointer]
+      - paragraph [ref=e158]:
+        - text: No account?
+        - link "Sign up free" [ref=e159] [cursor=pointer]:
+          - /url: "#"

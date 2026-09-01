@@ -1,0 +1,289 @@
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - link "Back to jobs" [ref=e5] [cursor=pointer]:
+          - /url: https://job-boards.greenhouse.io/atomicwork
+          - img [ref=e6]
+          - text: Back to jobs
+        - generic [ref=e9]:
+          - generic [ref=e10]:
+            - heading "AI Engineer - Enterprise Search" [level=1] [ref=e11]
+            - generic [ref=e12]:
+              - img [ref=e13]
+              - generic [ref=e15]: Bengaluru, India
+          - button "Apply" [ref=e16] [cursor=pointer]
+        - generic [ref=e18]:
+          - heading "AI Engineer - Enterprise Search" [level=1] [ref=e19]
+          - heading "Overview" [level=3] [ref=e20]
+          - paragraph [ref=e21]: We are looking for an experienced Enterprise Search Lead to build and optimize our multi-tenant enterprise search solution. This role focuses on creating scalable systems that integrate seamlessly with customer environments, leveraging cutting-edge AI and ML technologies. You will design and manage the enterprise knowledge graph, implement personalized search experiences, and drive AI- powered innovations to enhance search relevance and ITSM workflows.
+          - heading "What You Will Do:" [level=3] [ref=e22]
+          - list [ref=e23]:
+            - listitem [ref=e24]: Build and structure our enterprise knowledge graph to organize content, people, and activity into meaningful relationships for better search relevance.
+            - listitem [ref=e25]: Develop and refine personalized ranking models that adapt to user behavior and improve search results over time.
+            - listitem [ref=e26]: Design ways to adapt AI language models to each customerʼs data for enhanced accuracy and context.
+            - listitem [ref=e27]: Explore innovative methods to combine LLMs with search engines for answering complex queries
+            - listitem [ref=e28]: Write clean, robust, and maintainable code that integrates smoothly with multi-tenant systems.
+            - listitem [ref=e29]: Collaborate with cross-functional teams to align search capabilities with ITSM workflows.
+            - listitem [ref=e30]:
+              - generic [ref=e31]: Mentor junior engineers or learn from experienced ones to grow as a technical leader.
+          - generic [ref=e32]:
+            - heading "What You Should Have" [level=3] [ref=e33]
+            - list [ref=e35]:
+              - listitem [ref=e36]: 3-5 years of experience working on enterprise search products with AI/ML integration.
+              - listitem [ref=e37]: Expertise in multi-tenant systems and securely integrating with external customer systems.
+              - listitem [ref=e38]: Hands-on experience with tools like Elasticsearch, Solr, or similar search platforms.
+              - listitem [ref=e39]: Strong coding skills in Python, Java, or equivalent languages.
+              - listitem [ref=e40]: A passion for solving complex problems with AI and delivering intuitive user experiences.
+          - paragraph [ref=e41]:
+            - emphasis [ref=e42]:
+              - strong [ref=e43]: "Important notice for candidates:"
+          - paragraph [ref=e44]:
+            - emphasis [ref=e45]: Job scams are on the rise. Please keep these guidelines in mind when applying for any open roles at Atomicwork.
+          - list [ref=e46]:
+            - listitem [ref=e47]:
+              - emphasis [ref=e48]: Only apply through official Atomicwork channels. We do not use third-party agencies or individuals who ask for payments in exchange for interviews or offer letters.
+            - listitem [ref=e49]:
+              - emphasis [ref=e50]: Always double-check the emails you receive. Make sure all communication is being done through official Atomicwork email addresses. (@atomicwork)
+            - listitem [ref=e51]:
+              - emphasis [ref=e52]: Atomicwork will never ask for payment or personal financial information during the hiring process. If anyone asks you for money or financial details claiming to represent Atomicwork, please treat it as a scam and report it immediately.
+          - paragraph [ref=e53]:
+            - emphasis [ref=e54]: By submitting your application, you confirm that all information provided by you is accurate and complete to the best of your knowledge. Any false or misleading information may result in disqualification from the hiring process or withdrawal of an offer. Your personal data will be processed in accordance with Atomicwork’s privacy and recruitment policies.
+        - generic [ref=e55]:
+          - img [ref=e56]
+          - generic [ref=e58]:
+            - paragraph [ref=e59]: Create a Job Alert
+            - paragraph [ref=e60]: Interested in building your career at Atomicwork Inc? Get future opportunities sent straight to your email.
+            - link "Create alert" [ref=e61] [cursor=pointer]:
+              - /url: https://my.greenhouse.io/users/sign_in?job_board=atomicwork&source=job_alert_post
+      - separator [ref=e62]
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - generic [ref=e65]:
+            - heading "Apply for this job" [level=2] [ref=e67]
+            - generic [ref=e68]:
+              - paragraph [ref=e70]: "*"
+              - paragraph [ref=e71]: indicates a required field
+          - button "Quick Apply with MyGreenhouse" [ref=e74] [cursor=pointer]
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - generic [ref=e79]:
+              - generic [ref=e80]: First Name*
+              - textbox "First Name" [ref=e81]
+            - generic [ref=e84]:
+              - generic [ref=e85]: Last Name*
+              - textbox "Last Name" [ref=e86]
+            - generic [ref=e89]:
+              - generic [ref=e90]: Email*
+              - textbox "Email" [ref=e91]
+            - group "Phone" [ref=e93]:
+              - generic [ref=e94]: Phone
+              - generic [ref=e97]:
+                - generic [ref=e98]: Country
+                - generic [ref=e99]:
+                  - log [ref=e101]
+                  - generic [ref=e103]:
+                    - combobox "Country" [ref=e106]
+                    - button "Toggle flyout" [ref=e108] [cursor=pointer]:
+                      - img [ref=e109]
+              - generic [ref=e113]:
+                - generic [ref=e114]: Phone
+                - textbox "Phone" [ref=e116]
+            - group "Resume/CV*" [ref=e118]:
+              - generic [ref=e119]: Resume/CV*
+              - generic [ref=e121]:
+                - generic [ref=e123]:
+                  - button "Attach" [ref=e124] [cursor=pointer]
+                  - generic [ref=e125]: Attach
+                  - button "Attach" [ref=e126]
+                - button "Dropbox" [ref=e128] [cursor=pointer]
+                - button "Google Drive" [ref=e130] [cursor=pointer]
+                - generic [ref=e132]:
+                  - button "Enter manually" [ref=e133] [cursor=pointer]
+                  - generic [ref=e134]: Enter manually
+                - paragraph [ref=e135]: "Accepted file types: pdf, doc, docx, txt, rtf"
+          - generic [ref=e136]:
+            - generic [ref=e137]:
+              - separator [ref=e138]
+              - paragraph [ref=e140]: Education
+              - generic [ref=e142]:
+                - generic [ref=e143]: School
+                - generic [ref=e144]:
+                  - log [ref=e146]
+                  - generic [ref=e148]:
+                    - generic [ref=e149]:
+                      - generic [ref=e150]: Select...
+                      - combobox "School" [ref=e152]
+                    - button "Toggle flyout" [ref=e154] [cursor=pointer]:
+                      - img [ref=e155]
+              - generic [ref=e158]:
+                - generic [ref=e159]: Degree
+                - generic [ref=e160]:
+                  - log [ref=e162]
+                  - generic [ref=e164]:
+                    - generic [ref=e165]:
+                      - generic [ref=e166]: Select...
+                      - combobox "Degree" [ref=e168]
+                    - button "Toggle flyout" [ref=e170] [cursor=pointer]:
+                      - img [ref=e171]
+            - button "Add another" [ref=e173] [cursor=pointer]
+          - generic [ref=e174]:
+            - separator [ref=e175]
+            - generic [ref=e178]:
+              - generic [ref=e179]: How many years of relevant experience do you have in AI Engineering?
+              - generic [ref=e180]:
+                - log [ref=e182]: 1+, 1 of 5.5 results available.Use Up and Down to choose options, press Enter to select the currently focused option, press Escape to exit the menu, press Tab to select the option and exit the menu.
+                - generic [ref=e184]:
+                  - generic [ref=e185]:
+                    - generic [ref=e186]: Select...
+                    - combobox "How many years of relevant experience do you have in AI Engineering?" [expanded] [active] [ref=e188]
+                  - button "Toggle flyout" [ref=e190] [cursor=pointer]:
+                    - img [ref=e191]
+                - listbox [ref=e387]:
+                  - option "1+" [ref=e388]
+                  - option "2+" [ref=e389]
+                  - option "3+" [ref=e390]
+                  - option "4+" [ref=e391]
+                  - option "5+" [ref=e392]
+            - generic [ref=e195]:
+              - generic [ref=e196]: Do you have experience working in SaaS/ITSM domain?*
+              - generic [ref=e197]:
+                - log [ref=e199]
+                - generic [ref=e201]:
+                  - generic [ref=e202]:
+                    - generic [ref=e203]: Select...
+                    - combobox "Do you have experience working in SaaS/ITSM domain?" [ref=e205]
+                  - button "Toggle flyout" [ref=e207] [cursor=pointer]:
+                    - img [ref=e208]
+                - textbox
+            - generic [ref=e212]:
+              - generic [ref=e213]: Do you have experience working Java?*
+              - generic [ref=e214]:
+                - log [ref=e216]
+                - generic [ref=e218]:
+                  - generic [ref=e219]:
+                    - generic [ref=e220]: Select...
+                    - combobox "Do you have experience working Java?" [ref=e222]
+                  - button "Toggle flyout" [ref=e224] [cursor=pointer]:
+                    - img [ref=e225]
+                - textbox
+            - generic [ref=e229]:
+              - generic [ref=e230]: What attracts you to working at Atomicwork specifically?*
+              - textbox "What attracts you to working at Atomicwork specifically?" [ref=e231]
+            - generic [ref=e234]:
+              - generic [ref=e235]: What is your current notice period?
+              - textbox "What is your current notice period?" [ref=e236]
+            - generic [ref=e239]:
+              - generic [ref=e240]: LinkedIn Profile
+              - textbox "LinkedIn Profile" [ref=e241]
+          - generic [ref=e242]:
+            - separator [ref=e243]
+            - generic [ref=e244]:
+              - heading "Voluntary Self-Identification" [level=2] [ref=e245]
+              - paragraph [ref=e246]: For government reporting purposes, we ask candidates to respond to the below self-identification survey. Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring process or thereafter. Any information that you do provide will be recorded and maintained in a confidential file.
+              - paragraph [ref=e247]: As set forth in Atomicwork Inc’s Equal Employment Opportunity policy, we do not discriminate on the basis of any protected group status under any applicable law.
+            - generic [ref=e250]:
+              - generic [ref=e251]: Gender
+              - generic [ref=e252]:
+                - log [ref=e254]
+                - generic [ref=e256]:
+                  - generic [ref=e257]:
+                    - generic [ref=e258]: Select...
+                    - combobox "Gender" [ref=e260]
+                  - button "Toggle flyout" [ref=e262] [cursor=pointer]:
+                    - img [ref=e263]
+            - generic [ref=e265]:
+              - generic [ref=e267]:
+                - generic [ref=e268]: Are you Hispanic/Latino?
+                - generic [ref=e269]:
+                  - log [ref=e271]
+                  - generic [ref=e273]:
+                    - generic [ref=e274]:
+                      - generic [ref=e275]: Select...
+                      - combobox "Are you Hispanic/Latino?" [ref=e277]
+                    - button "Toggle flyout" [ref=e279] [cursor=pointer]:
+                      - img [ref=e280]
+              - link "Race & Ethnicity Definitions" [ref=e282] [cursor=pointer]:
+                - /url: https://job-boards.cdn.greenhouse.io/docs/2023/RaceEthnicityDefinitions.pdf
+            - generic [ref=e283]:
+              - paragraph [ref=e284]: "If you believe you belong to any of the categories of protected veterans listed below, please indicate by making the appropriate selection. As a government contractor subject to the Vietnam Era Veterans Readjustment Assistance Act (VEVRAA), we request this information in order to measure the effectiveness of the outreach and positive recruitment efforts we undertake pursuant to VEVRAA. Classification of protected categories is as follows:"
+              - paragraph [ref=e285]: "A \"disabled veteran\" is one of the following: a veteran of the U.S. military, ground, naval or air service who is entitled to compensation (or who but for the receipt of military retired pay would be entitled to compensation) under laws administered by the Secretary of Veterans Affairs; or a person who was discharged or released from active duty because of a service-connected disability."
+              - paragraph [ref=e286]: A "recently separated veteran" means any veteran during the three-year period beginning on the date of such veteran's discharge or release from active duty in the U.S. military, ground, naval, or air service.
+              - paragraph [ref=e287]: An "active duty wartime or campaign badge veteran" means a veteran who served on active duty in the U.S. military, ground, naval or air service during a war, or in a campaign or expedition for which a campaign badge has been authorized under the laws administered by the Department of Defense.
+              - paragraph [ref=e288]: An "Armed forces service medal veteran" means a veteran who, while serving on active duty in the U.S. military, ground, naval or air service, participated in a United States military operation for which an Armed Forces service medal was awarded pursuant to Executive Order 12985.
+            - generic [ref=e291]:
+              - generic [ref=e292]: Veteran Status
+              - generic [ref=e293]:
+                - log [ref=e295]
+                - generic [ref=e297]:
+                  - generic [ref=e298]:
+                    - generic [ref=e299]: Select...
+                    - combobox "Veteran Status" [ref=e301]
+                  - button "Toggle flyout" [ref=e303] [cursor=pointer]:
+                    - img [ref=e304]
+            - separator [ref=e306]
+            - generic [ref=e307]:
+              - heading "Voluntary Self-Identification of Disability" [level=2] [ref=e308]
+              - generic [ref=e309]:
+                - generic [ref=e310]:
+                  - generic [ref=e311]: Form CC-305
+                  - generic [ref=e312]: Page 1 of 1
+                - generic [ref=e313]:
+                  - generic [ref=e314]: OMB Control Number 1250-0005
+                  - generic [ref=e315]: Expires 04/30/2026
+              - strong [ref=e316]: Why are you being asked to complete this form?
+              - paragraph [ref=e317]: We are a federal contractor or subcontractor. The law requires us to provide equal employment opportunity to qualified people with disabilities. We have a goal of having at least 7% of our workers as people with disabilities. The law says we must measure our progress towards this goal. To do this, we must ask applicants and employees if they have a disability or have ever had one. People can become disabled, so we need to ask this question at least every five years.
+              - paragraph [ref=e318]:
+                - text: Completing this form is voluntary, and we hope that you will choose to do so. Your answer is confidential. No one who makes hiring decisions will see it. Your decision to complete the form and your answer will not harm you in any way. If you want to learn more about the law or this form, visit the U.S. Department of Labor’s Office of Federal Contract Compliance Programs (OFCCP) website at
+                - link "www.dol.gov/ofccp" [ref=e319] [cursor=pointer]:
+                  - /url: https://www.dol.gov/ofccp
+                - text: .
+              - strong [ref=e320]: How do you know if you have a disability?
+              - paragraph [ref=e321]:
+                - text: A disability is a condition that substantially limits one or more of your “major life activities.” If you have or have ever had such a condition, you are a person with a disability.
+                - strong [ref=e322]: "Disabilities include, but are not limited to:"
+              - list [ref=e323]:
+                - listitem [ref=e324]: Alcohol or other substance use disorder (not currently using drugs illegally)
+                - listitem [ref=e325]: Autoimmune disorder, for example, lupus, fibromyalgia, rheumatoid arthritis, HIV/AIDS
+                - listitem [ref=e326]: Blind or low vision
+                - listitem [ref=e327]: Cancer (past or present)
+                - listitem [ref=e328]: Cardiovascular or heart disease
+                - listitem [ref=e329]: Celiac disease
+                - listitem [ref=e330]: Cerebral palsy
+                - listitem [ref=e331]: Deaf or serious difficulty hearing
+                - listitem [ref=e332]: Diabetes
+                - listitem [ref=e333]: Disfigurement, for example, disfigurement caused by burns, wounds, accidents, or congenital disorders
+                - listitem [ref=e334]: Epilepsy or other seizure disorder
+                - listitem [ref=e335]: Gastrointestinal disorders, for example, Crohn's Disease, irritable bowel syndrome
+                - listitem [ref=e336]: Intellectual or developmental disability
+                - listitem [ref=e337]: Mental health conditions, for example, depression, bipolar disorder, anxiety disorder, schizophrenia, PTSD
+                - listitem [ref=e338]: Missing limbs or partially missing limbs
+                - listitem [ref=e339]: Mobility impairment, benefiting from the use of a wheelchair, scooter, walker, leg brace(s) and/or other supports
+                - listitem [ref=e340]: Nervous system condition, for example, migraine headaches, Parkinson’s disease, multiple sclerosis (MS)
+                - listitem [ref=e341]: Neurodivergence, for example, attention-deficit/hyperactivity disorder (ADHD), autism spectrum disorder, dyslexia, dyspraxia, other learning disabilities
+                - listitem [ref=e342]: Partial or complete paralysis (any cause)
+                - listitem [ref=e343]: Pulmonary or respiratory conditions, for example, tuberculosis, asthma, emphysema
+                - listitem [ref=e344]: Short stature (dwarfism)
+                - listitem [ref=e345]: Traumatic brain injury
+            - generic [ref=e348]:
+              - generic [ref=e349]: Disability Status
+              - generic [ref=e350]:
+                - log [ref=e352]
+                - generic [ref=e354]:
+                  - generic [ref=e355]:
+                    - generic [ref=e356]: Select...
+                    - combobox "Disability Status" [ref=e358]
+                  - button "Toggle flyout" [ref=e360] [cursor=pointer]:
+                    - img [ref=e361]
+            - paragraph [ref=e364]: "PUBLIC BURDEN STATEMENT: According to the Paperwork Reduction Act of 1995 no persons are required to respond to a collection of information unless such collection displays a valid OMB control number. This survey should take about 5 minutes to complete."
+          - button "Submit application" [ref=e366] [cursor=pointer]
+  - contentinfo [ref=e367]:
+    - generic [ref=e368]:
+      - paragraph [ref=e369]: Powered by
+      - link "Greenhouse logo" [ref=e370] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e371]
+  - iframe [ref=e385]:
+    - generic [ref=f28e6]:
+      - text: protected by
+      - strong [ref=f28e7]: reCAPTCHA

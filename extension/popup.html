@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<title>SLAVE</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+body{
+  font-family:-apple-system,BlinkMacSystemFont,'Inter','Segoe UI',sans-serif;
+  background:#F8FAFC;color:#0F172A;font-size:13px;
+  width:380px;line-height:1.5;
+}
+
+/* ── Top bar ── */
+.topbar{
+  display:flex;align-items:center;gap:10px;
+  padding:11px 16px;
+  background:#1E293B;
+  border-bottom:1px solid #334155;
+}
+.topbar-logo{
+  width:26px;height:26px;border-radius:6px;flex-shrink:0;
+  background:#22C55E;
+  display:flex;align-items:center;justify-content:center;
+  font-size:13px;font-weight:800;color:#fff;letter-spacing:-.5px;
+}
+.topbar-title{font-size:13px;font-weight:700;color:#F1F5F9}
+.topbar-sub{font-size:10px;color:#94A3B8;margin-left:2px}
+.topbar-right{margin-left:auto;display:flex;align-items:center;gap:8px}
+.agent-badge{
+  display:flex;align-items:center;gap:5px;
+  padding:3px 8px;border-radius:99px;font-size:10px;font-weight:600;
+  background:rgba(34,197,94,.12);color:#22C55E;border:1px solid rgba(34,197,94,.2);
+}
+.agent-badge.idle{background:rgba(148,163,184,.1);color:#94A3B8;border-color:rgba(148,163,184,.2)}
+.agent-dot{width:5px;height:5px;border-radius:50%;background:currentColor}
+.agent-dot.pulse{animation:pulse .9s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+
+/* ── Scroll body ── */
+.scroll-body{max-height:560px;overflow-y:auto;padding:14px 14px 16px}
+
+/* ── Profile card ── */
+.profile-card{
+  background:#fff;border:1px solid #E2E8F0;border-radius:10px;
+  padding:14px;margin-bottom:10px;
+  display:flex;gap:12px;align-items:flex-start;
+}
+.avatar{
+  width:44px;height:44px;border-radius:50%;flex-shrink:0;
+  background:linear-gradient(135deg,#1E293B,#334155);
+  display:flex;align-items:center;justify-content:center;
+  color:#F1F5F9;font-size:15px;font-weight:700;
+  overflow:hidden;
+}
+.avatar img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.profile-info{flex:1;min-width:0}
+.profile-name{font-size:14px;font-weight:700;color:#0F172A;margin-bottom:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.profile-role{font-size:11px;color:#64748B;margin-bottom:5px}
+.profile-chips{display:flex;gap:4px;flex-wrap:wrap}
+.chip{
+  padding:1px 7px;border-radius:99px;font-size:10px;font-weight:600;
+  background:#F1F5F9;color:#475569;border:1px solid #E2E8F0;
+}
+.chip.green{background:rgba(34,197,94,.1);color:#16A34A;border-color:rgba(34,197,94,.2)}
+
+/* ── Stats ── */
+.stats-row{display:flex;gap:8px;margin-bottom:10px}
+.stat-box{
+  flex:1;background:#fff;border:1px solid #E2E8F0;border-radius:9px;
+  padding:10px 8px;text-align:center;
+}
+.stat-num{font-size:20px;font-weight:800;color:#0F172A;line-height:1.1}
+.stat-lbl{font-size:9.5px;color:#94A3B8;margin-top:2px;text-transform:uppercase;letter-spacing:.06em}
+.stat-box.active .stat-num{color:#22C55E}
+
+/* ── Primary button ── */
+.btn-primary{
+  width:100%;padding:11px 16px;border-radius:9px;font-size:13px;font-weight:700;
+  background:#22C55E;color:#fff;border:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;gap:7px;
+  transition:background .15s,transform .1s;letter-spacing:.01em;
+  margin-bottom:8px;
+}
+.btn-primary:hover{background:#16A34A}
+.btn-primary:active{transform:scale(.98)}
+.btn-primary:disabled{opacity:.5;cursor:not-allowed}
+
+/* ── Fill result ── */
+.fill-result{
+  display:none;margin-bottom:8px;font-size:12px;font-weight:600;text-align:center;
+  padding:7px 12px;border-radius:8px;
+}
+.fill-ok{background:rgba(34,197,94,.08);color:#16A34A;border:1px solid rgba(34,197,94,.2)}
+.fill-warn{background:rgba(251,191,36,.08);color:#B45309;border:1px solid rgba(251,191,36,.2)}
+.fill-err{background:rgba(220,38,38,.08);color:#DC2626;border:1px solid rgba(220,38,38,.2)}
+
+/* ── Grid of action buttons ── */
+.action-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:10px}
+.btn-action{
+  padding:10px 10px;border-radius:8px;font-size:11.5px;font-weight:600;
+  background:#fff;color:#1E293B;border:1px solid #E2E8F0;
+  cursor:pointer;transition:all .15s;
+  display:flex;align-items:center;gap:7px;
+}
+.btn-action:hover{background:#F1F5F9;border-color:#CBD5E1}
+.btn-action:active{transform:scale(.97)}
+.btn-action:disabled{opacity:.5;cursor:not-allowed}
+.btn-action .icon{font-size:14px;flex-shrink:0}
+.btn-action .label{font-size:11px;line-height:1.3}
+.btn-action .sub{font-size:9.5px;color:#94A3B8}
+
+/* ── Section label ── */
+.section-label{
+  font-size:10px;font-weight:700;color:#94A3B8;text-transform:uppercase;
+  letter-spacing:.07em;margin:8px 0 6px;padding-left:1px;
+}
+
+/* ── Recent applications ── */
+.app-item{
+  display:flex;align-items:center;gap:9px;
+  padding:8px 10px;background:#fff;border-radius:7px;margin-bottom:5px;
+  border:1px solid #E2E8F0;transition:background .1s;
+}
+.app-item:last-child{margin-bottom:0}
+.app-item:hover{background:#F8FAFC}
+.status-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
+.s-applied{background:#22C55E}
+.s-skipped{background:#F59E0B}
+.s-failed{background:#EF4444}
+.s-error{background:#8B5CF6}
+.app-info{flex:1;min-width:0}
+.app-role{font-size:11.5px;font-weight:600;color:#0F172A;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.app-co{font-size:10.5px;color:#94A3B8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.app-score{font-size:10px;font-weight:700;color:#22C55E;flex-shrink:0}
+
+/* ── Setup screen ── */
+.setup-card{background:#fff;border:1px solid #E2E8F0;border-radius:10px;padding:16px;margin-bottom:10px}
+.setup-title{font-size:14px;font-weight:700;color:#0F172A;margin-bottom:4px}
+.setup-sub{font-size:11px;color:#64748B;margin-bottom:14px}
+.field{margin-bottom:10px}
+.field label{display:block;font-size:10.5px;font-weight:600;color:#64748B;text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
+.field input{
+  width:100%;background:#F8FAFC;border:1.5px solid #E2E8F0;
+  border-radius:8px;padding:9px 11px;color:#0F172A;font-size:12.5px;
+  outline:none;transition:border-color .15s;
+}
+.field input:focus{border-color:#22C55E;background:#fff}
+.field input::placeholder{color:#CBD5E1}
+
+.err{
+  display:none;margin-top:8px;padding:8px 11px;
+  background:rgba(220,38,38,.06);border:1px solid rgba(220,38,38,.2);
+  border-radius:7px;font-size:11px;color:#DC2626;
+}
+
+.hint{font-size:10.5px;color:#94A3B8;text-align:center;margin-top:10px;line-height:1.7}
+.hint strong{color:#64748B}
+
+/* ── Setup connect button ── */
+.btn-connect{
+  width:100%;padding:11px;border-radius:9px;font-size:13px;font-weight:700;
+  background:#1E293B;color:#fff;border:none;cursor:pointer;
+  transition:background .15s;margin-top:2px;
+}
+.btn-connect:hover{background:#0F172A}
+.btn-connect:disabled{opacity:.5;cursor:not-allowed}
+
+/* ── Footer strip ── */
+.footer{
+  padding:8px 14px;border-top:1px solid #E2E8F0;background:#fff;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.footer-email{font-size:10px;color:#94A3B8;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:200px}
+.footer-links{display:flex;gap:10px;flex-shrink:0}
+.footer-link{font-size:10.5px;color:#64748B;cursor:pointer;background:none;border:none;padding:0;font-family:inherit;font-weight:500}
+.footer-link:hover{color:#22C55E}
+
+/* ── Divider ── */
+.divider{border:none;border-top:1px solid #F1F5F9;margin:6px 0}
+
+/* ── Loading skeleton ── */
+.skeleton{background:linear-gradient(90deg,#F1F5F9 25%,#E2E8F0 50%,#F1F5F9 75%);background-size:200% 100%;animation:shimmer 1.2s infinite;border-radius:4px;height:12px}
+@keyframes shimmer{0%{background-position:200%}100%{background-position:-200%}}
+</style>
+</head>
+<body>
+
+<!-- Top bar (always visible) -->
+<div class="topbar">
+  <div class="topbar-logo">S</div>
+  <div>
+    <div class="topbar-title">SLAVE</div>
+    <div class="topbar-sub">Job Application Agent</div>
+  </div>
+  <div class="topbar-right">
+    <div class="agent-badge idle" id="agent-badge">
+      <div class="agent-dot" id="agent-dot"></div>
+      <span id="agent-status-text">Idle</span>
+    </div>
+  </div>
+</div>
+
+<!-- Setup screen -->
+<div id="screen-setup" style="display:none">
+  <div class="scroll-body">
+    <div class="setup-card">
+      <div class="setup-title">Connect to SLAVE</div>
+      <div class="setup-sub">Enter your server URL and API key to get started</div>
+      <div class="field">
+        <label>Server URL</label>
+        <input type="url" id="inp-url" placeholder="http://localhost:8765"/>
+      </div>
+      <div class="field">
+        <label>API Key</label>
+        <input type="password" id="inp-key" placeholder="jbr_xxxxx"/>
+      </div>
+      <button class="btn-connect" id="btn-connect">Connect</button>
+      <div class="err" id="err-msg"></div>
+    </div>
+    <p class="hint">Find your API key in the SLAVE dashboard<br><strong>Settings → Developer → API Key</strong></p>
+  </div>
+</div>
+
+<!-- Main screen -->
+<div id="screen-main" style="display:none">
+  <div class="scroll-body">
+
+    <!-- Profile -->
+    <div class="profile-card">
+      <div class="avatar" id="pc-avatar">J</div>
+      <div class="profile-info">
+        <div class="profile-name" id="pc-name">Loading…</div>
+        <div class="profile-role" id="pc-role"></div>
+        <div class="profile-chips" id="pc-chips"></div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="stats-row" id="stats-row">
+      <div class="stat-box">
+        <div class="stat-num" id="stat-applied">—</div>
+        <div class="stat-lbl">Applied</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" id="stat-today">—</div>
+        <div class="stat-lbl">Today</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" id="stat-rate">—</div>
+        <div class="stat-lbl">Success %</div>
+      </div>
+    </div>
+
+    <!-- Primary: Fill This Page -->
+    <button class="btn-primary" id="btn-fill">
+      <span>⚡</span><span>Auto-Fill This Page</span>
+    </button>
+    <div class="fill-result" id="fill-result"></div>
+
+    <!-- Action grid -->
+    <div class="action-grid">
+      <button class="btn-action" id="btn-resume">
+        <span class="icon">📄</span>
+        <div>
+          <div class="label">Tailored Resume</div>
+          <div class="sub">Matches this JD</div>
+        </div>
+      </button>
+      <button class="btn-action" id="btn-cover">
+        <span class="icon">✍️</span>
+        <div>
+          <div class="label">Cover Letter</div>
+          <div class="sub">Copy to clipboard</div>
+        </div>
+      </button>
+      <button class="btn-action" id="btn-refresh">
+        <span class="icon">↺</span>
+        <div>
+          <div class="label">Refresh Profile</div>
+          <div class="sub">Reload from server</div>
+        </div>
+      </button>
+      <button class="btn-action" id="btn-open-slave">
+        <span class="icon">🚀</span>
+        <div>
+          <div class="label">Open SLAVE</div>
+          <div class="sub">Dashboard</div>
+        </div>
+      </button>
+    </div>
+
+    <!-- Recent applications -->
+    <div id="recent-section" style="display:none">
+      <div class="section-label">Recent Applications</div>
+      <div id="recent-apps"></div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <span class="footer-email" id="pc-email"></span>
+    <div class="footer-links">
+      <button class="footer-link" id="btn-change">Change Server</button>
+    </div>
+  </div>
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>

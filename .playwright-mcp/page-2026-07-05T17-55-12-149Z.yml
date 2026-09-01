@@ -1,0 +1,81 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - text: SL
+      - generic [ref=e4]: A
+      - text: VE
+      - generic [ref=e5]: BETA
+    - generic [ref=e6]: Discover
+    - generic [ref=e7] [cursor=pointer]: 📊 Dashboard
+    - generic [ref=e8] [cursor=pointer]: 💼 Jobs
+    - generic [ref=e9] [cursor=pointer]: 📋 Applications
+    - generic [ref=e10] [cursor=pointer]: ▶ Agent Runs
+    - generic [ref=e11]: Workspace
+    - generic [ref=e12] [cursor=pointer]: 📄 Resumes
+    - generic [ref=e13] [cursor=pointer]: 🔗 Portals
+    - generic [ref=e14] [cursor=pointer]: 👤 Profile
+    - generic [ref=e15] [cursor=pointer]: 📝 CV Builder
+    - generic [ref=e16]:
+      - generic [ref=e17]: JC
+      - generic [ref=e18]: jaichandra@example.com
+  - generic [ref=e19]:
+    - generic [ref=e20]:
+      - generic [ref=e21]: Dashboard
+      - generic [ref=e22]:
+        - generic [ref=e23]: Idle
+        - button "▶ Run Agent" [ref=e24] [cursor=pointer]
+    - generic [ref=e25]:
+      - generic [ref=e26]:
+        - generic [ref=e27]:
+          - generic [ref=e28]: Applied
+          - generic [ref=e29]: "247"
+          - generic [ref=e30]: +18 this week
+        - generic [ref=e31]:
+          - generic [ref=e32]: Companies
+          - generic [ref=e33]: "83"
+          - generic [ref=e34]: across 5 portals
+        - generic [ref=e35]:
+          - generic [ref=e36]: Success Rate
+          - generic [ref=e37]: 76%
+          - generic [ref=e38]: above avg
+        - generic [ref=e39]:
+          - generic [ref=e40]: Interviews
+          - generic [ref=e41]: "12"
+          - generic [ref=e42]: 3 this week
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - generic [ref=e45]: Applications this week
+          - generic [ref=e46]:
+            - generic [ref=e47]: Applied
+            - generic [ref=e49]: Accepted
+        - generic [ref=e52]:
+          - generic [ref=e53]: Mon
+          - generic [ref=e54]: Tue
+          - generic [ref=e55]: Wed
+          - generic [ref=e56]: Thu
+          - generic [ref=e57]: Fri
+          - generic [ref=e58]: Sat
+          - generic [ref=e59]: Sun
+      - generic [ref=e60]:
+        - generic [ref=e61]: Recent Applications
+        - generic [ref=e62]:
+          - generic [ref=e63]: SA
+          - generic [ref=e64]:
+            - generic [ref=e65]: Sarvam AI
+            - generic [ref=e66]: AI Engineer · Bangalore
+          - generic [ref=e67]: 94%
+          - generic [ref=e68]: Applied ✓
+        - generic [ref=e69]:
+          - generic [ref=e70]: RA
+          - generic [ref=e71]:
+            - generic [ref=e72]: Razorpay
+            - generic [ref=e73]: Backend SDE II · Bangalore
+          - generic [ref=e74]: 92%
+          - generic [ref=e75]: Applied ✓
+        - generic [ref=e76]:
+          - generic [ref=e77]: GL
+          - generic [ref=e78]:
+            - generic [ref=e79]: GitLab
+            - generic [ref=e80]: Backend Engineer · Remote
+          - generic [ref=e81]: 90%
+          - generic [ref=e82]: Interview →

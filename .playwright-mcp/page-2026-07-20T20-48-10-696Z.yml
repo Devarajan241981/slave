@@ -1,0 +1,497 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - link "GitLab Logo" [ref=e5] [cursor=pointer]:
+        - /url: https://boards.greenhouse.io/gitlab
+        - img "GitLab Logo" [ref=e6]
+      - heading "Current openings at GitLab" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - generic [ref=e12]:
+            - generic [ref=e13]: Search
+            - textbox "Search" [ref=e14]
+          - generic [ref=e16]:
+            - generic [ref=e17]: Department
+            - generic [ref=e18]:
+              - log [ref=e20]
+              - generic [ref=e22]:
+                - generic [ref=e23]:
+                  - generic [ref=e24]: Select...
+                  - combobox "Department" [ref=e26]
+                - button "Toggle flyout" [ref=e28] [cursor=pointer]:
+                  - img [ref=e29]
+        - generic [ref=e31]:
+          - heading "164 jobs" [level=2] [ref=e32]
+          - generic [ref=e33]:
+            - generic [ref=e34]:
+              - paragraph [ref=e36]: Engineering
+              - heading "AI Engineering" [level=3] [ref=e37]
+              - table [ref=e39]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e40]:
+                      - paragraph [ref=e41]: Job
+                - rowgroup [ref=e42]:
+                  - 'row "Backend Engineer (Ruby), AI Engineering: Agent Observability Remote, Canada" [ref=e43]':
+                    - 'cell "Backend Engineer (Ruby), AI Engineering: Agent Observability Remote, Canada" [ref=e44]':
+                      - 'link "Backend Engineer (Ruby), AI Engineering: Agent Observability Remote, Canada" [ref=e45] [cursor=pointer]':
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8620720002
+                        - paragraph [ref=e46]: "Backend Engineer (Ruby), AI Engineering: Agent Observability"
+                        - paragraph [ref=e47]: Remote, Canada
+                  - 'row "Engineering Manager, AI Engineering: Chat Remote, Americas; Remote, Canada; Remote, United Kingdom" [ref=e48]':
+                    - 'cell "Engineering Manager, AI Engineering: Chat Remote, Americas; Remote, Canada; Remote, United Kingdom" [ref=e49]':
+                      - 'link "Engineering Manager, AI Engineering: Chat Remote, Americas; Remote, Canada; Remote, United Kingdom" [ref=e50] [cursor=pointer]':
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8603824002
+                        - paragraph [ref=e51]: "Engineering Manager, AI Engineering: Chat"
+                        - paragraph [ref=e52]: Remote, Americas; Remote, Canada; Remote, United Kingdom
+                  - 'row "Senior Backend Engineer, AI Engineering: AI Coding Remote, United Kingdom" [ref=e53]':
+                    - 'cell "Senior Backend Engineer, AI Engineering: AI Coding Remote, United Kingdom" [ref=e54]':
+                      - 'link "Senior Backend Engineer, AI Engineering: AI Coding Remote, United Kingdom" [ref=e55] [cursor=pointer]':
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8621620002
+                        - paragraph [ref=e56]: "Senior Backend Engineer, AI Engineering: AI Coding"
+                        - paragraph [ref=e57]: Remote, United Kingdom
+                  - 'row "Senior Backend Engineer (Ruby), AI Engineering: Duo Agent Platform Tools Remote, Canada; Remote, United Kingdom" [ref=e58]':
+                    - 'cell "Senior Backend Engineer (Ruby), AI Engineering: Duo Agent Platform Tools Remote, Canada; Remote, United Kingdom" [ref=e59]':
+                      - 'link "Senior Backend Engineer (Ruby), AI Engineering: Duo Agent Platform Tools Remote, Canada; Remote, United Kingdom" [ref=e60] [cursor=pointer]':
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8603839002
+                        - paragraph [ref=e61]: "Senior Backend Engineer (Ruby), AI Engineering: Duo Agent Platform Tools"
+                        - paragraph [ref=e62]: Remote, Canada; Remote, United Kingdom
+            - generic [ref=e63]:
+              - paragraph [ref=e65]: Engineering
+              - heading "Architecture Engineering" [level=3] [ref=e66]
+              - table [ref=e68]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e69]:
+                      - paragraph [ref=e70]: Job
+                - rowgroup [ref=e71]:
+                  - row "Director, Engineering, Platform Operations & Productivity Bangalore, India" [ref=e72]:
+                    - cell "Director, Engineering, Platform Operations & Productivity Bangalore, India" [ref=e73]:
+                      - link "Director, Engineering, Platform Operations & Productivity Bangalore, India" [ref=e74] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8626772002
+                        - paragraph [ref=e75]: Director, Engineering, Platform Operations & Productivity
+                        - paragraph [ref=e76]: Bangalore, India
+                  - row "Distinguished Engineer, Agentic SDLC & Non‑Linear Productivity Remote, Canada; Remote, US" [ref=e77]:
+                    - cell "Distinguished Engineer, Agentic SDLC & Non‑Linear Productivity Remote, Canada; Remote, US" [ref=e78]:
+                      - link "Distinguished Engineer, Agentic SDLC & Non‑Linear Productivity Remote, Canada; Remote, US" [ref=e79] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8537853002
+                        - paragraph [ref=e80]: Distinguished Engineer, Agentic SDLC & Non‑Linear Productivity
+                        - paragraph [ref=e81]: Remote, Canada; Remote, US
+                  - row "Engineering Manager, Tenant Scale:Git Remote, Americas; Remote, Canada; Remote, United Kingdom" [ref=e82]:
+                    - cell "Engineering Manager, Tenant Scale:Git Remote, Americas; Remote, Canada; Remote, United Kingdom" [ref=e83]:
+                      - link "Engineering Manager, Tenant Scale:Git Remote, Americas; Remote, Canada; Remote, United Kingdom" [ref=e84] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8617538002
+                        - paragraph [ref=e85]: Engineering Manager, Tenant Scale:Git
+                        - paragraph [ref=e86]: Remote, Americas; Remote, Canada; Remote, United Kingdom
+                  - 'row "Intermediate/Senior/Staff Backend Engineer (C), Tenant Scale: Git Remote, Canada; Remote, India; Remote, Poland; Remote, United Kingdom; Remote, United States" [ref=e87]':
+                    - 'cell "Intermediate/Senior/Staff Backend Engineer (C), Tenant Scale: Git Remote, Canada; Remote, India; Remote, Poland; Remote, United Kingdom; Remote, United States" [ref=e88]':
+                      - 'link "Intermediate/Senior/Staff Backend Engineer (C), Tenant Scale: Git Remote, Canada; Remote, India; Remote, Poland; Remote, United Kingdom; Remote, United States" [ref=e89] [cursor=pointer]':
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8497793002
+                        - paragraph [ref=e90]: "Intermediate/Senior/Staff Backend Engineer (C), Tenant Scale: Git"
+                        - paragraph [ref=e91]: Remote, Canada; Remote, India; Remote, Poland; Remote, United Kingdom; Remote, United States
+                  - row "Manager, Engineering, Git & Gitaly Operations Remote, Bangalore" [ref=e92]:
+                    - cell "Manager, Engineering, Git & Gitaly Operations Remote, Bangalore" [ref=e93]:
+                      - link "Manager, Engineering, Git & Gitaly Operations Remote, Bangalore" [ref=e94] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8626740002
+                        - paragraph [ref=e95]: Manager, Engineering, Git & Gitaly Operations
+                        - paragraph [ref=e96]: Remote, Bangalore
+                  - row "Manager, Engineering, Nonlinear Productivity (Friction Elimination & Solutions) New Remote, Bangalore" [ref=e97]:
+                    - cell "Manager, Engineering, Nonlinear Productivity (Friction Elimination & Solutions) New Remote, Bangalore" [ref=e98]:
+                      - link "Manager, Engineering, Nonlinear Productivity (Friction Elimination & Solutions) New Remote, Bangalore" [ref=e99] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8632388002
+                        - paragraph [ref=e100]:
+                          - text: Manager, Engineering, Nonlinear Productivity (Friction Elimination & Solutions)
+                          - generic [ref=e102]: New
+                        - paragraph [ref=e103]: Remote, Bangalore
+                  - row "Senior Engineering Manager, Non-Linear Productivity Remote, Canada; Remote, United Kingdom; Remote, US" [ref=e104]:
+                    - cell "Senior Engineering Manager, Non-Linear Productivity Remote, Canada; Remote, United Kingdom; Remote, US" [ref=e105]:
+                      - link "Senior Engineering Manager, Non-Linear Productivity Remote, Canada; Remote, United Kingdom; Remote, US" [ref=e106] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8626290002
+                        - paragraph [ref=e107]: Senior Engineering Manager, Non-Linear Productivity
+                        - paragraph [ref=e108]: Remote, Canada; Remote, United Kingdom; Remote, US
+            - generic [ref=e109]:
+              - paragraph [ref=e111]: Engineering
+              - heading "Customer Support" [level=3] [ref=e112]
+              - table [ref=e114]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e115]:
+                      - paragraph [ref=e116]: Job
+                - rowgroup [ref=e117]:
+                  - row "Director, Support (Bengaluru) New Bangalore, India" [ref=e118]:
+                    - cell "Director, Support (Bengaluru) New Bangalore, India" [ref=e119]:
+                      - link "Director, Support (Bengaluru) New Bangalore, India" [ref=e120] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8629019002
+                        - paragraph [ref=e121]:
+                          - text: Director, Support (Bengaluru)
+                          - generic [ref=e123]: New
+                        - paragraph [ref=e124]: Bangalore, India
+                  - row "Director, Support (EMEA) New Remote, United Kingdom" [ref=e125]:
+                    - cell "Director, Support (EMEA) New Remote, United Kingdom" [ref=e126]:
+                      - link "Director, Support (EMEA) New Remote, United Kingdom" [ref=e127] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8629005002
+                        - paragraph [ref=e128]:
+                          - text: Director, Support (EMEA)
+                          - generic [ref=e130]: New
+                        - paragraph [ref=e131]: Remote, United Kingdom
+            - generic [ref=e132]:
+              - paragraph [ref=e134]: Engineering
+              - heading "Data Engineering" [level=3] [ref=e135]
+              - table [ref=e137]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e138]:
+                      - paragraph [ref=e139]: Job
+                - rowgroup [ref=e140]:
+                  - row "Engineering Manager, Data Foundations Remote, US" [ref=e141]:
+                    - cell "Engineering Manager, Data Foundations Remote, US" [ref=e142]:
+                      - link "Engineering Manager, Data Foundations Remote, US" [ref=e143] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8592950002
+                        - paragraph [ref=e144]: Engineering Manager, Data Foundations
+                        - paragraph [ref=e145]: Remote, US
+                  - row "Engineering Manager, Growth Remote, Canada; Remote, US" [ref=e146]:
+                    - cell "Engineering Manager, Growth Remote, Canada; Remote, US" [ref=e147]:
+                      - link "Engineering Manager, Growth Remote, Canada; Remote, US" [ref=e148] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8592891002
+                        - paragraph [ref=e149]: Engineering Manager, Growth
+                        - paragraph [ref=e150]: Remote, Canada; Remote, US
+                  - row "Engineering Manager, Observability, Monitoring, and Integrations (Monetization) Bangalore, India" [ref=e151]:
+                    - cell "Engineering Manager, Observability, Monitoring, and Integrations (Monetization) Bangalore, India" [ref=e152]:
+                      - link "Engineering Manager, Observability, Monitoring, and Integrations (Monetization) Bangalore, India" [ref=e153] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8481197002
+                        - paragraph [ref=e154]: Engineering Manager, Observability, Monitoring, and Integrations (Monetization)
+                        - paragraph [ref=e155]: Bangalore, India
+                  - row "Intermediate Backend Engineer - Analytics Instrumentation Bangalore, India" [ref=e156]:
+                    - cell "Intermediate Backend Engineer - Analytics Instrumentation Bangalore, India" [ref=e157]:
+                      - link "Intermediate Backend Engineer - Analytics Instrumentation Bangalore, India" [ref=e158] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8615389002
+                        - paragraph [ref=e159]: Intermediate Backend Engineer - Analytics Instrumentation
+                        - paragraph [ref=e160]: Bangalore, India
+                  - row "Intermediate Fullstack Engineer - Data Products Bangalore, India" [ref=e161]:
+                    - cell "Intermediate Fullstack Engineer - Data Products Bangalore, India" [ref=e162]:
+                      - link "Intermediate Fullstack Engineer - Data Products Bangalore, India" [ref=e163] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8623751002
+                        - paragraph [ref=e164]: Intermediate Fullstack Engineer - Data Products
+                        - paragraph [ref=e165]: Bangalore, India
+                  - row "Senior Backend Engineer, Analytics Instrumentation (Golang) Remote, Canada; Remote, US" [ref=e166]:
+                    - cell "Senior Backend Engineer, Analytics Instrumentation (Golang) Remote, Canada; Remote, US" [ref=e167]:
+                      - link "Senior Backend Engineer, Analytics Instrumentation (Golang) Remote, Canada; Remote, US" [ref=e168] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8451512002
+                        - paragraph [ref=e169]: Senior Backend Engineer, Analytics Instrumentation (Golang)
+                        - paragraph [ref=e170]: Remote, Canada; Remote, US
+                  - row "Senior Backend Engineer - Platform Insights Bangalore, India" [ref=e171]:
+                    - cell "Senior Backend Engineer - Platform Insights Bangalore, India" [ref=e172]:
+                      - link "Senior Backend Engineer - Platform Insights Bangalore, India" [ref=e173] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8615439002
+                        - paragraph [ref=e174]: Senior Backend Engineer - Platform Insights
+                        - paragraph [ref=e175]: Bangalore, India
+                  - row "Staff Fullstack Engineer - Data Products Bangalore, India" [ref=e176]:
+                    - cell "Staff Fullstack Engineer - Data Products Bangalore, India" [ref=e177]:
+                      - link "Staff Fullstack Engineer - Data Products Bangalore, India" [ref=e178] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8613165002
+                        - paragraph [ref=e179]: Staff Fullstack Engineer - Data Products
+                        - paragraph [ref=e180]: Bangalore, India
+                  - row "Staff Fullstack Engineer - Data Products Remote, India" [ref=e181]:
+                    - cell "Staff Fullstack Engineer - Data Products Remote, India" [ref=e182]:
+                      - link "Staff Fullstack Engineer - Data Products Remote, India" [ref=e183] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8623763002
+                        - paragraph [ref=e184]: Staff Fullstack Engineer - Data Products
+                        - paragraph [ref=e185]: Remote, India
+            - generic [ref=e186]:
+              - paragraph [ref=e188]: Engineering
+              - heading "DevOps Engineering" [level=3] [ref=e189]
+              - table [ref=e191]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e192]:
+                      - paragraph [ref=e193]: Job
+                - rowgroup [ref=e194]:
+                  - row "Staff Backend Engineer (Go), Events Platform Bangalore, India" [ref=e195]:
+                    - cell "Staff Backend Engineer (Go), Events Platform Bangalore, India" [ref=e196]:
+                      - link "Staff Backend Engineer (Go), Events Platform Bangalore, India" [ref=e197] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8488961002
+                        - paragraph [ref=e198]: Staff Backend Engineer (Go), Events Platform
+                        - paragraph [ref=e199]: Bangalore, India
+                  - row "Staff Backend Engineer (Ruby on Rails/AI), Verify Remote, United Kingdom" [ref=e200]:
+                    - cell "Staff Backend Engineer (Ruby on Rails/AI), Verify Remote, United Kingdom" [ref=e201]:
+                      - link "Staff Backend Engineer (Ruby on Rails/AI), Verify Remote, United Kingdom" [ref=e202] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8448283002
+                        - paragraph [ref=e203]: Staff Backend Engineer (Ruby on Rails/AI), Verify
+                        - paragraph [ref=e204]: Remote, United Kingdom
+            - generic [ref=e205]:
+              - paragraph [ref=e207]: Engineering
+              - heading "Monetization Engineering" [level=3] [ref=e208]
+              - table [ref=e210]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e211]:
+                      - paragraph [ref=e212]: Job
+                - rowgroup [ref=e213]:
+                  - row "Director of Engineering, Growth & Monetization Remote, Canada; Remote, US" [ref=e214]:
+                    - cell "Director of Engineering, Growth & Monetization Remote, Canada; Remote, US" [ref=e215]:
+                      - link "Director of Engineering, Growth & Monetization Remote, Canada; Remote, US" [ref=e216] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8592768002
+                        - paragraph [ref=e217]: Director of Engineering, Growth & Monetization
+                        - paragraph [ref=e218]: Remote, Canada; Remote, US
+            - generic [ref=e219]:
+              - paragraph [ref=e221]: Engineering
+              - heading "Office of the CTO" [level=3] [ref=e222]
+              - table [ref=e224]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e225]:
+                      - paragraph [ref=e226]: Job
+                - rowgroup [ref=e227]:
+                  - row "Executive Assistant (United Kingdom) Remote, United Kingdom" [ref=e228]:
+                    - cell "Executive Assistant (United Kingdom) Remote, United Kingdom" [ref=e229]:
+                      - link "Executive Assistant (United Kingdom) Remote, United Kingdom" [ref=e230] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8584747002
+                        - paragraph [ref=e231]: Executive Assistant (United Kingdom)
+                        - paragraph [ref=e232]: Remote, United Kingdom
+            - generic [ref=e233]:
+              - paragraph [ref=e235]: Engineering
+              - heading "Platforms Engineering" [level=3] [ref=e236]
+              - table [ref=e238]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e239]:
+                      - paragraph [ref=e240]: Job
+                - rowgroup [ref=e241]:
+                  - row "Engineering Manager, Geo for Self-Managed Customers Remote, United Kingdom" [ref=e242]:
+                    - cell "Engineering Manager, Geo for Self-Managed Customers Remote, United Kingdom" [ref=e243]:
+                      - link "Engineering Manager, Geo for Self-Managed Customers Remote, United Kingdom" [ref=e244] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8607714002
+                        - paragraph [ref=e245]: Engineering Manager, Geo for Self-Managed Customers
+                        - paragraph [ref=e246]: Remote, United Kingdom
+                  - row "Engineering Manager, Switchboard Remote, United Kingdom" [ref=e247]:
+                    - cell "Engineering Manager, Switchboard Remote, United Kingdom" [ref=e248]:
+                      - link "Engineering Manager, Switchboard Remote, United Kingdom" [ref=e249] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8586632002
+                        - paragraph [ref=e250]: Engineering Manager, Switchboard
+                        - paragraph [ref=e251]: Remote, United Kingdom
+                  - 'row "Senior Backend Engineer, Gitlab Delivery: Zero Downtime Upgrades Bangalore, India" [ref=e252]':
+                    - 'cell "Senior Backend Engineer, Gitlab Delivery: Zero Downtime Upgrades Bangalore, India" [ref=e253]':
+                      - 'link "Senior Backend Engineer, Gitlab Delivery: Zero Downtime Upgrades Bangalore, India" [ref=e254] [cursor=pointer]':
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8463925002
+                        - paragraph [ref=e255]: "Senior Backend Engineer, Gitlab Delivery: Zero Downtime Upgrades"
+                        - paragraph [ref=e256]: Bangalore, India
+                  - row "Senior Director, Production and Tenant Platform Engineering Remote, Canada; Remote, US" [ref=e257]:
+                    - cell "Senior Director, Production and Tenant Platform Engineering Remote, Canada; Remote, US" [ref=e258]:
+                      - link "Senior Director, Production and Tenant Platform Engineering Remote, Canada; Remote, US" [ref=e259] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8516340002
+                        - paragraph [ref=e260]: Senior Director, Production and Tenant Platform Engineering
+                        - paragraph [ref=e261]: Remote, Canada; Remote, US
+                  - row "Site Reliability Engineer, Cloud Cost Utilization Remote, US" [ref=e262]:
+                    - cell "Site Reliability Engineer, Cloud Cost Utilization Remote, US" [ref=e263]:
+                      - link "Site Reliability Engineer, Cloud Cost Utilization Remote, US" [ref=e264] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8515080002
+                        - paragraph [ref=e265]: Site Reliability Engineer, Cloud Cost Utilization
+                        - paragraph [ref=e266]: Remote, US
+                  - row "Site Reliability Engineer, Intermediate to Senior Staff — Infrastructure Platforms Remote, Canada; Remote, United Kingdom; Remote, US" [ref=e267]:
+                    - cell "Site Reliability Engineer, Intermediate to Senior Staff — Infrastructure Platforms Remote, Canada; Remote, United Kingdom; Remote, US" [ref=e268]:
+                      - link "Site Reliability Engineer, Intermediate to Senior Staff — Infrastructure Platforms Remote, Canada; Remote, United Kingdom; Remote, US" [ref=e269] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8623389002
+                        - paragraph [ref=e270]: Site Reliability Engineer, Intermediate to Senior Staff — Infrastructure Platforms
+                        - paragraph [ref=e271]: Remote, Canada; Remote, United Kingdom; Remote, US
+                  - 'row "Staff Backend Engineer, Gitlab Delivery: Upgrades Bangalore, India" [ref=e272]':
+                    - 'cell "Staff Backend Engineer, Gitlab Delivery: Upgrades Bangalore, India" [ref=e273]':
+                      - 'link "Staff Backend Engineer, Gitlab Delivery: Upgrades Bangalore, India" [ref=e274] [cursor=pointer]':
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8463922002
+                        - paragraph [ref=e275]: "Staff Backend Engineer, Gitlab Delivery: Upgrades"
+                        - paragraph [ref=e276]: Bangalore, India
+            - generic [ref=e277]:
+              - paragraph [ref=e279]: Engineering
+              - heading "Sec Engineering" [level=3] [ref=e280]
+              - table [ref=e282]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e283]:
+                      - paragraph [ref=e284]: Job
+                - rowgroup [ref=e285]:
+                  - row "Director of Engineering, Security Factory Remote, Israel; Remote, United Kingdom" [ref=e286]:
+                    - cell "Director of Engineering, Security Factory Remote, Israel; Remote, United Kingdom" [ref=e287]:
+                      - link "Director of Engineering, Security Factory Remote, Israel; Remote, United Kingdom" [ref=e288] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8607104002
+                        - paragraph [ref=e289]: Director of Engineering, Security Factory
+                        - paragraph [ref=e290]: Remote, Israel; Remote, United Kingdom
+                  - 'row "Engineering Manager, SSCS: Supply Chain Bangalore, India" [ref=e291]':
+                    - 'cell "Engineering Manager, SSCS: Supply Chain Bangalore, India" [ref=e292]':
+                      - 'link "Engineering Manager, SSCS: Supply Chain Bangalore, India" [ref=e293] [cursor=pointer]':
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8478405002
+                        - paragraph [ref=e294]: "Engineering Manager, SSCS: Supply Chain"
+                        - paragraph [ref=e295]: Bangalore, India
+                  - 'row "Senior Backend Engineer, SSCS: Supply Chain Bangalore, India" [ref=e296]':
+                    - 'cell "Senior Backend Engineer, SSCS: Supply Chain Bangalore, India" [ref=e297]':
+                      - 'link "Senior Backend Engineer, SSCS: Supply Chain Bangalore, India" [ref=e298] [cursor=pointer]':
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8480580002
+                        - paragraph [ref=e299]: "Senior Backend Engineer, SSCS: Supply Chain"
+                        - paragraph [ref=e300]: Bangalore, India
+                  - row "Staff Backend Engineer, Software Supply Chain Security Bangalore, India" [ref=e301]:
+                    - cell "Staff Backend Engineer, Software Supply Chain Security Bangalore, India" [ref=e302]:
+                      - link "Staff Backend Engineer, Software Supply Chain Security Bangalore, India" [ref=e303] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8480559002
+                        - paragraph [ref=e304]: Staff Backend Engineer, Software Supply Chain Security
+                        - paragraph [ref=e305]: Bangalore, India
+            - generic [ref=e306]:
+              - paragraph [ref=e308]: Engineering
+              - heading "Tenant Scale Engineering" [level=3] [ref=e309]
+              - table [ref=e311]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e312]:
+                      - paragraph [ref=e313]: Job
+                - rowgroup [ref=e314]:
+                  - row "Engineering Manager, Cell Infrastructure Bangalore, India" [ref=e315]:
+                    - cell "Engineering Manager, Cell Infrastructure Bangalore, India" [ref=e316]:
+                      - link "Engineering Manager, Cell Infrastructure Bangalore, India" [ref=e317] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8615946002
+                        - paragraph [ref=e318]: Engineering Manager, Cell Infrastructure
+                        - paragraph [ref=e319]: Bangalore, India
+            - generic [ref=e320]:
+              - paragraph [ref=e322]: G&A / CIO
+              - heading "Data" [level=3] [ref=e323]
+              - table [ref=e325]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e326]:
+                      - paragraph [ref=e327]: Job
+                - rowgroup [ref=e328]:
+                  - row "Vice President, Data & Insights Remote, US" [ref=e329]:
+                    - cell "Vice President, Data & Insights Remote, US" [ref=e330]:
+                      - link "Vice President, Data & Insights Remote, US" [ref=e331] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8510676002
+                        - paragraph [ref=e332]: Vice President, Data & Insights
+                        - paragraph [ref=e333]: Remote, US
+            - generic [ref=e334]:
+              - paragraph [ref=e336]: G&A / CIO
+              - heading "Enterprise Applications" [level=3] [ref=e337]
+              - table [ref=e339]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e340]:
+                      - paragraph [ref=e341]: Job
+                - rowgroup [ref=e342]:
+                  - row "AI Engineer Remote, US" [ref=e343]:
+                    - cell "AI Engineer Remote, US" [ref=e344]:
+                      - link "AI Engineer Remote, US" [ref=e345] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8565469002
+                        - paragraph [ref=e346]: AI Engineer
+                        - paragraph [ref=e347]: Remote, US
+                  - row "Director, Enterprise Architecture & Intelligent Automation Remote, US" [ref=e348]:
+                    - cell "Director, Enterprise Architecture & Intelligent Automation Remote, US" [ref=e349]:
+                      - link "Director, Enterprise Architecture & Intelligent Automation Remote, US" [ref=e350] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8510488002
+                        - paragraph [ref=e351]: Director, Enterprise Architecture & Intelligent Automation
+                        - paragraph [ref=e352]: Remote, US
+                  - row "Senior AI Engineer Remote, Bangalore" [ref=e353]:
+                    - cell "Senior AI Engineer Remote, Bangalore" [ref=e354]:
+                      - link "Senior AI Engineer Remote, Bangalore" [ref=e355] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8556658002
+                        - paragraph [ref=e356]: Senior AI Engineer
+                        - paragraph [ref=e357]: Remote, Bangalore
+                  - row "Senior Manager, End User Services Remote, North America" [ref=e358]:
+                    - cell "Senior Manager, End User Services Remote, North America" [ref=e359]:
+                      - link "Senior Manager, End User Services Remote, North America" [ref=e360] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8597889002
+                        - paragraph [ref=e361]: Senior Manager, End User Services
+                        - paragraph [ref=e362]: Remote, North America
+                  - row "Senior Program Manager, Enterprise Technology & AI Remote, Bangalore" [ref=e363]:
+                    - cell "Senior Program Manager, Enterprise Technology & AI Remote, Bangalore" [ref=e364]:
+                      - link "Senior Program Manager, Enterprise Technology & AI Remote, Bangalore" [ref=e365] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8584282002
+                        - paragraph [ref=e366]: Senior Program Manager, Enterprise Technology & AI
+                        - paragraph [ref=e367]: Remote, Bangalore
+                  - row "Staff Product Manager, RevOps & Finance Systems Remote, US" [ref=e368]:
+                    - cell "Staff Product Manager, RevOps & Finance Systems Remote, US" [ref=e369]:
+                      - link "Staff Product Manager, RevOps & Finance Systems Remote, US" [ref=e370] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8612937002
+                        - paragraph [ref=e371]: Staff Product Manager, RevOps & Finance Systems
+                        - paragraph [ref=e372]: Remote, US
+            - generic [ref=e373]:
+              - paragraph [ref=e375]: G&A
+              - heading "FP&A" [level=3] [ref=e376]
+              - table [ref=e378]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e379]:
+                      - paragraph [ref=e380]: Job
+                - rowgroup [ref=e381]:
+                  - row "FP&A Manager, R&D Remote, Canada; Remote, US" [ref=e382]:
+                    - cell "FP&A Manager, R&D Remote, Canada; Remote, US" [ref=e383]:
+                      - link "FP&A Manager, R&D Remote, Canada; Remote, US" [ref=e384] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8626198002
+                        - paragraph [ref=e385]: FP&A Manager, R&D
+                        - paragraph [ref=e386]: Remote, Canada; Remote, US
+                  - row "Senior FP&A Analyst, Corporate Finance New Remote, Canada; Remote, United States" [ref=e387]:
+                    - cell "Senior FP&A Analyst, Corporate Finance New Remote, Canada; Remote, United States" [ref=e388]:
+                      - link "Senior FP&A Analyst, Corporate Finance New Remote, Canada; Remote, United States" [ref=e389] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8621204002
+                        - paragraph [ref=e390]:
+                          - text: Senior FP&A Analyst, Corporate Finance
+                          - generic [ref=e392]: New
+                        - paragraph [ref=e393]: Remote, Canada; Remote, United States
+            - generic [ref=e394]:
+              - paragraph [ref=e396]: G&A / FP&A
+              - heading "Accounting" [level=3] [ref=e397]
+              - table [ref=e399]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e400]:
+                      - paragraph [ref=e401]: Job
+                - rowgroup [ref=e402]:
+                  - row "Senior Director, Procurement Remote, US" [ref=e403]:
+                    - cell "Senior Director, Procurement Remote, US" [ref=e404]:
+                      - link "Senior Director, Procurement Remote, US" [ref=e405] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8539908002
+                        - paragraph [ref=e406]: Senior Director, Procurement
+                        - paragraph [ref=e407]: Remote, US
+            - generic [ref=e408]:
+              - paragraph [ref=e410]: G&A / FP&A
+              - heading "Office of CFO" [level=3] [ref=e411]
+              - table [ref=e413]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e414]:
+                      - paragraph [ref=e415]: Job
+                - rowgroup [ref=e416]:
+                  - row "Vice President, Finance Strategy & Operations Remote, US" [ref=e417]:
+                    - cell "Vice President, Finance Strategy & Operations Remote, US" [ref=e418]:
+                      - link "Vice President, Finance Strategy & Operations Remote, US" [ref=e419] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8467198002
+                        - paragraph [ref=e420]: Vice President, Finance Strategy & Operations
+                        - paragraph [ref=e421]: Remote, US
+            - generic [ref=e422]:
+              - paragraph [ref=e424]: G&A
+              - heading "Legal" [level=3] [ref=e425]
+              - table [ref=e427]:
+                - rowgroup:
+                  - row "Job":
+                    - columnheader "Job" [ref=e428]:
+                      - paragraph [ref=e429]: Job
+                - rowgroup [ref=e430]:
+                  - row "Commercial Legal Counsel, Public Sector Remote, US" [ref=e431]:
+                    - cell "Commercial Legal Counsel, Public Sector Remote, US" [ref=e432]:
+                      - link "Commercial Legal Counsel, Public Sector Remote, US" [ref=e433] [cursor=pointer]:
+                        - /url: https://job-boards.greenhouse.io/gitlab/jobs/8562593002
+                        - paragraph [ref=e434]: Commercial Legal Counsel, Public Sector
+                        - paragraph [ref=e435]: Remote, US
+          - navigation "Pagination" [ref=e437]:
+            - button "Previous page" [disabled] [ref=e438]:
+              - img [ref=e439]
+            - list [ref=e441]:
+              - listitem [ref=e442]:
+                - button "Go to page 1": "1"
+              - listitem [ref=e443]:
+                - button "Go to page 2" [ref=e444] [cursor=pointer]: "2"
+              - listitem [ref=e445]:
+                - button "Go to page 3" [ref=e446] [cursor=pointer]: "3"
+              - listitem [ref=e447]:
+                - button "Go to page 4" [ref=e448] [cursor=pointer]: "4"
+            - button "Next page" [ref=e449] [cursor=pointer]:
+              - img [ref=e450]
+  - contentinfo [ref=e452]:
+    - generic [ref=e453]:
+      - paragraph [ref=e454]: Powered by
+      - link "Greenhouse logo" [ref=e455] [cursor=pointer]:
+        - /url: https://www.greenhouse.com
+        - img "Greenhouse logo" [ref=e456]
